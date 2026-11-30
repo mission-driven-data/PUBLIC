@@ -45,8 +45,6 @@ _MDD_JCT_ADP,_MDD_JCT_ADP_AGE_GROUPS,Every whole age from 0 to 150 with the age 
 _MDD_JCT_ADP,_MDD_JCT_ADP_TENURE_GROUPS,Every whole number of years of tenure from 0 to 150 with the tenure band it falls in.
 _MDD_JCT_ADP,_MDD_JCT_ADP_AGE_GROUPS_CUSTOM,Agency setting: age bands. Created by the module with defaults only when the agency specifics file has not created it.
 _MDD_JCT_ADP,_MDD_JCT_ADP_TENURE_GROUPS_CUSTOM,Agency setting: tenure bands. Created by the module with defaults only when the agency specifics file has not created it.
-_MDD_JCT_ALERTS,_MDD_JCT_ALERTS,Contains the current set of valid JCT Alerts email events produced from opted-in dbo tables and views.
-_MDD_JCT_ALERTS,_MDD_JCT_ALERTS_VALIDATION,"Contains the current validation findings produced while discovering, normalizing, and aggregating custom JCT Alerts sources."
 _MDD_JCT_CREDIBLE,_MDD_JCT_CREDIBLE_ACCOUNTS,One row per Account record in the Credible module.
 _MDD_JCT_CREDIBLE,_MDD_JCT_CREDIBLE_ADDRESSES,One row per Address record in the Credible module.
 _MDD_JCT_CREDIBLE,_MDD_JCT_CREDIBLE_ADDRESSES_CLIENT_BILLING,One row per Address record in the Credible module.
@@ -102,6 +100,7 @@ _MDD_JCT_CREDIBLE,_MDD_JCT_CREDIBLE_CLIENT_ORDERS_LAB_ITEM_DX,One row per Lab It
 _MDD_JCT_CREDIBLE,_MDD_JCT_CREDIBLE_CLIENT_ORDERS_LAB_RELATIONSHIP,"One row per relationship instance joining Orders, Lab Orders, Lab Order Items, and Order Items."
 _MDD_JCT_CREDIBLE,_MDD_JCT_CREDIBLE_CLIENT_UNRESTRICTED,Credible-specific exception table that provides unredacted Client values by combining source Client and Client Info records so restricted clients do not appear with redacted placeholders in downstream module outputs.
 _MDD_JCT_CREDIBLE,_MDD_JCT_CREDIBLE_CONTACTS,One row per Contact record in the Credible module.
+_MDD_JCT_CREDIBLE,_MDD_JCT_CREDIBLE_FAMILY,"One row per family member on a client's Family screen in Credible (client/dependents_form.aspx, the ClientDependent table), which is separate from Contacts. Holds the relationship, the family member's dates of birth and death, and the Family screen flags. Names, addresses, phones and email are not in this table; addresses and phones are in Addresses and Phone with [Object Category] 'Family' (ID 6) and [Object ID] = [Family ID]. Rows on the excluded records list as 'Dependent', and rows of excluded clients, are left out."
 _MDD_JCT_CREDIBLE,_MDD_JCT_CREDIBLE_CREDENTIAL_GROUPS,One row per Credential Group record in the Credible module.
 _MDD_JCT_CREDIBLE,_MDD_JCT_CREDIBLE_CREDENTIAL_TYPES,One row per Credential record in the Credible module.
 _MDD_JCT_CREDIBLE,_MDD_JCT_CREDIBLE_CUSTOM_FIELDS,One row per ? record in the Credible module.
@@ -201,26 +200,6 @@ _MDD_JCT_CREDIBLE,_MDD_JCT_CREDIBLE_USER_ROLES_CLINICAL,One row per Role record 
 _MDD_JCT_CREDIBLE,_MDD_JCT_CREDIBLE_VITALS,One row per Vital record in the Credible module.
 _MDD_JCT_CREDIBLE,_MDD_JCT_CREDIBLE_VITALS_CURRENT,One row per Vital record in the Credible module.
 _MDD_JCT_CREDIBLE,_MDD_JCT_CREDIBLE_VITAL_MEASURES,One row per Vital record in the Credible module.
-_MDD_JCT_CSS,_MDD_JCT_CSS_EHR_CLIENTS,"Formatted and validated client data used by the CSS module. Sourced from the agency-maintained custom table, with phone formatting, validation messages and duplicate detection applied. Rows with no current invitation candidate are pruned during the run."
-_MDD_JCT_CSS,_MDD_JCT_CSS_EHR_EPISODES,"Formatted and validated episode data used by the CSS module. Sourced from the agency-maintained custom table, with phone formatting, validation messages and duplicate detection applied. Rows with no current invitation candidate are pruned during the run."
-_MDD_JCT_CSS,_MDD_JCT_CSS_EHR_SERVICES,"Formatted and validated service data used by the CSS module. Sourced from the agency-maintained custom table, with phone formatting, validation messages and duplicate detection applied. Rows with no current invitation candidate are pruned during the run."
-_MDD_JCT_CSS,_MDD_JCT_CSS_RECIPIENTS_BY_INTAKE_STACKED,"Candidate intake invitations expanded from agency metadata. Each configured invitation slot produces one row per eligible episode, carrying that slot's timing windows, message text per language, and any slot-level status override."
-_MDD_JCT_CSS,_MDD_JCT_CSS_RECIPIENTS_BY_DISCHARGE_STACKED,"Candidate discharge invitations expanded from agency metadata. Each configured invitation slot produces one row per eligible episode, carrying that slot's timing windows, message text per language, and any slot-level status override."
-_MDD_JCT_CSS,_MDD_JCT_CSS_RECIPIENTS_BY_SERVICE_STACKED,"Candidate service invitations expanded from agency metadata. Each configured invitation slot produces one row per eligible service, carrying that slot's timing windows, message text per language, and any slot-level status override."
-_MDD_JCT_CSS,_MDD_JCT_CSS_EHR_CLIENTS_VALIDATION,"Data-quality findings for client records used by CSS. One row per distinct problem found, so a single client may appear more than once. Rows reading 'No Client Validation Errors' are excluded."
-_MDD_JCT_CSS,_MDD_JCT_CSS_EHR_EPISODES_VALIDATION,"Data-quality findings for episode records used by CSS. One row per distinct problem found, so a single episode may appear more than once. Rows reading 'No Episode Validation Errors' are excluded."
-_MDD_JCT_CSS,_MDD_JCT_CSS_EHR_SERVICES_VALIDATION,"Data-quality findings for service records used by CSS. One row per distinct problem found, so a single service may appear more than once. Rows reading 'No Service Validation Errors' are excluded."
-_MDD_JCT_CSS,_MDD_JCT_CSS_INVITATIONS,"The operational send queue. One row per client/episode or client/service invitation slot, carrying the resolved message text, the eligibility decision in [Invitation Status], and a plain-English reason in [Invitation Status Message]. Apps/CSS.py sends only rows whose [Invitation Status] is Eligible."
-_MDD_JCT_CSS,_MDD_JCT_CSS_HISTORY,"Historic record of every SMS invitation attempt, including delivery status and the plain-English explanation of any carrier error. Built from the durable Twilio message archive rather than the current invitation queue, so send history survives after an episode or service ages out of the queue."
-_MDD_JCT_CSS,_MDD_JCT_CSS_SMS_SETTINGS,"The resolved SMS send configuration, converted from agency metadata parameters into a single row for the sender and for reporting. Covers the go-live date, whether sending is currently live, and the daily and weekly per-client message caps."
-_MDD_JCT_CSS,_MDD_JCT_CSS_SURVEYS,One row per SurveyMonkey survey downloaded for CSS.
-_MDD_JCT_CSS,_MDD_JCT_CSS_SURVEY_PAGES,One row per page within a CSS survey.
-_MDD_JCT_CSS,_MDD_JCT_CSS_SURVEY_QUESTIONS,One row per question within a CSS survey.
-_MDD_JCT_CSS,_MDD_JCT_CSS_SURVEY_SECTIONS,One row per presentation section header within a CSS survey.
-_MDD_JCT_CSS,_MDD_JCT_CSS_SURVEY_ANSWER_CHOICES,One row per configured answer choice for a CSS survey question.
-_MDD_JCT_CSS,_MDD_JCT_CSS_SURVEY_RESPONSES,One row per submitted CSS survey response.
-_MDD_JCT_CSS,_MDD_JCT_CSS_SURVEY_QUESTION_RESPONSES,One row per answer to one CSS survey question within one submitted response.
-_MDD_JCT_CSS,_MDD_JCT_CSS_PNP_SURVEY_QUESTION_RESPONSES,One row per CSS survey answer at the PnP dashboard scored-question grain.
 _MDD_JCT_ENTRA,_MDD_JCT_ENTRA_AGENCY,Tenant-level agency and Microsoft Entra organization details.
 _MDD_JCT_ENTRA,_MDD_JCT_ENTRA_USERS,One row per Microsoft Entra user account.
 _MDD_JCT_ENTRA,_MDD_JCT_ENTRA_GROUPS,One row per Microsoft Entra group.
@@ -295,7 +274,7 @@ _MDD_JCT_NEXTGEN,_MDD_JCT_NEXTGEN_FORM_PAGES,"The sections of each NextGen templ
 _MDD_JCT_NEXTGEN,_MDD_JCT_NEXTGEN_FORM_ELEMENTS,"The questions in NextGen: every answer table and column that a template data control (text, numeric, date, memo, time, decimal, check box, radio button) saves to. A question is identified by its table and column, not by template, so the same column on many templates is one question and the grain is shared across agencies for dashboards and automation. Which templates show it, and where, is in _MDD_JCT_NEXTGEN_FORM_ELEMENTS_FORMS."
 _MDD_JCT_NEXTGEN,_MDD_JCT_NEXTGEN_FORM_ELEMENTS_FORMS,"The bridge from NextGen templates to questions: where each question sits on each template that shows it. A question ([Element ID]) is the answer table and column, and one column can sit on many templates (Social_Hx_ columns sit on up to 240 at Berks), so this table carries the template-level layout: page, position and the caption on that template. NextGen keeps the question text in a separate label control, so the caption is paired by panel and position and [Element Caption Source] says how it was found."
 _MDD_JCT_NEXTGEN,_MDD_JCT_NEXTGEN_FORM_ELEMENT_OPTIONS,"The options of each radio button question: the value saved to the answer column and the caption shown beside it, gathered across every template that shows the question. Where templates caption one value differently, the caption on the lowest template ID is kept. Codes are set per template and are not consistent across questions."
-_MDD_JCT_NEXTGEN,_MDD_JCT_NEXTGEN_FORM_ANSWERS_CLIENTS,"Every saved answer on every NextGen template, unpivoted to one row per answer column. Built with dynamic SQL over every template answer table that has a person_id: the encounter tables (one row per encounter) and the person-level grids. NULL and blank answers are dropped, and check boxes keep only set values. Every answer has its question ([Element ID], the table and column). A table saved by one template gives its answers that form; a table shared by many templates (Social_Hx_ and similar) has no form here, and the templates that show the question are in _MDD_JCT_NEXTGEN_FORM_ELEMENTS_FORMS and the documents saved on the encounter in patient_documents."
+_MDD_JCT_NEXTGEN,_MDD_JCT_NEXTGEN_FORM_ANSWERS_CLIENTS,"Every saved answer on every NextGen template, unpivoted to one row per answer column. Built with dynamic SQL over every template answer table that has a person_id: the encounter tables (one row per encounter) and the person-level grids. NULL and blank answers are dropped, and check boxes keep only set values. Every answer has its question ([Element ID], the table and column). A table saved by one template gives its answers that form. A table shared by many templates (Social_Hx_ and similar) takes its form from patient_documents: when exactly one template that uses the table has a document saved on the same encounter, that template is the form; when two or more could match, or none does, the form is left blank, as Credible leaves a form it cannot name. Only answer tables that a template in templates saves to and that have rows are read, and every one of them is read in full each night."
 _MDD_JCT_NEXTGEN,_MDD_JCT_NEXTGEN_PAYER_TRICARE,"The payers whose name suggests Tricare, CHAMPUS or CHAMPVA, using the same name patterns as Credible. Agency specifics can redefine this list."
 _MDD_JCT_NEXTGEN,_MDD_JCT_NEXTGEN_PAYER_CHIP,"The payers whose name suggests the Children's Health Insurance Program (CHIP), using the same name patterns as Credible."
 _MDD_JCT_NEXTGEN,_MDD_JCT_NEXTGEN_PAYER_TYPES,"The agency's financial classes, which NextGen uses as payer types. The category is read from the class name, so a class whose name gives no clue is Unknown."
@@ -342,16 +321,6 @@ _MDD_JCT_QUICKMAR,_MDD_JCT_QUICKMAR_ORDER_ITEMS,"One row per order item in Quick
 _MDD_JCT_QUICKMAR,_MDD_JCT_QUICKMAR_ORDER_MISSED,"One row per scheduled medication administration that is considered missed by module logic, with related order item and client details merged in."
 _MDD_JCT_QUICKMAR,_MDD_JCT_QUICKMAR_TELEMETRY,"One row per captured QuickMAR API or ETL telemetry record used to understand API calls, statuses, and errors."
 _MDD_JCT_QUICKMAR,_MDD_JCT_QUICKMAR_VITAL_MEASURES,"One row per vital measurement recorded in QuickMAR, with related client and order details merged in."
-_MDD_JCT_REMINDERS,_MDD_JCT_REMINDERS_EHR_CLIENTS,"Every client the agency supplied, with formatted phone, age, validation results and the reason a valid client gets no reminders."
-_MDD_JCT_REMINDERS,_MDD_JCT_REMINDERS_EHR_APPOINTMENTS,"Every appointment the agency supplied, with parsed times, staff names, back-to-back collapse and validation results."
-_MDD_JCT_REMINDERS,_MDD_JCT_REMINDERS_RECIPIENTS,Every phone number that gets a client's reminders: the client's own phone plus the extra recipients the agency named.
-_MDD_JCT_REMINDERS,_MDD_JCT_REMINDERS_EHR_CLIENTS_VALIDATION,"Each client validation message, one row per message, with a no-errors row for clean clients."
-_MDD_JCT_REMINDERS,_MDD_JCT_REMINDERS_EHR_APPOINTMENTS_VALIDATION,"Each appointment validation message, one row per message, with a no-errors row for clean appointments."
-_MDD_JCT_REMINDERS,_MDD_JCT_REMINDERS_SETTINGS,"The agency's reminder settings in one row, with a warning when a message template carries opt-out wording."
-_MDD_JCT_REMINDERS,_MDD_JCT_REMINDERS_QUEUE,"The send queue. One row per appointment, reminder slot and recipient whose send date is today or later, with the full message, a status and a plain-English reason. Apps/Reminders.py sends rows whose send date is the day it runs and whose status is Eligible or Waiting."
-_MDD_JCT_REMINDERS,_MDD_JCT_REMINDERS_HISTORY,"One row per Twilio attempt for a reminder, rebuilt each run from the Twilio message archive (source REMINDERS) so history outlives the queue."
-_MDD_JCT_REMINDERS,_MDD_JCT_REMINDERS_EHR_CLIENTS_DEDUPLICATED,"One row per client ID from _MDD_JCT_REMINDERS_EHR_CLIENTS, used for joins."
-_MDD_JCT_REMINDERS,_MDD_JCT_REMINDERS_EHR_APPOINTMENTS_DEDUPLICATED,"One row per appointment ID from _MDD_JCT_REMINDERS_EHR_APPOINTMENTS, used for joins."
 _MDD_JCT_RIPPLING,_MDD_JCT_RIPPLING_AGENCY,Represents Rippling legal entities as agencies for the Payroll / HRIS module.
 _MDD_JCT_RIPPLING,_MDD_JCT_RIPPLING_AGE_GROUPS,Provides configured reporting bands for whole-number ages.
 _MDD_JCT_RIPPLING,_MDD_JCT_RIPPLING_TENURE_GROUPS,Provides configured reporting bands for employee tenure in whole years.
@@ -372,6 +341,9 @@ _MDD_JCT_RIPPLING,_MDD_JCT_RIPPLING_RLS_UPNS,Technical row-level-security lookup
 _MDD_JCT_RIPPLING,_MDD_JCT_RIPPLING_RLS_ALWAYS_SUPERVISES,Persistent operational list of employees granted universal supervisory visibility for Rippling row-level security.
 _MDD_JCT_RIPPLING,_MDD_JCT_RIPPLING_RLS_SUPERVISORY_HIERARCHY,"Technical employee-to-supervisor visibility relationship used to implement row-level security. It includes direct/indirect supervisors, self visibility, and configured universal supervisors."
 _MDD_JCT_RIPPLING,_MDD_JCT_RIPPLING_RLS_SUPERVISORY,Aggregates supervisory user-principal emails into a row-level-security access string for each employee.
+_MDD_JCT_X_ALERTS,_MDD_JCT_X_ALERTS,"Contains the current Custom Alerts recipients, one per Trigger ID and recipient, produced from opted-in dbo tables and views. Each row says how that recipient is reached (Text, Email, or Text and Email) and whether the recipient is Valid; an Invalid recipient is never sent anything."
+_MDD_JCT_X_ALERTS,_MDD_JCT_X_ALERTS_VALIDATION,"Contains the current validation findings produced while discovering, normalizing, and aggregating custom JCT Alerts sources."
+_MDD_JCT_X_ALERTS,_MDD_JCT_X_ALERTS_SETTINGS,One row of Alerts settings from the agency specifics: the go-live date (enforced) and when the extension built it. Apps/Alerts.py reads it before it sends anything.
 _MDD_JCT_X_CREDIBLE_CCBHC_UMD,_MDD_JCT_X_CREDIBLE_CCBHC_UMD_AGENCY_CONTEXT,"One-row agency context table used to stamp static agency values onto UMD output, including passthrough columns from [_MDD_JCT_X_CREDIBLE_CCBHC_UMD_AGENCY_CONTEXT_CUSTOM] when present."
 _MDD_JCT_X_CREDIBLE_CCBHC_UMD,_MDD_JCT_X_CREDIBLE_CCBHC_UMD_USER_CREDENTIALS,Aggregated credential strings per user for UMD enrichment.
 _MDD_JCT_X_CREDIBLE_CCBHC_UMD,_MDD_JCT_X_CREDIBLE_CCBHC_UMD_CLIENT_ACTIVE_DIAGNOSIS,Client/date diagnosis rollup for UMD enrichment.
@@ -493,43 +465,67 @@ _MDD_JCT_X_CREDIBLE_QUICKMAR,_MDD_JCT_X_CREDIBLE_QUICKMAR_CLIENTS,Combined cross
 _MDD_JCT_X_CREDIBLE_QUICKMAR,_MDD_JCT_X_CREDIBLE_QUICKMAR_CLIENT_CX_ERRORS,Validation output identifying missing or inconsistent client matches between Credible and QuickMAR.
 _MDD_JCT_X_CREDIBLE_QUICKMAR,_MDD_JCT_X_CREDIBLE_QUICKMAR_MEDS,Technical staging output that normalizes Credible medication rows and QuickMAR order-item rows into one reconciliation shape.
 _MDD_JCT_X_CREDIBLE_QUICKMAR,_MDD_JCT_X_CREDIBLE_QUICKMAR_MEDICATIONS,Business-facing medication reconciliation output comparing active Credible and QuickMAR medications and flagging approval and cross-system discrepancies.
+_MDD_JCT_X_CSS,_MDD_JCT_X_CSS_EHR_CLIENTS,"Every client the agency supplied, with formatted phone and email, the invitation channel (Text, Email, or Text and Email), language, email subject and button, and validation results."
+_MDD_JCT_X_CSS,_MDD_JCT_X_CSS_EHR_EPISODES,"Formatted and validated episode data used by the CSS extension. Sourced from the agency-maintained custom table, with phone formatting, validation messages and duplicate detection applied. Rows with no current invitation candidate are pruned during the run."
+_MDD_JCT_X_CSS,_MDD_JCT_X_CSS_EHR_SERVICES,"Formatted and validated service data used by the CSS extension. Sourced from the agency-maintained custom table, with phone formatting, validation messages and duplicate detection applied. Rows with no current invitation candidate are pruned during the run."
+_MDD_JCT_X_CSS,_MDD_JCT_X_CSS_RECIPIENTS_BY_INTAKE_STACKED,"Candidate intake invitations expanded from agency metadata. Each configured invitation slot produces one row per eligible episode, carrying that slot's timing windows, message text per language, and any slot-level status override."
+_MDD_JCT_X_CSS,_MDD_JCT_X_CSS_RECIPIENTS_BY_DISCHARGE_STACKED,"Candidate discharge invitations expanded from agency metadata. Each configured invitation slot produces one row per eligible episode, carrying that slot's timing windows, message text per language, and any slot-level status override."
+_MDD_JCT_X_CSS,_MDD_JCT_X_CSS_RECIPIENTS_BY_SERVICE_STACKED,"Candidate service invitations expanded from agency metadata. Each configured invitation slot produces one row per eligible service, carrying that slot's timing windows, message text per language, and any slot-level status override."
+_MDD_JCT_X_CSS,_MDD_JCT_X_CSS_EHR_CLIENTS_VALIDATION,"Data-quality findings for client records used by CSS. One row per distinct problem found, so a single client may appear more than once. Rows reading 'No Client Validation Errors' are excluded."
+_MDD_JCT_X_CSS,_MDD_JCT_X_CSS_EHR_EPISODES_VALIDATION,"Data-quality findings for episode records used by CSS. One row per distinct problem found, so a single episode may appear more than once. Rows reading 'No Episode Validation Errors' are excluded."
+_MDD_JCT_X_CSS,_MDD_JCT_X_CSS_EHR_SERVICES_VALIDATION,"Data-quality findings for service records used by CSS. One row per distinct problem found, so a single service may appear more than once. Rows reading 'No Service Validation Errors' are excluded."
+_MDD_JCT_X_CSS,_MDD_JCT_X_CSS_INVITATIONS,"The invitation queue: one row per invitation (intake, discharge or service), with the channel, phone, email, message, email subject and button, status and plain-English reason. Apps/CSS.py sends Eligible rows through Messenger.py, by text, email or both. The Invitation ID is the CSS trigger ID and never changes."
+_MDD_JCT_X_CSS,_MDD_JCT_X_CSS_HISTORY,"One row per Messenger attempt for a CSS invitation, text and email, dry runs included and flagged, from the Messenger archive (_MDD_JCT_X_MESSENGER_MESSAGES). Heartland's Twilio history appears with origin Twilio Migration. Bounce-backs are not tracked."
+_MDD_JCT_X_CSS,_MDD_JCT_X_CSS_SETTINGS,"One row of CSS settings from the agency specifics: go-live date (enforced), the per-client daily and weekly invitation caps, and when the queue was built."
+_MDD_JCT_X_CSS,_MDD_JCT_X_CSS_SURVEYS,One row per SurveyMonkey survey downloaded for CSS.
+_MDD_JCT_X_CSS,_MDD_JCT_X_CSS_SURVEY_PAGES,One row per page within a CSS survey.
+_MDD_JCT_X_CSS,_MDD_JCT_X_CSS_SURVEY_QUESTIONS,One row per question within a CSS survey.
+_MDD_JCT_X_CSS,_MDD_JCT_X_CSS_SURVEY_SECTIONS,One row per presentation section header within a CSS survey.
+_MDD_JCT_X_CSS,_MDD_JCT_X_CSS_SURVEY_ANSWER_CHOICES,One row per configured answer choice for a CSS survey question.
+_MDD_JCT_X_CSS,_MDD_JCT_X_CSS_SURVEY_RESPONSES,One row per submitted CSS survey response.
+_MDD_JCT_X_CSS,_MDD_JCT_X_CSS_SURVEY_QUESTION_RESPONSES,One row per answer to one CSS survey question within one submitted response.
+_MDD_JCT_X_CSS,_MDD_JCT_X_CSS_PNP_SURVEY_QUESTION_RESPONSES,One row per CSS survey answer at the PnP dashboard scored-question grain.
 _MDD_JCT_X_HR1,_MDD_JCT_X_HR1_METADATA,Agency specifics variables saved for the extension and dashboard.
 _MDD_JCT_X_HR1,_MDD_JCT_X_HR1_CLIENTS_CUSTOM,"Clients the agency serves, with date of birth and the state that provides their Medicaid (agency specifics section Clients)."
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_DX_CUSTOM,Client diagnoses used to find diagnosis-based exemptions; empty until the agency turns a sample on.
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_CLIENT_PROGRAMS_CUSTOM,"The programs each client is enrolled in, with enrollment dates, for the dashboard's Program filter. A filter only; ships empty with Credible and NextGen examples (the module's enrollments)."
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_CLIENT_STAFF_CUSTOM,"The staff assigned to each client, with the agency's role label and dates, for the dashboard's Staff member filter. A filter only; ships empty with Credible (primary employee assignments) and NextGen (primary care provider) examples."
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_DX_CUSTOM,"Client diagnoses used to find diagnosis-based exemptions, with rule-out and provisional diagnoses kept and marked; empty until the agency turns an example on."
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_CLAIM_DX_CUSTOM,Diagnoses on billed services with their position on the claim and the program billed under; empty until the agency turns an example on.
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_PAYER_TYPE_OVERRIDES_CUSTOM,Payers the agency marks Medicaid or Medicare (or takes out of either) when the module's payer type is wrong; the Covered by Medicaid and Medicare examples and the payer check read it. Ships empty.
 _MDD_JCT_X_HR1,_MDD_JCT_X_HR1_COVERED_BY_MEDICAID_CUSTOM,Medicaid (expansion) coverage periods; only these clients are subject to the requirement.
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_PAYERS_CUSTOM,The agency's payers with payer type.
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EX_DEPENDENTS_CUSTOM,Exemption: Dependents 13 and Under. One row per child of the client.
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_PAYERS_CUSTOM,"The agency's payers with the module's payer type, financial class and active client count (corrections go in the payer type overrides)."
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EX_DEPENDENTS_CUSTOM,"Exemption: Dependents. One row per child of the client: a birth date 13 or under is exempt; a blank birth date is Needs review, never exempt (the Review: Dependents section is merged here)."
 _MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EX_DISABLED_DEPENDENTS_CUSTOM,Exemption: Disabled Dependents (caregiver of a disabled individual).
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EX_PREGNANCY_CUSTOM,Exemption: Pregnancy and Postpartum.
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EX_VISUALLY_IMPAIRED_CUSTOM,Exemption: Visually Impaired (blind under SSA 1614).
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EX_DISABILITY_CUSTOM,"Exemption: Disability (disabled under SSA 1614, for example on SSI or SSDI)."
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EX_IDD_CUSTOM,Exemption: intellectual or developmental disability.
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EX_PHYSICAL_DISABILITY_CUSTOM,Exemption: physical disability that impairs activities of daily living.
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EX_SUD_CUSTOM,"Exemption: substance use disorder, or a drug or alcohol treatment program."
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EX_MENTAL_DISORDER_CUSTOM,Exemption: disabling mental disorder.
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EX_SERIOUS_CONDITION_CUSTOM,Exemption: serious or complex medical condition.
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EX_MEDICARE_CUSTOM,Exemption: entitled to or enrolled in Medicare (default: the module's Medicare plans).
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EX_AIAN_CUSTOM,"Exemption: American Indian or Alaska Native (Recognized), per 42 CFR 447.51."
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EX_VETERAN_CUSTOM,Exemption: veteran with a disability rated as total.
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EX_SNAP_TANF_CUSTOM,Exemption: meets SNAP or TANF work requirements.
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EX_FOSTER_YOUTH_CUSTOM,Exemption: former foster youth (exempt until the 26th birthday).
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EX_INCARCERATION_CUSTOM,"Exemption: incarceration, plus three months after release."
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EX_HARDSHIP_CUSTOM,Exemption: short-term hardship (state option).
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_MTR_EMPLOYMENT_CUSTOM,Meeting the Requirement: Employment.
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_MTR_COMMUNITY_SERVICE_CUSTOM,Meeting the Requirement: Community Service.
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_MTR_EDUCATION_CUSTOM,Meeting the Requirement: Education.
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_MTR_WORK_PROGRAM_CUSTOM,Meeting the Requirement: Work Program.
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_RV_DEPENDENTS_CUSTOM,Review: the client has children but no birth dates.
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_RV_AIAN_CUSTOM,Review: self-reported American Indian or Alaska Native race (default from the module).
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_RV_EMPLOYMENT_CUSTOM,Review: part time or unknown work hours.
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_DX_LIST,Hard-coded default diagnosis lists per exemption with tiers (MDD defaults; replace with the state list).
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_STATES,Hard-coded state table: postpartum days per state and DC (KFF tracker as of 07/15/2026; check at each release).
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_CLIENTS,"Per client: date of birth, the normalized Medicaid state with any issue, and that state's postpartum days."
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EX_PREGNANCY_CUSTOM,"Exemption: Pregnancy and Postpartum. One date per pregnancy (expected due date, birth, miscarriage or abortion); a blank date means currently pregnant."
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EX_SUD_TREATMENT_CUSTOM,"Exemption: Drug or Alcohol Treatment Program (42 CFR 435.554(c)(8)): enrollment in a treatment program run by a private nonprofit or a public community mental health center, level unknown (the programs table is the preferred route). Separate from substance use disorder as medically frail."
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_PROGRAMS_CUSTOM,"The agency's programs, each with its exemption type, so a billed service in a drug or alcohol (or, in Kentucky, mental health) treatment program exempts the client for that month. Nonprofit or public community mental health centers only; ships empty."
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EX_MEDICARE_CUSTOM,"Exemption: Medicare. Any Medicare plan the client has (payer type Medicare), with no Part A or Part B split; separate from the age scope."
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EX_AIAN_CUSTOM,"Exemption: American Indian or Alaska Native (Recognized), per 42 CFR 447.51. No default: filled only when the agency records tribal membership or IHS or tribal health eligibility directly. Race is never used."
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EX_INCARCERATION_CUSTOM,"Exemption: incarceration, plus the months after release of the client's Medicaid state (federal 3; IA, WI, OR 4)."
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EX_HARDSHIP_CUSTOM,"Exemption: short-term hardship (state option), counted only where the client's Medicaid state adopted it. Hardship type required; several rows per client allowed."
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EX_SNAP_TANF_RECEIPT_CUSTOM,"Exemption: SNAP or TANF receipt, a state exception beyond the federal rule that counts only where the state adds it (Maine). Ships empty."
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_MTR_EMPLOYMENT_CUSTOM,"Meeting the Requirement: Employment, as of the last time the agency asked."
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_MTR_EDUCATION_CUSTOM,"Meeting the Requirement: Education, as of the last time the agency asked (full-time student, 12 or more credit hours)."
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_MTR_WORK_PROGRAM_CUSTOM,Meeting the Requirement: Work Program the agency runs itself.
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_SURVEY_ANSWERS_CUSTOM,"The client's own answers to the text outreach survey, one row per answer, with when it was answered and when it expires. Ships empty; sending is not built yet."
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_DX_LIST,"Hard-coded diagnosis lists by state with tiers: MDD's default list, plus the published lists of Connecticut, Indiana, Montana, Nebraska, Pennsylvania, Utah and Washington (preloaded 11/29/2026). A state's own tiers are kept where it publishes them; where it does not, MDD picked the Tier 1 subset (only diagnoses that are disabling on their own). Medically frail rows sit under the law's five groups. Only Tier 1 marks anyone exempt."
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_STATES,"Hard-coded state table: postpartum length per state and DC as a number plus a unit, Months or Days, in the state's own unit (KFF tracker as of 07/15/2026: 12 months, Arkansas 60 days; Maryland 4 months and Virginia 60 days, their shorter group's period, as of 11/29/2026; postpartum is one rule with a per-state length, no separate groups, and never uses gender or sex), whether the state's own diagnosis list may be used, the age range, and the state rules from the 11/29/2026 state research (treatment level, mental health treatment, months after release, hardship, application and renewal look-back, renewals, SNAP or TANF receipt, self-attestation). Check at each release."
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_CLIENTS,"Per client: date of birth, the normalized Medicaid state with any issue, that state's postpartum length and unit, age range and other state rules (defaults when the state is blank or unknown), and the diagnosis list the client is judged by."
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_DX_CLAIM_STATUS,"Per client per diagnosis exemption: whether a qualifying Tier 1 diagnosis was billed in position 1, only in a lower position, or never, since the claims check start date."
 _MDD_JCT_X_HR1,_MDD_JCT_X_HR1_MONTHS,The months the dashboard shows.
 _MDD_JCT_X_HR1,_MDD_JCT_X_HR1_MEDICAID_MONTHS,"Client months covered by Medicaid, with the next renewal and look-back window."
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EXEMPTIONS,Per-exemption detail: each piece of exemption or review evidence that applies to a client Medicaid month.
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_ACTIVITIES,"Qualifying activities (work, community service, education, work program) per client Medicaid month."
-_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_CLIENT_MONTHS,"Per client per Medicaid month: HR1 status, exemptions, review reasons, estimated hours and earnings, and next renewal."
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_SURVEY_ANSWER_MONTHS,"Per client per Medicaid month per question: the client's current survey answer (latest answered on or before the month and not expired), read into a value, number or date."
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_EXEMPTIONS,"Per-exemption detail: each piece of exemption, review or unconfirmed-diagnosis evidence that applies to a client Medicaid month; Client survey answers are their own source, with [Answer Expires]."
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_ACTIVITIES,"Qualifying activities (work, education, work program) per client Medicaid month; each counts only on its own."
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_CLIENT_MONTHS,"Per client per Medicaid month: HR1 status (Not subject outside ages 19 to 64), exemptions, review reasons, diagnosis claim status, activities, a path forward for at-risk months, and next renewal, and the text survey columns (eligible, sent, answered, covered by an answer, answers expiring, no survey answer)."
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_CLIENT_PROGRAMS,"Per client per Medicaid month per program the client is enrolled in that month, for the dashboard's Program filter (keyed by Client Month ID). A filter only."
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_CLIENT_STAFF,"Per client per Medicaid month per staff member and role assigned that month, for the dashboard's Staff member filter (keyed by Client Month ID). A filter only."
+_MDD_JCT_X_HR1,_MDD_JCT_X_HR1_PAYER_CHECK,"Per payer: the module's payer type, the agency's override, the final type, financial class, active clients, and whether the payer looks like Medicaid but is not typed Medicaid (a list of payers to ask the agency about)."
+_MDD_JCT_X_MESSENGER,_MDD_JCT_X_MESSENGER_TRIGGERS,"Central ledger of every message Messenger has been asked to send, one row per medium, source and app trigger ID. Messenger claims the row before it sends (status processing) and a burned trigger is never sent again."
+_MDD_JCT_X_MESSENGER,_MDD_JCT_X_MESSENGER_MESSAGES,"Shared archive of every send attempt for texts and emails from every source, including cap blocks, opt-out blocks and dry runs."
+_MDD_JCT_X_MESSENGER,_MDD_JCT_X_MESSENGER_OPT_OUTS,"STOP and START state per phone that Twilio has blocked (error 21610). One STOP blocks the phone for every source. Holds only the latest opt-out or opt-in keyword and its date, never other message text."
+_MDD_JCT_X_MESSENGER,_MDD_JCT_X_MESSENGER_OUTCOMES,"Hard-coded list of message outcomes: level, whether each burns the trigger and whether it counts toward the daily cap. Rebuilt every run."
+_MDD_JCT_X_MESSENGER,_MDD_JCT_X_MESSENGER_CAPS,Hard-coded ceiling per medium across every source combined: 4 texts per phone and 4 emails per address per 24 hours. Rebuilt every run.
 _MDD_JCT_X_MYRC,_MDD_JCT_X_MYRC_CLIENTS,A person whose information is included in the agency's MyRC extract.
 _MDD_JCT_X_MYRC,_MDD_JCT_X_MYRC_CLIENT_ADDRESSES,A distinct address associated with a client.
 _MDD_JCT_X_MYRC,_MDD_JCT_X_MYRC_CLIENT_PHONES,A distinct telephone contact value associated with a client.
@@ -541,3 +537,13 @@ _MDD_JCT_X_MYRC,_MDD_JCT_X_MYRC_PROGRAMS,An agency program in which a client may
 _MDD_JCT_X_MYRC,_MDD_JCT_X_MYRC_ENROLLMENTS,A client's participation in an agency program. A client may have multiple enrollments.
 _MDD_JCT_X_MYRC,_MDD_JCT_X_MYRC_ENROLLMENT_PROVIDERS,"Relationship rows linking enrollments to distinct provider assignments. Multiple providers, including multiple primary providers, may exist for one enrollment."
 _MDD_JCT_X_MYRC,_MDD_JCT_X_MYRC_ENROLLMENT_REFERRALS,Relationship rows linking enrollments to distinct referral records. Multiple referrals may exist for one enrollment.
+_MDD_JCT_X_REMINDERS,_MDD_JCT_X_REMINDERS_EHR_CLIENTS,"Every client the agency supplied, with formatted phone, email, reminder preference read as a channel, age, validation results and the reason a valid client gets no reminders."
+_MDD_JCT_X_REMINDERS,_MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS,"Every appointment the agency supplied, with parsed times, staff names, back-to-back collapse and validation results."
+_MDD_JCT_X_REMINDERS,_MDD_JCT_X_REMINDERS_RECIPIENTS,"Everyone who gets a client's reminders (the client and any extra recipients), with phone and email, sharing flags and the phone and email problems that stop texts or emails."
+_MDD_JCT_X_REMINDERS,_MDD_JCT_X_REMINDERS_EHR_CLIENTS_VALIDATION,"Each client validation message, one row per message, with a no-errors row for clean clients."
+_MDD_JCT_X_REMINDERS,_MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS_VALIDATION,"Each appointment validation message, one row per message, with a no-errors row for clean appointments."
+_MDD_JCT_X_REMINDERS,_MDD_JCT_X_REMINDERS_SETTINGS,"One row of reminder settings from the agency specifics: go-live, slots, caps, languages, text and email templates, build time and template warnings."
+_MDD_JCT_X_REMINDERS,_MDD_JCT_X_REMINDERS_QUEUE,"The send queue: one row per appointment, reminder slot, recipient and medium (Text or Email) from today forward, with the filled message and subject, status and plain-English reason. Apps/Reminders.py sends Eligible and Waiting rows due today through Messenger.py."
+_MDD_JCT_X_REMINDERS,_MDD_JCT_X_REMINDERS_HISTORY,"One row per Messenger attempt for a reminder, text and email, dry runs included and flagged, from the Messenger archive (_MDD_JCT_X_MESSENGER_MESSAGES). Bounce-backs are not tracked."
+_MDD_JCT_X_REMINDERS,_MDD_JCT_X_REMINDERS_EHR_CLIENTS_DEDUPLICATED,"One row per client ID from _MDD_JCT_X_REMINDERS_EHR_CLIENTS, used for joins."
+_MDD_JCT_X_REMINDERS,_MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS_DEDUPLICATED,"One row per appointment ID from _MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS, used for joins."
