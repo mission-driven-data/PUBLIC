@@ -15479,7 +15479,7 @@ _MDD_JCT_X_CSS_PNP_SURVEY_QUESTION_RESPONSES,Survey Response Created Date Time,S
 _MDD_JCT_X_CSS_PNP_SURVEY_QUESTION_RESPONSES,Survey Response Created Date,Survey Response Created Date for the Survey Question Response entity.
 _MDD_JCT_X_CSS_PNP_SURVEY_QUESTION_RESPONSES,Survey Response Created Month,Survey Response Created Month for the Survey Question Response entity.
 _MDD_JCT_X_CSS_PNP_SURVEY_QUESTION_RESPONSES,Survey Response Created Year,Survey Response Created Year for the Survey Question Response entity.
-_MDD_JCT_X_HR1_METADATA,Parameter,"Name of the agency specifics variable, for example @hr1_check_frequency_months."
+_MDD_JCT_X_HR1_METADATA,Parameter,"Name of the agency specifics variable, for example @hr1_renewal_months_from_cutover."
 _MDD_JCT_X_HR1_METADATA,Value Text,Text value of the variable.
 _MDD_JCT_X_HR1_METADATA,Value Datetime,Date and time value of the variable.
 _MDD_JCT_X_HR1_METADATA,Value Integer,Whole number value of the variable.
@@ -15678,7 +15678,7 @@ _MDD_JCT_X_HR1_MEDICAID_MONTHS,Insurance Plan ID,Identifier of the client's Medi
 _MDD_JCT_X_HR1_MEDICAID_MONTHS,Payer ID,Identifier of the payer.
 _MDD_JCT_X_HR1_MEDICAID_MONTHS,Policy Number,Policy or case number of the Medicaid coverage (Berks: DHS case number).
 _MDD_JCT_X_HR1_MEDICAID_MONTHS,Next Renewal Date,Date the state next checks the client for the requirement.
-_MDD_JCT_X_HR1_MEDICAID_MONTHS,Next Renewal Date Source,Agency when the agency supplied the renewal date; Estimated when worked out from the plan start and the check frequency.
+_MDD_JCT_X_HR1_MEDICAID_MONTHS,Next Renewal Date Source,"Agency when the agency supplied the renewal date; Estimated when worked out from the plan start and the renewal cycle (every @hr1_renewal_months_before_cutover months, default 12, until a renewal lands on or after @hr1_renewal_cutover_date, default 01/01/2027, then every @hr1_renewal_months_from_cutover months, default 6)."
 _MDD_JCT_X_HR1_MEDICAID_MONTHS,In Look-Back Window,1 when the month falls in the renewal window of the client's Medicaid state ([Renewal Window Months] before the next renewal).
 _MDD_JCT_X_HR1_SURVEY_ANSWER_MONTHS,Client ID,"Identifier of the client, as text so Credible numbers and NextGen GUIDs fit one column; the same Client ID the JCT module uses."
 _MDD_JCT_X_HR1_SURVEY_ANSWER_MONTHS,Month Start,First day of the month.
@@ -15763,7 +15763,7 @@ _MDD_JCT_X_HR1_CLIENT_MONTHS,Dx List State,"The diagnosis list the client is jud
 _MDD_JCT_X_HR1_CLIENT_MONTHS,Insurance Plan ID,Identifier of the client's Medicaid insurance plan.
 _MDD_JCT_X_HR1_CLIENT_MONTHS,Payer ID,Identifier of the payer.
 _MDD_JCT_X_HR1_CLIENT_MONTHS,Next Renewal Date,Date the state next checks the client for the requirement.
-_MDD_JCT_X_HR1_CLIENT_MONTHS,Next Renewal Date Source,Agency when the agency supplied the renewal date; Estimated when worked out from the plan start and the check frequency.
+_MDD_JCT_X_HR1_CLIENT_MONTHS,Next Renewal Date Source,"Agency when the agency supplied the renewal date; Estimated when worked out from the plan start and the renewal cycle (every @hr1_renewal_months_before_cutover months, default 12, until a renewal lands on or after @hr1_renewal_cutover_date, default 01/01/2027, then every @hr1_renewal_months_from_cutover months, default 6)."
 _MDD_JCT_X_HR1_CLIENT_MONTHS,In Look-Back Window,1 when the month falls in the renewal window of the client's Medicaid state ([Renewal Window Months] before the next renewal).
 _MDD_JCT_X_HR1_CLIENT_MONTHS,Application Look-back Months,"Months before an application the state looks at: default 1; ID, IN, KY 3; NC 3 from 07/01/2027. On the client month table, the value in effect that month."
 _MDD_JCT_X_HR1_CLIENT_MONTHS,Renewal Months Required,"Months the client must meet the requirement within the renewal look-back window: default 1; IA 2; ID, IN, KY, MT, NC 3."
