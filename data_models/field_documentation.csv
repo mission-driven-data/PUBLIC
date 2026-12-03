@@ -1151,6 +1151,8 @@ _MDD_JCT_CREDIBLE_APPOINTMENTS,Appointment Start Fiscal Year (FY YYYY),
 _MDD_JCT_CREDIBLE_APPOINTMENTS,Appointment Billable,"Indicates whether or not a time span is billable, typically a service."
 _MDD_JCT_CREDIBLE_APPOINTMENTS,Appointment Duration (Minutes),The duration of the time span in minutes.
 _MDD_JCT_CREDIBLE_APPOINTMENTS,Appointment Duration (Hours),The duration of the time span in hours.
+_MDD_JCT_CREDIBLE_APPOINTMENTS,Appointment User Minutes,"The user's own minutes on a completed appointment (primary user only), with time shared between the user's overlapping appointments split evenly between them: four at once get a quarter each; A 9:00 to 10:00 and B 9:30 to 10:30 get 45 minutes each. Time between appointments counts for nothing, so a user's minutes add up to the clock time with at least one of their appointments running. Non-billable appointments count, and appointments running past midnight are handled whole. 0 for split secondaries (they repeat their split primary's time), appointments with no user and appointments whose end is not after their start. NULL for incomplete and planner appointments. Divide by 60 for hours. The services view shows it as [Service User Minutes]."
+_MDD_JCT_CREDIBLE_APPOINTMENTS,Appointment User Minutes Overlap Count,"The most appointments the user had running at once during this appointment, this one included: 1 when nothing overlapped it, 4 in a group of four. 0 when the appointment is left out of [Appointment User Minutes]. NULL for incomplete and planner appointments. The services view shows it as [Service User Minutes Overlap Count]."
 _MDD_JCT_CREDIBLE_APPOINTMENTS,POS ID,Unique ID of the POS.
 _MDD_JCT_CREDIBLE_APPOINTMENTS,Appointment Created Date,The date the Appointment record was created.
 _MDD_JCT_CREDIBLE_APPOINTMENTS,Appointment Updated Date,The date the Appointment record was last updated.
@@ -1566,6 +1568,8 @@ _MDD_JCT_CREDIBLE_APPOINTMENTS_COMPLETED,Appointment Start Fiscal Year (FY YYYY)
 _MDD_JCT_CREDIBLE_APPOINTMENTS_COMPLETED,Appointment Billable,"Indicates whether or not a time span is billable, typically a service."
 _MDD_JCT_CREDIBLE_APPOINTMENTS_COMPLETED,Appointment Duration (Minutes),The duration of the time span in minutes.
 _MDD_JCT_CREDIBLE_APPOINTMENTS_COMPLETED,Appointment Duration (Hours),The duration of the time span in hours.
+_MDD_JCT_CREDIBLE_APPOINTMENTS_COMPLETED,Appointment User Minutes,"The user's own minutes on a completed appointment (primary user only), with time shared between the user's overlapping appointments split evenly between them: four at once get a quarter each; A 9:00 to 10:00 and B 9:30 to 10:30 get 45 minutes each. Time between appointments counts for nothing, so a user's minutes add up to the clock time with at least one of their appointments running. Non-billable appointments count, and appointments running past midnight are handled whole. 0 for split secondaries (they repeat their split primary's time), appointments with no user and appointments whose end is not after their start. NULL for incomplete and planner appointments. Divide by 60 for hours. The services view shows it as [Service User Minutes]."
+_MDD_JCT_CREDIBLE_APPOINTMENTS_COMPLETED,Appointment User Minutes Overlap Count,"The most appointments the user had running at once during this appointment, this one included: 1 when nothing overlapped it, 4 in a group of four. 0 when the appointment is left out of [Appointment User Minutes]. NULL for incomplete and planner appointments. The services view shows it as [Service User Minutes Overlap Count]."
 _MDD_JCT_CREDIBLE_APPOINTMENTS_COMPLETED,POS ID,Unique ID of the POS.
 _MDD_JCT_CREDIBLE_APPOINTMENTS_COMPLETED,Appointment Created Date,The date the Appointment record was created.
 _MDD_JCT_CREDIBLE_APPOINTMENTS_COMPLETED,Appointment Updated Date,The date the Appointment record was last updated.
@@ -1644,6 +1648,19 @@ _MDD_JCT_CREDIBLE_APPOINTMENTS_FAMILIES,Appointment ID,Unique ID of the Appointm
 _MDD_JCT_CREDIBLE_APPOINTMENTS_FAMILIES,Roll Up Parent ID,Unique ID of the Roll Up Parent.
 _MDD_JCT_CREDIBLE_APPOINTMENTS_FAMILIES,Split Primary Appointment ID,Unique ID of the Split Primary Appointment.
 _MDD_JCT_CREDIBLE_APPOINTMENTS_FAMILIES,Split Secondary Appointment ID,Unique ID of the Split Secondary Appointment.
+_MDD_JCT_CREDIBLE_APPOINTMENT_USER_SPANS,Appointment ID,Unique ID of the Appointment.
+_MDD_JCT_CREDIBLE_APPOINTMENT_USER_SPANS,User ID,The appointment's primary user (ClientVisit.emp_id).
+_MDD_JCT_CREDIBLE_APPOINTMENT_USER_SPANS,Appointment Start,When the appointment started (ClientVisit.rev_timein).
+_MDD_JCT_CREDIBLE_APPOINTMENT_USER_SPANS,Appointment End,When the appointment ended (ClientVisit.rev_timeout).
+_MDD_JCT_CREDIBLE_APPOINTMENT_USER_INTERVALS,Appointment User Interval ID,"Row number of the interval, ordered by user and start time. Changes from night to night; the key is [User ID] and [Appointment User Interval Start]."
+_MDD_JCT_CREDIBLE_APPOINTMENT_USER_INTERVALS,User ID,The user whose time line this is.
+_MDD_JCT_CREDIBLE_APPOINTMENT_USER_INTERVALS,Appointment User Interval Start,When the interval starts: an appointment start or end time.
+_MDD_JCT_CREDIBLE_APPOINTMENT_USER_INTERVALS,Appointment User Interval End,When the interval ends: the user's next appointment start or end time.
+_MDD_JCT_CREDIBLE_APPOINTMENT_USER_INTERVALS,Appointment User Interval Minutes,Length of the interval in minutes.
+_MDD_JCT_CREDIBLE_APPOINTMENT_USER_INTERVALS,Appointment User Interval Appointment Count,How many of the user's appointments run during the whole interval (always 1 or more).
+_MDD_JCT_CREDIBLE_APPOINTMENT_USER_MINUTES,Appointment ID,Unique ID of the Appointment.
+_MDD_JCT_CREDIBLE_APPOINTMENT_USER_MINUTES,Appointment User Minutes,"The user's own minutes on a completed appointment (primary user only), with time shared between the user's overlapping appointments split evenly between them: four at once get a quarter each; A 9:00 to 10:00 and B 9:30 to 10:30 get 45 minutes each. Time between appointments counts for nothing, so a user's minutes add up to the clock time with at least one of their appointments running. Non-billable appointments count, and appointments running past midnight are handled whole. 0 for split secondaries (they repeat their split primary's time), appointments with no user and appointments whose end is not after their start. NULL for incomplete and planner appointments. Divide by 60 for hours. The services view shows it as [Service User Minutes]."
+_MDD_JCT_CREDIBLE_APPOINTMENT_USER_MINUTES,Appointment User Minutes Overlap Count,"The most appointments the user had running at once during this appointment, this one included: 1 when nothing overlapped it, 4 in a group of four. 0 when the appointment is left out of [Appointment User Minutes]. NULL for incomplete and planner appointments. The services view shows it as [Service User Minutes Overlap Count]."
 _MDD_JCT_CREDIBLE_APPOINTMENTS_INCOMPLETE,Appointment Draft ID,Unique ID of the Appointment Draft.
 _MDD_JCT_CREDIBLE_APPOINTMENTS_INCOMPLETE,Appointment ID,Unique ID of the Appointment.
 _MDD_JCT_CREDIBLE_APPOINTMENTS_INCOMPLETE,Appointment Tense,"Describes a category of services: employee visit, scheduled and completed, incomplete, scheduled and not started, and scheduled future appointment."
@@ -1657,6 +1674,8 @@ _MDD_JCT_CREDIBLE_APPOINTMENTS_INCOMPLETE,Appointment Start Fiscal Year (FY YYYY
 _MDD_JCT_CREDIBLE_APPOINTMENTS_INCOMPLETE,Appointment Billable,"Indicates whether or not a time span is billable, typically a service."
 _MDD_JCT_CREDIBLE_APPOINTMENTS_INCOMPLETE,Appointment Duration (Minutes),The duration of the time span in minutes.
 _MDD_JCT_CREDIBLE_APPOINTMENTS_INCOMPLETE,Appointment Duration (Hours),The duration of the time span in hours.
+_MDD_JCT_CREDIBLE_APPOINTMENTS_INCOMPLETE,Appointment User Minutes,"The user's own minutes on a completed appointment (primary user only), with time shared between the user's overlapping appointments split evenly between them: four at once get a quarter each; A 9:00 to 10:00 and B 9:30 to 10:30 get 45 minutes each. Time between appointments counts for nothing, so a user's minutes add up to the clock time with at least one of their appointments running. Non-billable appointments count, and appointments running past midnight are handled whole. 0 for split secondaries (they repeat their split primary's time), appointments with no user and appointments whose end is not after their start. NULL for incomplete and planner appointments. Divide by 60 for hours. The services view shows it as [Service User Minutes]."
+_MDD_JCT_CREDIBLE_APPOINTMENTS_INCOMPLETE,Appointment User Minutes Overlap Count,"The most appointments the user had running at once during this appointment, this one included: 1 when nothing overlapped it, 4 in a group of four. 0 when the appointment is left out of [Appointment User Minutes]. NULL for incomplete and planner appointments. The services view shows it as [Service User Minutes Overlap Count]."
 _MDD_JCT_CREDIBLE_APPOINTMENTS_INCOMPLETE,POS ID,Unique ID of the POS.
 _MDD_JCT_CREDIBLE_APPOINTMENTS_INCOMPLETE,Appointment Created Date,The date the Appointment record was created.
 _MDD_JCT_CREDIBLE_APPOINTMENTS_INCOMPLETE,Appointment Updated Date,The date the Appointment record was last updated.
@@ -1744,6 +1763,8 @@ _MDD_JCT_CREDIBLE_APPOINTMENTS_PLANNER,Appointment Start Fiscal Year (FY YYYY),
 _MDD_JCT_CREDIBLE_APPOINTMENTS_PLANNER,Appointment Billable,"Indicates whether or not a time span is billable, typically a service."
 _MDD_JCT_CREDIBLE_APPOINTMENTS_PLANNER,Appointment Duration (Minutes),The duration of the time span in minutes.
 _MDD_JCT_CREDIBLE_APPOINTMENTS_PLANNER,Appointment Duration (Hours),The duration of the time span in hours.
+_MDD_JCT_CREDIBLE_APPOINTMENTS_PLANNER,Appointment User Minutes,"The user's own minutes on a completed appointment (primary user only), with time shared between the user's overlapping appointments split evenly between them: four at once get a quarter each; A 9:00 to 10:00 and B 9:30 to 10:30 get 45 minutes each. Time between appointments counts for nothing, so a user's minutes add up to the clock time with at least one of their appointments running. Non-billable appointments count, and appointments running past midnight are handled whole. 0 for split secondaries (they repeat their split primary's time), appointments with no user and appointments whose end is not after their start. NULL for incomplete and planner appointments. Divide by 60 for hours. The services view shows it as [Service User Minutes]."
+_MDD_JCT_CREDIBLE_APPOINTMENTS_PLANNER,Appointment User Minutes Overlap Count,"The most appointments the user had running at once during this appointment, this one included: 1 when nothing overlapped it, 4 in a group of four. 0 when the appointment is left out of [Appointment User Minutes]. NULL for incomplete and planner appointments. The services view shows it as [Service User Minutes Overlap Count]."
 _MDD_JCT_CREDIBLE_APPOINTMENTS_PLANNER,POS ID,Unique ID of the POS.
 _MDD_JCT_CREDIBLE_APPOINTMENTS_PLANNER,Appointment Created Date,The date the Appointment record was created.
 _MDD_JCT_CREDIBLE_APPOINTMENTS_PLANNER,Appointment Updated Date,The date the Appointment record was last updated.
@@ -2373,7 +2394,7 @@ _MDD_JCT_CREDIBLE_CLIENTS,Client Age in Hours,The individual's age in hours.
 _MDD_JCT_CREDIBLE_CLIENTS,Client Age in Days,The individual's age in days. The client's age expressed in days based on date of birth.
 _MDD_JCT_CREDIBLE_CLIENTS,Client Age in Months,The individual's age in months. The client's age expressed in months based on date of birth.
 _MDD_JCT_CREDIBLE_CLIENTS,Client Age in Years,The individual's age in exact years (in decimals). The client's age expressed in years based on date of birth.
-_MDD_JCT_CREDIBLE_CLIENTS,Client Age In Years Old Difference,The calculation flag that indicates whether the individual's birthday has passed for this year. Will be a 1 or a 0.
+_MDD_JCT_CREDIBLE_CLIENTS,Client Age In Years Old Difference,"The birthday adjustment added to the year difference to give [Client Age In Years Old]: -1 when the individual's birthday has not come yet this year, otherwise 0."
 _MDD_JCT_CREDIBLE_CLIENTS,Client Status,"The individual's status in the system, typically ""active"", ""inactive"", or ""pending"". The client status value as recorded."
 _MDD_JCT_CREDIBLE_CLIENTS,Client Status ID,Unique ID of the Client Status.
 _MDD_JCT_CREDIBLE_CLIENTS,Client Is Active,A true or false value that indicates whether the individual is active in the system. Indicates whether the client is active.
@@ -8841,7 +8862,7 @@ _MDD_JCT_NEXTGEN_CLIENTS,Client Age in Hours,The individual's age in hours.
 _MDD_JCT_NEXTGEN_CLIENTS,Client Age in Days,The individual's age in days. The client's age expressed in days based on date of birth.
 _MDD_JCT_NEXTGEN_CLIENTS,Client Age in Months,The individual's age in months. The client's age expressed in months based on date of birth.
 _MDD_JCT_NEXTGEN_CLIENTS,Client Age in Years,The individual's age in exact years (in decimals). The client's age expressed in years based on date of birth.
-_MDD_JCT_NEXTGEN_CLIENTS,Client Age In Years Old Difference,The calculation flag that indicates whether the individual's birthday has passed for this year. Will be a 1 or a 0.
+_MDD_JCT_NEXTGEN_CLIENTS,Client Age In Years Old Difference,"The birthday adjustment added to the year difference to give [Client Age In Years Old]: -1 when the individual's birthday has not come yet this year, otherwise 0."
 _MDD_JCT_NEXTGEN_CLIENTS,Client Status,"The individual's status in the system, typically ""active"", ""inactive"", or ""pending"". The client status value as recorded."
 _MDD_JCT_NEXTGEN_CLIENTS,Client Status ID,Unique ID of the Client Status.
 _MDD_JCT_NEXTGEN_CLIENTS,Client Is Active,A true or false value that indicates whether the individual is active in the system. Indicates whether the client is active.
@@ -9043,7 +9064,7 @@ _MDD_JCT_NEXTGEN_CONTACTS,Client Age in Hours,The individual's age in hours.
 _MDD_JCT_NEXTGEN_CONTACTS,Client Age in Days,The individual's age in days. The client's age expressed in days based on date of birth.
 _MDD_JCT_NEXTGEN_CONTACTS,Client Age in Months,The individual's age in months. The client's age expressed in months based on date of birth.
 _MDD_JCT_NEXTGEN_CONTACTS,Client Age in Years,The individual's age in exact years (in decimals). The client's age expressed in years based on date of birth.
-_MDD_JCT_NEXTGEN_CONTACTS,Client Age In Years Old Difference,The calculation flag that indicates whether the individual's birthday has passed for this year. Will be a 1 or a 0.
+_MDD_JCT_NEXTGEN_CONTACTS,Client Age In Years Old Difference,"The birthday adjustment added to the year difference to give [Client Age In Years Old]: -1 when the individual's birthday has not come yet this year, otherwise 0."
 _MDD_JCT_NEXTGEN_CONTACTS,Client Status,"The individual's status in the system, typically ""active"", ""inactive"", or ""pending"". The client status value as recorded."
 _MDD_JCT_NEXTGEN_CONTACTS,Client Status ID,Unique ID of the Client Status.
 _MDD_JCT_NEXTGEN_CONTACTS,Client Is Active,A true or false value that indicates whether the individual is active in the system. Indicates whether the client is active.
@@ -9291,7 +9312,7 @@ _MDD_JCT_NEXTGEN_ENROLLMENTS,Client Age in Hours,The individual's age in hours.
 _MDD_JCT_NEXTGEN_ENROLLMENTS,Client Age in Days,The individual's age in days. The client's age expressed in days based on date of birth.
 _MDD_JCT_NEXTGEN_ENROLLMENTS,Client Age in Months,The individual's age in months. The client's age expressed in months based on date of birth.
 _MDD_JCT_NEXTGEN_ENROLLMENTS,Client Age in Years,The individual's age in exact years (in decimals). The client's age expressed in years based on date of birth.
-_MDD_JCT_NEXTGEN_ENROLLMENTS,Client Age In Years Old Difference,The calculation flag that indicates whether the individual's birthday has passed for this year. Will be a 1 or a 0.
+_MDD_JCT_NEXTGEN_ENROLLMENTS,Client Age In Years Old Difference,"The birthday adjustment added to the year difference to give [Client Age In Years Old]: -1 when the individual's birthday has not come yet this year, otherwise 0."
 _MDD_JCT_NEXTGEN_ENROLLMENTS,Client Status,"The individual's status in the system, typically ""active"", ""inactive"", or ""pending"". The client status value as recorded."
 _MDD_JCT_NEXTGEN_ENROLLMENTS,Client Status ID,Unique ID of the Client Status.
 _MDD_JCT_NEXTGEN_ENROLLMENTS,Client Is Active,A true or false value that indicates whether the individual is active in the system. Indicates whether the client is active.
@@ -9402,7 +9423,7 @@ _MDD_JCT_NEXTGEN_PROGRAM_MEMBERSHIP_CLIENTS,Client Age in Hours,The individual's
 _MDD_JCT_NEXTGEN_PROGRAM_MEMBERSHIP_CLIENTS,Client Age in Days,The individual's age in days. The client's age expressed in days based on date of birth.
 _MDD_JCT_NEXTGEN_PROGRAM_MEMBERSHIP_CLIENTS,Client Age in Months,The individual's age in months. The client's age expressed in months based on date of birth.
 _MDD_JCT_NEXTGEN_PROGRAM_MEMBERSHIP_CLIENTS,Client Age in Years,The individual's age in exact years (in decimals). The client's age expressed in years based on date of birth.
-_MDD_JCT_NEXTGEN_PROGRAM_MEMBERSHIP_CLIENTS,Client Age In Years Old Difference,The calculation flag that indicates whether the individual's birthday has passed for this year. Will be a 1 or a 0.
+_MDD_JCT_NEXTGEN_PROGRAM_MEMBERSHIP_CLIENTS,Client Age In Years Old Difference,"The birthday adjustment added to the year difference to give [Client Age In Years Old]: -1 when the individual's birthday has not come yet this year, otherwise 0."
 _MDD_JCT_NEXTGEN_PROGRAM_MEMBERSHIP_CLIENTS,Client Status,"The individual's status in the system, typically ""active"", ""inactive"", or ""pending"". The client status value as recorded."
 _MDD_JCT_NEXTGEN_PROGRAM_MEMBERSHIP_CLIENTS,Client Status ID,Unique ID of the Client Status.
 _MDD_JCT_NEXTGEN_PROGRAM_MEMBERSHIP_CLIENTS,Client Is Active,A true or false value that indicates whether the individual is active in the system. Indicates whether the client is active.
@@ -9803,7 +9824,7 @@ _MDD_JCT_NEXTGEN_SERVICES,Client Age in Hours,The individual's age in hours.
 _MDD_JCT_NEXTGEN_SERVICES,Client Age in Days,The individual's age in days. The client's age expressed in days based on date of birth.
 _MDD_JCT_NEXTGEN_SERVICES,Client Age in Months,The individual's age in months. The client's age expressed in months based on date of birth.
 _MDD_JCT_NEXTGEN_SERVICES,Client Age in Years,The individual's age in exact years (in decimals). The client's age expressed in years based on date of birth.
-_MDD_JCT_NEXTGEN_SERVICES,Client Age In Years Old Difference,The calculation flag that indicates whether the individual's birthday has passed for this year. Will be a 1 or a 0.
+_MDD_JCT_NEXTGEN_SERVICES,Client Age In Years Old Difference,"The birthday adjustment added to the year difference to give [Client Age In Years Old]: -1 when the individual's birthday has not come yet this year, otherwise 0."
 _MDD_JCT_NEXTGEN_SERVICES,Client Status,"The individual's status in the system, typically ""active"", ""inactive"", or ""pending"". The client status value as recorded."
 _MDD_JCT_NEXTGEN_SERVICES,Client Status ID,Unique ID of the Client Status.
 _MDD_JCT_NEXTGEN_SERVICES,Client Is Active,A true or false value that indicates whether the individual is active in the system. Indicates whether the client is active.
@@ -10185,7 +10206,7 @@ _MDD_JCT_NEXTGEN_CLIENT_MEDS,Client Age in Hours,The individual's age in hours.
 _MDD_JCT_NEXTGEN_CLIENT_MEDS,Client Age in Days,The individual's age in days. The client's age expressed in days based on date of birth.
 _MDD_JCT_NEXTGEN_CLIENT_MEDS,Client Age in Months,The individual's age in months. The client's age expressed in months based on date of birth.
 _MDD_JCT_NEXTGEN_CLIENT_MEDS,Client Age in Years,The individual's age in exact years (in decimals). The client's age expressed in years based on date of birth.
-_MDD_JCT_NEXTGEN_CLIENT_MEDS,Client Age In Years Old Difference,The calculation flag that indicates whether the individual's birthday has passed for this year. Will be a 1 or a 0.
+_MDD_JCT_NEXTGEN_CLIENT_MEDS,Client Age In Years Old Difference,"The birthday adjustment added to the year difference to give [Client Age In Years Old]: -1 when the individual's birthday has not come yet this year, otherwise 0."
 _MDD_JCT_NEXTGEN_CLIENT_MEDS,Client Status,"The individual's status in the system, typically ""active"", ""inactive"", or ""pending"". The client status value as recorded."
 _MDD_JCT_NEXTGEN_CLIENT_MEDS,Client Status ID,Unique ID of the Client Status.
 _MDD_JCT_NEXTGEN_CLIENT_MEDS,Client Is Active,A true or false value that indicates whether the individual is active in the system. Indicates whether the client is active.
@@ -10348,7 +10369,7 @@ _MDD_JCT_NEXTGEN_ORDERS,Client Age in Hours,The individual's age in hours.
 _MDD_JCT_NEXTGEN_ORDERS,Client Age in Days,The individual's age in days. The client's age expressed in days based on date of birth.
 _MDD_JCT_NEXTGEN_ORDERS,Client Age in Months,The individual's age in months. The client's age expressed in months based on date of birth.
 _MDD_JCT_NEXTGEN_ORDERS,Client Age in Years,The individual's age in exact years (in decimals). The client's age expressed in years based on date of birth.
-_MDD_JCT_NEXTGEN_ORDERS,Client Age In Years Old Difference,The calculation flag that indicates whether the individual's birthday has passed for this year. Will be a 1 or a 0.
+_MDD_JCT_NEXTGEN_ORDERS,Client Age In Years Old Difference,"The birthday adjustment added to the year difference to give [Client Age In Years Old]: -1 when the individual's birthday has not come yet this year, otherwise 0."
 _MDD_JCT_NEXTGEN_ORDERS,Client Status,"The individual's status in the system, typically ""active"", ""inactive"", or ""pending"". The client status value as recorded."
 _MDD_JCT_NEXTGEN_ORDERS,Client Status ID,Unique ID of the Client Status.
 _MDD_JCT_NEXTGEN_ORDERS,Client Is Active,A true or false value that indicates whether the individual is active in the system. Indicates whether the client is active.
@@ -10469,7 +10490,7 @@ _MDD_JCT_NEXTGEN_ORDER_ITEMS,Client Age in Hours,The individual's age in hours.
 _MDD_JCT_NEXTGEN_ORDER_ITEMS,Client Age in Days,The individual's age in days. The client's age expressed in days based on date of birth.
 _MDD_JCT_NEXTGEN_ORDER_ITEMS,Client Age in Months,The individual's age in months. The client's age expressed in months based on date of birth.
 _MDD_JCT_NEXTGEN_ORDER_ITEMS,Client Age in Years,The individual's age in exact years (in decimals). The client's age expressed in years based on date of birth.
-_MDD_JCT_NEXTGEN_ORDER_ITEMS,Client Age In Years Old Difference,The calculation flag that indicates whether the individual's birthday has passed for this year. Will be a 1 or a 0.
+_MDD_JCT_NEXTGEN_ORDER_ITEMS,Client Age In Years Old Difference,"The birthday adjustment added to the year difference to give [Client Age In Years Old]: -1 when the individual's birthday has not come yet this year, otherwise 0."
 _MDD_JCT_NEXTGEN_ORDER_ITEMS,Client Status,"The individual's status in the system, typically ""active"", ""inactive"", or ""pending"". The client status value as recorded."
 _MDD_JCT_NEXTGEN_ORDER_ITEMS,Client Status ID,Unique ID of the Client Status.
 _MDD_JCT_NEXTGEN_ORDER_ITEMS,Client Is Active,A true or false value that indicates whether the individual is active in the system. Indicates whether the client is active.
@@ -10633,7 +10654,7 @@ _MDD_JCT_NEXTGEN_CLIENT_LAB_TESTS,Client Age in Hours,The individual's age in ho
 _MDD_JCT_NEXTGEN_CLIENT_LAB_TESTS,Client Age in Days,The individual's age in days. The client's age expressed in days based on date of birth.
 _MDD_JCT_NEXTGEN_CLIENT_LAB_TESTS,Client Age in Months,The individual's age in months. The client's age expressed in months based on date of birth.
 _MDD_JCT_NEXTGEN_CLIENT_LAB_TESTS,Client Age in Years,The individual's age in exact years (in decimals). The client's age expressed in years based on date of birth.
-_MDD_JCT_NEXTGEN_CLIENT_LAB_TESTS,Client Age In Years Old Difference,The calculation flag that indicates whether the individual's birthday has passed for this year. Will be a 1 or a 0.
+_MDD_JCT_NEXTGEN_CLIENT_LAB_TESTS,Client Age In Years Old Difference,"The birthday adjustment added to the year difference to give [Client Age In Years Old]: -1 when the individual's birthday has not come yet this year, otherwise 0."
 _MDD_JCT_NEXTGEN_CLIENT_LAB_TESTS,Client Status,"The individual's status in the system, typically ""active"", ""inactive"", or ""pending"". The client status value as recorded."
 _MDD_JCT_NEXTGEN_CLIENT_LAB_TESTS,Client Status ID,Unique ID of the Client Status.
 _MDD_JCT_NEXTGEN_CLIENT_LAB_TESTS,Client Is Active,A true or false value that indicates whether the individual is active in the system. Indicates whether the client is active.
@@ -10793,7 +10814,7 @@ _MDD_JCT_NEXTGEN_CLIENT_LAB_TEST_RESULTS,Client Age in Hours,The individual's ag
 _MDD_JCT_NEXTGEN_CLIENT_LAB_TEST_RESULTS,Client Age in Days,The individual's age in days. The client's age expressed in days based on date of birth.
 _MDD_JCT_NEXTGEN_CLIENT_LAB_TEST_RESULTS,Client Age in Months,The individual's age in months. The client's age expressed in months based on date of birth.
 _MDD_JCT_NEXTGEN_CLIENT_LAB_TEST_RESULTS,Client Age in Years,The individual's age in exact years (in decimals). The client's age expressed in years based on date of birth.
-_MDD_JCT_NEXTGEN_CLIENT_LAB_TEST_RESULTS,Client Age In Years Old Difference,The calculation flag that indicates whether the individual's birthday has passed for this year. Will be a 1 or a 0.
+_MDD_JCT_NEXTGEN_CLIENT_LAB_TEST_RESULTS,Client Age In Years Old Difference,"The birthday adjustment added to the year difference to give [Client Age In Years Old]: -1 when the individual's birthday has not come yet this year, otherwise 0."
 _MDD_JCT_NEXTGEN_CLIENT_LAB_TEST_RESULTS,Client Status,"The individual's status in the system, typically ""active"", ""inactive"", or ""pending"". The client status value as recorded."
 _MDD_JCT_NEXTGEN_CLIENT_LAB_TEST_RESULTS,Client Status ID,Unique ID of the Client Status.
 _MDD_JCT_NEXTGEN_CLIENT_LAB_TEST_RESULTS,Client Is Active,A true or false value that indicates whether the individual is active in the system. Indicates whether the client is active.
@@ -11026,7 +11047,7 @@ _MDD_JCT_NEXTGEN_INSURANCE_PLANS,Client Age in Hours,The individual's age in hou
 _MDD_JCT_NEXTGEN_INSURANCE_PLANS,Client Age in Days,The individual's age in days. The client's age expressed in days based on date of birth.
 _MDD_JCT_NEXTGEN_INSURANCE_PLANS,Client Age in Months,The individual's age in months. The client's age expressed in months based on date of birth.
 _MDD_JCT_NEXTGEN_INSURANCE_PLANS,Client Age in Years,The individual's age in exact years (in decimals). The client's age expressed in years based on date of birth.
-_MDD_JCT_NEXTGEN_INSURANCE_PLANS,Client Age In Years Old Difference,The calculation flag that indicates whether the individual's birthday has passed for this year. Will be a 1 or a 0.
+_MDD_JCT_NEXTGEN_INSURANCE_PLANS,Client Age In Years Old Difference,"The birthday adjustment added to the year difference to give [Client Age In Years Old]: -1 when the individual's birthday has not come yet this year, otherwise 0."
 _MDD_JCT_NEXTGEN_INSURANCE_PLANS,Client Status,"The individual's status in the system, typically ""active"", ""inactive"", or ""pending"". The client status value as recorded."
 _MDD_JCT_NEXTGEN_INSURANCE_PLANS,Client Status ID,Unique ID of the Client Status.
 _MDD_JCT_NEXTGEN_INSURANCE_PLANS,Client Is Active,A true or false value that indicates whether the individual is active in the system. Indicates whether the client is active.
@@ -12291,19 +12312,23 @@ _MDD_JCT_RIPPLING_RLS_SUPERVISORY_HIERARCHY,Supervisor Employee ID,Canonical Emp
 _MDD_JCT_RIPPLING_RLS_SUPERVISORY,Employee ID,"Canonical employee identifier used by this module; it is the Rippling Worker ID when a worker exists, otherwise USER_ followed by the Rippling User ID."
 _MDD_JCT_RIPPLING_RLS_SUPERVISORY,RLS String,Pipe-delimited list of work email addresses authorized by the supervisory hierarchy to view records associated with the employee.
 _MDD_JCT_RIPPLING_RLS_SUPERVISORY,Employee ID Agency,Worker number assigned within the organization.
-_MDD_JCT_X_ALERTS,Alert ID,"Deterministic identifier for one recipient of one alert event, derived from the Trigger ID and the recipient's phone, email and channel."
-_MDD_JCT_X_ALERTS,Alert Source,Comma-separated list of schema-qualified dbo tables or views that named this recipient for the alert event.
+_MDD_JCT_X_ALERTS,Alert ID,"The source's own key for one alert event, used as given with no hash. Apps/Alerts.py sends an Alert ID once and never again once it is closed in _MDD_JCT_X_ALERTS_LEDGER, even when its recipients change."
+_MDD_JCT_X_ALERTS,Alert Recipient Number,"The recipient's number within its Alert ID, from 1."
+_MDD_JCT_X_ALERTS,Alert Recipient Key,The queue row key: the Alert ID plus the recipient number.
+_MDD_JCT_X_ALERTS,Alert Source,Comma-separated list of schema-qualified dbo tables or views that named this recipient for the Alert ID.
+_MDD_JCT_X_ALERTS,Alert Name,"Optional title-case name for the alert, the same on every row of its Alert ID. Not part of the email data table. Rows of one Alert ID that disagree fail validation (ALERT_NAME_CONFLICT)."
+_MDD_JCT_X_ALERTS,Alert Display Name,"What the dashboard shows for the alert: [Alert Name], or [Alert Source] when there is no name."
 _MDD_JCT_X_ALERTS,Alert JCT,Indicates that the source records are eligible for JCT Alerts processing. Rows in this table have this value normalized to true.
-_MDD_JCT_X_ALERTS,Trigger ID,Globally unique identifier supplied by source data for the logical alert event. JCT Alerts uses this value alone to determine whether the event has already been processed.
-_MDD_JCT_X_ALERTS,Alert Recipient Phone,"The recipient's phone as the source gave it, trimmed. Texted when [Alert Recipient Channel] includes Text; not checked otherwise."
+_MDD_JCT_X_ALERTS,Alert Recipient Phone,"One phone as the source gave it, trimmed: one item of a comma-separated list. Every phone is its own recipient, texted on its own row with [Alert Recipient Channel] Text. NULL on an email row."
 _MDD_JCT_X_ALERTS,Alert Recipient Phone Formatted,"The phone formatted for texting by dbo._MDD_JCT_PHONE_FORMAT_FN, or NULL when it cannot be formatted."
 _MDD_JCT_X_ALERTS,Alert Recipient Phone Digits,"The last 10 digits of the formatted phone, the key Messenger's ledger and opt-out table use."
-_MDD_JCT_X_ALERTS,Alert Recipient Email,"The recipient's email as the source gave it, trimmed and in lower case. Emailed when [Alert Recipient Channel] includes Email; not checked otherwise."
+_MDD_JCT_X_ALERTS,Alert Recipient Email,"One email as the source gave it, trimmed: one item of a comma-separated list. Every email is its own recipient, emailed on its own row with [Alert Recipient Channel] Email. NULL on a phone row."
 _MDD_JCT_X_ALERTS,Alert Recipient Email Formatted,"The email when it passes the same address check CSS uses for a client email, otherwise NULL."
-_MDD_JCT_X_ALERTS,Alert Recipient Channel Original,"The channel exactly as the source gave it, trimmed."
-_MDD_JCT_X_ALERTS,Alert Recipient Channel,"How the recipient asked to be reached: Text, Email, or Text and Email. NULL when the source gave anything else, which makes the recipient Invalid."
-_MDD_JCT_X_ALERTS,Alert Recipient Status,"Valid when the recipient can be reached on every medium its channel asks for; otherwise Invalid, and nothing is sent to the recipient."
-_MDD_JCT_X_ALERTS,Alert Recipient Status Message,"Plain-English reason an Invalid recipient gets nothing, NULL for a Valid one. The phone is checked only when the channel includes Text, the email only when it includes Email."
+_MDD_JCT_X_ALERTS,Alert Recipient Channel Original,"The channel exactly as the source gave it, trimmed. NULL when the source has no channel column or left it blank."
+_MDD_JCT_X_ALERTS,Alert Recipient Channel,"The medium of this row's one address: Text for a phone, Email for an email. A filled source channel decides which addresses become rows (Text: the phones; Email: the emails; Text and Email: both); a medium it needs that the row has no address for gives one Invalid row on that medium. A blank or missing channel sends every address on its own medium; with no address at all, the only recipient column the source has gives the medium. NULL when a filled channel is not Text, Email, or Text and Email, or the row has no phone and no email; either makes the recipient Invalid."
+_MDD_JCT_X_ALERTS,Alert Recipient Channel Inferred,1 when the source gave no channel for this recipient and the extension inferred it; 0 when the source gave one.
+_MDD_JCT_X_ALERTS,Alert Recipient Status,"Valid when the row's address can be reached on its medium; otherwise Invalid, and nothing is sent to the recipient."
+_MDD_JCT_X_ALERTS,Alert Recipient Status Message,"Plain-English reason an Invalid recipient gets nothing, NULL for a Valid one. The phone is checked only when the channel includes Text, the email only when it includes Email. A valid email whose domain (the text after the @, in any case) is not exactly one of the allowed email domains is Invalid; a subdomain needs its own entry. A valid phone that is not in _MDD_JCT_X_ALERTS_ALLOWED_PHONES (compared by its last 10 digits) is Invalid, and with an empty list every text recipient is."
 _MDD_JCT_X_ALERTS,Alert Go Live Status,"Before Go Live when the build ran before the agency's Alerts go-live date (or the date is missing), Live on or after it. For the dashboard only: it is its own column, never a value of [Alert Recipient Status], so Alerts.py keeps a held recipient open and sends it on go-live day."
 _MDD_JCT_X_ALERTS,Alert Go Live Status Message,"Plain-English line for [Alert Go Live Status], naming the go-live date."
 _MDD_JCT_X_ALERTS,Alert Subject,Optional email subject supplied by the alert source; also the first line of the alert text.
@@ -12313,21 +12338,43 @@ _MDD_JCT_X_ALERTS,Alert Include Fields,Optional ordered list of source data fiel
 _MDD_JCT_X_ALERTS,Alert Exclude Fields,Optional list of source data fields that must be omitted from the generated alert detail table.
 _MDD_JCT_X_ALERTS,Alert CTA Label,Optional text supplied by the alert source for the email call-to-action button.
 _MDD_JCT_X_ALERTS,Alert CTA Link,Optional destination link supplied by the alert source for the email call-to-action button.
-_MDD_JCT_X_ALERTS,Alert Data,JSON object containing the alert event's non-control source fields for display in the generated alert detail table.
+_MDD_JCT_X_ALERTS,Alert Data,"JSON object containing the alert event's non-control source fields for display in the generated alert detail table. [Alert ID], [Alert Name], [Alert JCT] and the recipient and presentation columns are not in it."
 _MDD_JCT_X_ALERTS_VALIDATION,Alert Validation ID,Identifier for one validation finding within the current JCT Alerts module run.
-_MDD_JCT_X_ALERTS_VALIDATION,Alert Source,"Schema-qualified dbo source object associated with the validation finding, or a comma-separated list of contributing source objects when the finding applies to a Trigger ID spanning multiple sources."
-_MDD_JCT_X_ALERTS_VALIDATION,Trigger ID,Source Trigger ID associated with the validation finding when it can be determined.
-_MDD_JCT_X_ALERTS_VALIDATION,Alert Recipient Phone,"Recipient phone on the source row the finding is about, when it can be determined. NULL for source-level and Trigger-level findings."
-_MDD_JCT_X_ALERTS_VALIDATION,Alert Recipient Email,"Recipient email on the source row the finding is about, when it can be determined. NULL for source-level and Trigger-level findings."
-_MDD_JCT_X_ALERTS_VALIDATION,Alert Recipient Channel,"Recipient channel on the source row the finding is about, when it can be determined. NULL for source-level and Trigger-level findings."
-_MDD_JCT_X_ALERTS_VALIDATION,Alert Validation Scope,"Indicates whether the validation finding applies to a source object, an individual source row, or an aggregated Trigger ID."
+_MDD_JCT_X_ALERTS_VALIDATION,Alert Source,"Schema-qualified dbo source object associated with the validation finding, or a comma-separated list of contributing source objects when the finding applies to an Alert ID spanning multiple sources."
+_MDD_JCT_X_ALERTS_VALIDATION,Alert ID,Source Alert ID associated with the validation finding when it can be determined.
+_MDD_JCT_X_ALERTS_VALIDATION,Alert Name,"Source Alert Name on the row the finding is about, when it can be determined."
+_MDD_JCT_X_ALERTS_VALIDATION,Alert Display Name,"What the dashboard shows for the finding: [Alert Name], or [Alert Source] when there is no name."
+_MDD_JCT_X_ALERTS_VALIDATION,Alert Recipient Phone,"Recipient phone on the source row the finding is about, when it can be determined. NULL for source-level and Alert ID-level findings. The source's whole value, which may be a comma-separated list."
+_MDD_JCT_X_ALERTS_VALIDATION,Alert Recipient Email,"Recipient email on the source row the finding is about, when it can be determined. NULL for source-level and Alert ID-level findings. The source's whole value, which may be a comma-separated list."
+_MDD_JCT_X_ALERTS_VALIDATION,Alert Recipient Channel,"Recipient channel on the source row the finding is about, when it can be determined. NULL for source-level and Alert ID-level findings."
+_MDD_JCT_X_ALERTS_VALIDATION,Alert Validation Scope,"Indicates whether the validation finding applies to a source object, an individual source row, or an Alert ID."
 _MDD_JCT_X_ALERTS_VALIDATION,Alert Validation Field,Canonical JCT Alerts field associated with the validation finding when the issue concerns a specific field.
-_MDD_JCT_X_ALERTS_VALIDATION,Alert Validation Code,"Stable machine-readable code identifying the type of validation finding. A recipient with a bad phone, email or channel is not a finding: it is an Invalid row in _MDD_JCT_X_ALERTS with its reason."
+_MDD_JCT_X_ALERTS_VALIDATION,Alert Validation Code,"Stable machine-readable code identifying the type of validation finding. A recipient with a bad phone, email or channel is not a finding: it is an Invalid row in _MDD_JCT_X_ALERTS with its reason. There are two recipient findings, both Row scope and Failure, and the recipient is also Invalid in _MDD_JCT_X_ALERTS. EMAIL_DOMAIN_NOT_ALLOWED: an email recipient whose domain is not one of the allowed email domains, with the details 'The email domain <domain> is not one of the allowed email domains, so this address gets no email.' PHONE_NOT_ALLOWED (field Alert Recipient Phone): a text recipient whose phone is not in _MDD_JCT_X_ALERTS_ALLOWED_PHONES, with the details 'This phone number is not on the allowed phone numbers list (_MDD_JCT_X_ALERTS_ALLOWED_PHONES), so it gets no text.', or, when the list is empty, 'The allowed phone numbers list (_MDD_JCT_X_ALERTS_ALLOWED_PHONES) is empty, so no phone gets a text.' An empty list is the texts-off state and does not stop the build."
 _MDD_JCT_X_ALERTS_VALIDATION,Alert Validation Severity,Severity assigned to the validation finding.
 _MDD_JCT_X_ALERTS_VALIDATION,Alert Validation Details,Human-readable explanation of the validation finding that does not include alert message content or arbitrary source data.
+_MDD_JCT_X_ALERTS_HISTORY,Alert History ID,Identity key of the history row.
+_MDD_JCT_X_ALERTS_HISTORY,Alert Source,Schema-qualified dbo table or view the row came from.
+_MDD_JCT_X_ALERTS_HISTORY,Alert ID,The source's Alert ID for the row.
+_MDD_JCT_X_ALERTS_HISTORY,Alert Field,The source column the value came from.
+_MDD_JCT_X_ALERTS_HISTORY,Alert Name,The Alert ID's optional name.
+_MDD_JCT_X_ALERTS_HISTORY,Alert Display Name,"[Alert Name], or [Alert Source] when there is no name."
+_MDD_JCT_X_ALERTS_HISTORY,Alert Field Data Type,The SQL data type of the source column.
+_MDD_JCT_X_ALERTS_HISTORY,Alert Value,"The value as text, capped at 4,000 characters. Dates are written yyyy-mm-dd. When rows of one Alert ID in one source differ (each recipient's own phone, for example), the distinct values are joined with a comma."
+_MDD_JCT_X_ALERTS_HISTORY,Alert Value Date,The value as a date and time when the column is a date type and the rows agree.
+_MDD_JCT_X_ALERTS_HISTORY,Alert Value Number,The value as a number when the column is a number type and the rows agree.
+_MDD_JCT_X_ALERTS_HISTORY,Alert Field In Email,"1 when the field appears in the alert's email data table: it is in [Alert Data], named by the include fields when there are any, and not excluded."
+_MDD_JCT_X_ALERTS_HISTORY,Alert First Seen,"The day this source, Alert ID and field was first seen."
+_MDD_JCT_X_ALERTS_HISTORY,Alert Last Seen,"The last day this source, Alert ID and field was in the source. It stops moving when the row leaves the source; the row is removed once it is older than the JCT lookback."
 _MDD_JCT_X_ALERTS_SETTINGS,Alerts Go Live Date,"The go-live date from the agency specifics (@start_messaging_on_the_day). Enforced: Alerts.py sends nothing before it, not even a dry run, and the extension stops with an error when it is missing. The template default is 01/01/2050, so a new agency sends nothing until professional services set it."
 _MDD_JCT_X_ALERTS_SETTINGS,Alerts In Production,"True when the build ran on or after the go-live date, so alerts can send; False before it, when nothing is sent. The same field and meaning as [CSS In Production] and [Reminders In Production]."
 _MDD_JCT_X_ALERTS_SETTINGS,Alerts Go Live Message,The dashboard's go-live line: says plainly whether sending has started and names the go-live date. The same shape as [CSS Go Live Message] and [Reminders Go Live Message].
+_MDD_JCT_X_ALERTS_SETTINGS,Alerts Allowed Email Domain 1,"The first email domain alerts may go to (@allowed_email_domain_1 in the agency specifics), lower case, with a leading @ dropped. NULL when it is not set. At least one of the three is required, or the extension stops with an error."
+_MDD_JCT_X_ALERTS_SETTINGS,Alerts Allowed Email Domain 2,"The second email domain alerts may go to (@allowed_email_domain_2 in the agency specifics), lower case, with a leading @ dropped. NULL when it is not set."
+_MDD_JCT_X_ALERTS_SETTINGS,Alerts Allowed Email Domain 3,"The third email domain alerts may go to (@allowed_email_domain_3 in the agency specifics), lower case, with a leading @ dropped. NULL when it is not set."
+_MDD_JCT_X_ALERTS_SETTINGS,Alerts Allowed Email Domains,"The allowed email domains that are set, joined with commas, for the dashboard. An email recipient outside them is Invalid and gets nothing; texts are not affected."
+_MDD_JCT_X_ALERTS_SETTINGS,Alerts Allowed Phone Count,"How many distinct phone numbers are on the allowed phone numbers list (_MDD_JCT_X_ALERTS_ALLOWED_PHONES), counted by their last 10 digits, so one number written two ways counts once. The numbers themselves are not shown. 0 means no texts at all; emails are not affected."
+_MDD_JCT_X_ALERTS_SETTINGS,Alerts History Years Lookback,How many years _MDD_JCT_X_ALERTS_HISTORY keeps a row after it was last seen: the JCT lookback.
+_MDD_JCT_X_ALERTS_SETTINGS,Alerts History Kept Since,The oldest [Alert Last Seen] date the kept history still holds; older rows are removed each run.
 _MDD_JCT_X_ALERTS_SETTINGS,Alerts Built Date Time,When the Alerts extension built this settings row.
 _MDD_JCT_X_CCBHC_PROCEDURE_CODES,Procedure Code,The CPT or HCPCS procedure code. A service whose procedure code matches a flagged code here counts toward that measure's denominator.
 _MDD_JCT_X_CCBHC_PROCEDURE_CODES,Applies to SDOH,"1 when the code is an SDOH denominator encounter code: the 191 codes on manual p. 63 (PDF p. 64), Step 3, plus 14 codes from MIPS #487 2025 (plan items 2.14 and 3.2). Nursing facility, domiciliary and home visit codes 99315 to 99350 are not flagged because no SDOH source lists them."
@@ -16040,6 +16087,10 @@ _MDD_JCT_X_REMINDERS_RECIPIENTS,Recipient Email Sharing,True when more than one 
 _MDD_JCT_X_REMINDERS_RECIPIENTS,Recipient Validation Message,"Problems with the recipient itself whatever the medium: a missing recipient type, or the same type more than once for a client."
 _MDD_JCT_X_REMINDERS_RECIPIENTS,Recipient Phone Validation Message,Why this recipient's phone cannot get texts (missing or not a valid text-message number). Applies to text reminders only.
 _MDD_JCT_X_REMINDERS_RECIPIENTS,Recipient Email Validation Message,"Why this recipient cannot get email reminders (no email on file, or not a valid address). Applies to email reminders only."
+_MDD_JCT_X_REMINDERS_PROGRAMS,Program ID,Unique ID of the program.
+_MDD_JCT_X_REMINDERS_PROGRAMS,Program Name,"Name of the program, spaces trimmed. Two programs may share a name; the dashboard's program filter then picks both together."
+_MDD_JCT_X_REMINDERS_CLIENT_PROGRAMS,Client ID,Unique ID of the Client.
+_MDD_JCT_X_REMINDERS_CLIENT_PROGRAMS,Program ID,ID of a program the client is assigned to.
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS_VALIDATION,Client Validation ID,"Valid when the client ID is a number greater than 0, else Invalid."
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS_VALIDATION,Client ID,Unique ID of the Client.
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS_VALIDATION,Client Validation Message,One validation message for the client.
