@@ -8490,6 +8490,69 @@ _MDD_JCT_CREDIBLE_VITAL_MEASURES,Measure LOINC,The loinc code mapped for the mea
 _MDD_JCT_CREDIBLE_VITAL_MEASURES,Measure Value,"The value as recorded, kept as text."
 _MDD_JCT_CREDIBLE_VITAL_MEASURES,Measure Value Float,The value parsed into a number when possible.
 _MDD_JCT_CREDIBLE_VITAL_MEASURES,Measure LOINC Link,
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Client ID,The client's ID.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Program ID,"The program the plan counts for: the program of the episode the visit is linked to, or the visit's own program when it has no episode."
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Enrollment ID,"The episode the plan counts for: the visit's linked episode, else the client's episode in that program open on the plan date."
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Client Name,Client first and last name.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Program Name,Program name.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Enrollment Start,Start of the episode.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Plan Staff,"The client's active primary assigned staff, comma separated."
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Days To First Plan,Days after the episode starts that the first plan is due.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Days Between Plans,Days after a plan that the next plan is due.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Reminder Days 1,"First reminder, in days before the due date. When all three are blank, the program default (21)."
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Reminder Days 2,"Second reminder, in days before the due date; blank for none."
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Reminder Days 3,"Third reminder, in days before the due date; blank for none."
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Plan Count,Plans written in the open episode.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,First Plan Date,Date of the episode's first plan.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Last Plan Date,Date of the episode's latest plan.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Last Plan Visit ID,Visit ID of the latest plan.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Last Plan Visit Type ID,Visit type of the latest plan.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Last Plan Visit Type,Visit type of the latest plan.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Last Plan Form ID,Form of the latest plan.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Last Plan Form,Form name of the latest plan.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Last Plan Link,Link to the latest plan; the email's call to action.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Client Link,Link to the client in the EHR.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Plan Due Date,"When the next plan is due: last plan plus days between plans, or episode start plus days to first plan."
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Days Until Due,Days from today to the due date; negative when past due.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Plan Status,"Overdue (past due, has a plan), Missing (past due, no plan yet), Due (inside a reminder window) or Not Yet Due."
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Reminder Step Days,The reminder window the client is in today: the smallest reminder at or above the days until due. Blank when none applies or past due.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Days From Enrollment Start To First Plan,Days from episode start to the first plan.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Plan Reminder Has Recipient Row,Yes when the client has a row in the recipients table of agency specifics.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Plan Reminder Recipients,"Email addresses from the recipients table, comma separated, whether or not the switch is on."
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Alert JCT,"1 on a reminder row with a recipient, 0 otherwise; blank on every row when custom_alerts_txplan_enabled is false. Custom Alerts reads the table because of this column."
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Alert ID,"TXPLAN|CREDIBLE|client|program|last plan visit ID (or ADMIT-episode)|R + step days. The same reminder keeps its ID every night, so it is sent once."
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Alert Name,'Treatment Plan Due'.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Alert Recipient Email,The recipient emails when the alert is on.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Alert Subject,"'Treatment plan due in N days' (or today, or in 1 day)."
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Alert Message,"A short sentence; the client, program and due date are in the fields below it."
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Alert Include Fields,"Client Name,Client ID,Program Name,Plan Due Date,Days Until Due."
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Alert CTA Label,"'Open last plan', or 'Open client' before the first plan."
+_MDD_JCT_CREDIBLE_TXPLANS_DUE,Alert CTA Link,"The last plan link, or the client link before the first plan."
+_MDD_JCT_CREDIBLE_TXPLANS_DUE_HISTORY,Plan Visit ID,The treatment plan visit's ID.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE_HISTORY,Client ID,The client's ID.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE_HISTORY,Program ID,"The program the plan counts for: the program of the episode the visit is linked to, or the visit's own program when it has no episode."
+_MDD_JCT_CREDIBLE_TXPLANS_DUE_HISTORY,Enrollment ID,"The episode the plan counts for: the visit's linked episode, else the client's episode in that program open on the plan date."
+_MDD_JCT_CREDIBLE_TXPLANS_DUE_HISTORY,Client Name,Client first and last name.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE_HISTORY,Program Name,Program name.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE_HISTORY,Enrollment Start,Start of the episode.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE_HISTORY,Plan Date,Date of the plan visit.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE_HISTORY,Plan Visit Type ID,The plan visit's visit type (VisitType.visittype_id). One of the three columns that must match the plan definitions table.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE_HISTORY,Plan Visit Type,Visit type name of the plan visit.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE_HISTORY,Plan Form ID,"The form the plan visit was documented on (Forms.form_id): the form of the visit's form version, or the visit type's form when the visit has no form version. One of the three columns that must match the plan definitions table."
+_MDD_JCT_CREDIBLE_TXPLANS_DUE_HISTORY,Plan Form,The name of the plan visit's form.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE_HISTORY,Plan Visit Program ID,"The program the visit itself was entered under, which can differ from [Program ID]."
+_MDD_JCT_CREDIBLE_TXPLANS_DUE_HISTORY,Plan Visit Status,Status of the plan visit.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE_HISTORY,Plan Link,Link to the plan visit in the EHR.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE_HISTORY,Plan Sequence,"1 for the first plan in the episode, 2 for the next, and so on."
+_MDD_JCT_CREDIBLE_TXPLANS_DUE_HISTORY,Plan Is First,Yes for the first plan in the episode.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE_HISTORY,Previous Plan Date,Date of the episode's previous plan.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE_HISTORY,Days To First Plan,Days after the episode starts that the first plan is due.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE_HISTORY,Days Between Plans,Days after a plan that the next plan is due.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE_HISTORY,Plan Deadline,"The date this plan was due: previous plan plus days between plans, or episode start plus days to first plan."
+_MDD_JCT_CREDIBLE_TXPLANS_DUE_HISTORY,Days From Enrollment Start To Plan,Days from episode start to this plan.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE_HISTORY,Days Since Previous Plan,Days since the previous plan.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE_HISTORY,Plan Days Late,Days the plan was written after its deadline; zero or negative means on time.
+_MDD_JCT_CREDIBLE_TXPLANS_DUE_HISTORY,Plan On Time,"Yes when the plan was written by its deadline, No when late, blank when there is no deadline."
 _MDD_JCT_ENTRA_AGENCY,Agency ID,Unique ID of the Agency.
 _MDD_JCT_ENTRA_AGENCY,Tenant ID,Unique ID of the Tenant.
 _MDD_JCT_ENTRA_AGENCY,Agency Address Street,Address component value.
@@ -11124,6 +11187,69 @@ _MDD_JCT_NEXTGEN_AGE_GROUPS,Age Group,A set of predefined age ranges used to gro
 _MDD_JCT_NEXTGEN_AGE_GROUPS,Age Group Sort Order,The order by which age groups are sorted in visualizations.
 _MDD_JCT_NEXTGEN_EXCLUDED_RECORDS,Record Type,"The kind of record to exclude, such as Client, User, Service, Order, LabOrder or MedicalProfile."
 _MDD_JCT_NEXTGEN_EXCLUDED_RECORDS,Record ID,Unique ID of the Record.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Client ID,The client's ID.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Program ID,The program with the client's open enrollment.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Enrollment ID,The client's open enrollment in the program (the latest start when there are two).
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Client Name,Client first and last name.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Program Name,Program name.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Enrollment Start,Start of the enrollment.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Plan Staff,"The client's active assigned users ([Client Assigned Users Active Primary]: the providers on the client's open enrollments), for the Caseload page. Not the recipient list."
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Days To First Plan,Days after the enrollment starts that the first plan is due.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Days Between Plans,Days after a plan that the next plan is due.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Reminder Days 1,"First reminder, in days before the due date. When all three are blank, the program default (21)."
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Reminder Days 2,"Second reminder, in days before the due date; blank for none."
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Reminder Days 3,"Third reminder, in days before the due date; blank for none."
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Plan Count,Plans written in the open enrollment.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,First Plan Date,Date of the enrollment's first plan.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Last Plan Date,Date of the enrollment's latest plan.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Last Plan Visit ID,The latest plan encounter in the client's open enrollments in the program.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Last Plan Visit Type ID,The service of the latest plan encounter.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Last Plan Visit Type,The service name of the latest plan encounter.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Last Plan Form ID,The plan template of the latest plan encounter.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Last Plan Form,The plan template name of the latest plan encounter.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Last Plan Link,Always empty: NextGen has no web link to an encounter.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Client Link,Always empty: NextGen has no web link to a client.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Plan Due Date,"When the next plan is due: last plan plus days between plans, or enrollment start plus days to first plan."
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Days Until Due,Days from today to the due date; negative when past due.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Plan Status,"Overdue (past due, has a plan), Missing (past due, no plan yet), Due (inside a reminder window) or Not Yet Due."
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Reminder Step Days,The reminder window the client is in today: the smallest reminder at or above the days until due. Blank when none applies or past due.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Days From Enrollment Start To First Plan,Days from enrollment start to the first plan.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Plan Reminder Has Recipient Row,Yes when the client has a row in the recipients table of agency specifics.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Plan Reminder Recipients,"Email addresses from the recipients table, comma separated, whether or not the switch is on."
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Alert JCT,"1 on a reminder row with a recipient, 0 otherwise; blank on every row when custom_alerts_txplan_enabled is false. Custom Alerts reads the table because of this column."
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Alert ID,"TXPLAN|NEXTGEN|client|program|last plan visit ID (or ADMIT-enrollment)|R + step days. The same reminder keeps its ID every night, so it is sent once."
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Alert Name,'Treatment Plan Due'.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Alert Recipient Email,The recipient emails when the alert is on.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Alert Subject,"'Treatment plan due in N days' (or today, or in 1 day)."
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Alert Message,"A short sentence; the client, program and due date are in the fields below it."
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Alert Include Fields,"Client Name,Client ID,Program Name,Plan Due Date,Days Until Due."
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Alert CTA Label,Always empty in NextGen: there is no link for a call to action.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Alert CTA Link,Always empty in NextGen: there is no link for a call to action.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Plan Visit ID,The plan encounter (patient_encounter.enc_id).
+_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Client ID,The client's ID.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Program ID,"The program the plan counts for: the encounter's own program. NextGen does not link an encounter to an enrollment, so a plan never counts for another program."
+_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Enrollment ID,"The enrollment the plan counts for: the client's enrollment in the encounter's program open on the encounter date (latest start wins), as the services sections assign it."
+_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Client Name,Client first and last name.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Program Name,Program name.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Enrollment Start,Start of the enrollment.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Plan Date,The encounter date.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Plan Visit Type ID,"The encounter's service: the event of its linked appointment (events.event_id, [Service Type ID] in _MDD_JCT_NEXTGEN_SERVICES). One of the three columns that must match the plan definitions table. An encounter with no linked appointment has no service and is never a plan."
+_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Plan Visit Type,The service's name (events.event_short).
+_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Plan Form ID,"The plan template (form) saved on the encounter (templates.template_id, [Form ID] in _MDD_JCT_NEXTGEN_FORMS), from its form answers or a document of that template. One of the three columns that must match the plan definitions table. When two listed templates are on one encounter, the first by form name."
+_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Plan Form,The plan template's name.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Plan Visit Program ID,The encounter's program. Always the same as [Program ID] in NextGen; kept so the table has the Credible columns.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Plan Visit Status,The encounter status.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Plan Link,Always empty: NextGen has no web link to an encounter.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Plan Sequence,"1 for the first plan in the enrollment, 2 for the next, and so on."
+_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Plan Is First,Yes for the first plan in the enrollment.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Previous Plan Date,Date of the enrollment's previous plan.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Days To First Plan,Days after the enrollment starts that the first plan is due.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Days Between Plans,Days after a plan that the next plan is due.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Plan Deadline,"The date this plan was due: previous plan plus days between plans, or enrollment start plus days to first plan."
+_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Days From Enrollment Start To Plan,Days from enrollment start to this plan.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Days Since Previous Plan,Days since the previous plan.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Plan Days Late,Days the plan was written after its deadline; zero or negative means on time.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Plan On Time,"Yes when the plan was written by its deadline, No when late, blank when there is no deadline."
 _MDD_JCT_PAYCOM_AGENCY,Agency ID,Unique ID of the Agency. For Paycom this is the establishment FEIN.
 _MDD_JCT_PAYCOM_AGENCY,Agency ID Paycom,Paycom-sourced copy of the Agency ID (the establishment FEIN).
 _MDD_JCT_PAYCOM_AGENCY,Agency ID FEIN,Federal Employer Identification Number of the agency.
@@ -16264,3 +16390,117 @@ _MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS_DEDUPLICATED,Appointment Validation Exclud
 _MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS_DEDUPLICATED,Appointment Validation Excluded Message,Why the excluded flag failed validation.
 _MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS_DEDUPLICATED,Appointment Ineligible Reason,Why a valid appointment gets no reminder: excluded or back-to-back.
 _MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS_DEDUPLICATED,Appointment Row Number,Row number used to keep one row per appointment ID.
+_MDD_JCT_X_TXPLANS_DUE,Txplan Due Key,"Source system, client and program."
+_MDD_JCT_X_TXPLANS_DUE,Source System,The EHR module the row came from: Credible or NextGen.
+_MDD_JCT_X_TXPLANS_DUE,Client ID,The client's ID.
+_MDD_JCT_X_TXPLANS_DUE,Program ID,"The program the plan counts for: the program of the episode the visit is linked to, or the visit's own program when it has no episode."
+_MDD_JCT_X_TXPLANS_DUE,Enrollment ID,"The episode the plan counts for: the visit's linked episode, else the client's episode in that program open on the plan date."
+_MDD_JCT_X_TXPLANS_DUE,Client Name,Client first and last name.
+_MDD_JCT_X_TXPLANS_DUE,Program Name,Program name.
+_MDD_JCT_X_TXPLANS_DUE,Enrollment Start,Start of the episode.
+_MDD_JCT_X_TXPLANS_DUE,Plan Staff,"The client's active primary assigned staff, comma separated."
+_MDD_JCT_X_TXPLANS_DUE,Days To First Plan,Days after the episode starts that the first plan is due.
+_MDD_JCT_X_TXPLANS_DUE,Days Between Plans,Days after a plan that the next plan is due.
+_MDD_JCT_X_TXPLANS_DUE,Reminder Days 1,"First reminder, in days before the due date. When all three are blank, the program default (21)."
+_MDD_JCT_X_TXPLANS_DUE,Reminder Days 2,"Second reminder, in days before the due date; blank for none."
+_MDD_JCT_X_TXPLANS_DUE,Reminder Days 3,"Third reminder, in days before the due date; blank for none."
+_MDD_JCT_X_TXPLANS_DUE,Plan Count,Plans written in the open episode.
+_MDD_JCT_X_TXPLANS_DUE,First Plan Date,Date of the episode's first plan.
+_MDD_JCT_X_TXPLANS_DUE,Last Plan Date,Date of the episode's latest plan.
+_MDD_JCT_X_TXPLANS_DUE,Last Plan Visit ID,Visit ID of the latest plan.
+_MDD_JCT_X_TXPLANS_DUE,Last Plan Visit Type ID,"Visit type of the latest plan (NextGen: its service, the linked appointment's event)."
+_MDD_JCT_X_TXPLANS_DUE,Last Plan Visit Type,Visit type of the latest plan.
+_MDD_JCT_X_TXPLANS_DUE,Last Plan Form ID,Form of the latest plan.
+_MDD_JCT_X_TXPLANS_DUE,Last Plan Form,Form name of the latest plan.
+_MDD_JCT_X_TXPLANS_DUE,Last Plan Matches Plan Definitions,"Yes when the latest plan's program, visit type (NextGen: service) and form still match one row of the module's plans table (_MDD_JCT_CREDIBLE_TXPLAN_DEFINITIONS_CUSTOM or _MDD_JCT_NEXTGEN_TXPLAN_DEFINITIONS_CUSTOM); No when they do not or the table is missing; blank when there is no plan."
+_MDD_JCT_X_TXPLANS_DUE,Last Plan Link,Link to the latest plan; the email's call to action.
+_MDD_JCT_X_TXPLANS_DUE,Client Link,Link to the client in the EHR.
+_MDD_JCT_X_TXPLANS_DUE,Plan Due Date,"When the next plan is due: last plan plus days between plans, or episode start plus days to first plan."
+_MDD_JCT_X_TXPLANS_DUE,Days Until Due,Days from today to the due date; negative when past due.
+_MDD_JCT_X_TXPLANS_DUE,Plan Status,"Overdue (past due, has a plan), Missing (past due, no plan yet), Due (inside a reminder window) or Not Yet Due."
+_MDD_JCT_X_TXPLANS_DUE,Reminder Step Days,The reminder window the client is in today: the smallest reminder at or above the days until due. Blank when none applies or past due.
+_MDD_JCT_X_TXPLANS_DUE,Days From Enrollment Start To First Plan,Days from episode start to the first plan.
+_MDD_JCT_X_TXPLANS_DUE,Plan Reminder Has Recipient Row,Yes when the client has a row in the recipients table of agency specifics.
+_MDD_JCT_X_TXPLANS_DUE,Plan Current,"Yes when the client has a plan that is not past due and whose program, visit type and form match the module's plans table."
+_MDD_JCT_X_TXPLANS_DUE,Plan Status Sort Order,"1 Overdue, 2 Missing, 3 Due, 4 Not Yet Due."
+_MDD_JCT_X_TXPLANS_PLANS,Txplan Plan Key,Source system and plan visit.
+_MDD_JCT_X_TXPLANS_PLANS,Source System,The EHR module the row came from: Credible or NextGen.
+_MDD_JCT_X_TXPLANS_PLANS,Plan Visit ID,The treatment plan visit's ID.
+_MDD_JCT_X_TXPLANS_PLANS,Client ID,The client's ID.
+_MDD_JCT_X_TXPLANS_PLANS,Program ID,"The program the plan counts for: the program of the episode the visit is linked to, or the visit's own program when it has no episode."
+_MDD_JCT_X_TXPLANS_PLANS,Enrollment ID,"The episode the plan counts for: the visit's linked episode, else the client's episode in that program open on the plan date."
+_MDD_JCT_X_TXPLANS_PLANS,Client Name,Client first and last name.
+_MDD_JCT_X_TXPLANS_PLANS,Program Name,Program name.
+_MDD_JCT_X_TXPLANS_PLANS,Enrollment Start,Start of the episode.
+_MDD_JCT_X_TXPLANS_PLANS,Plan Date,Date of the plan visit.
+_MDD_JCT_X_TXPLANS_PLANS,Plan Visit Type ID,Visit type of the plan visit.
+_MDD_JCT_X_TXPLANS_PLANS,Plan Visit Type,Visit type name of the plan visit.
+_MDD_JCT_X_TXPLANS_PLANS,Plan Form ID,The form the plan visit was documented on (NextGen: the plan template saved on the encounter).
+_MDD_JCT_X_TXPLANS_PLANS,Plan Form,The plan form's name.
+_MDD_JCT_X_TXPLANS_PLANS,Plan Visit Program ID,"The program the visit itself was entered under, which can differ from [Program ID]."
+_MDD_JCT_X_TXPLANS_PLANS,Plan Visit Status,Status of the plan visit.
+_MDD_JCT_X_TXPLANS_PLANS,Plan Link,Link to the plan visit in the EHR.
+_MDD_JCT_X_TXPLANS_PLANS,Plan Sequence,"1 for the first plan in the episode, 2 for the next, and so on."
+_MDD_JCT_X_TXPLANS_PLANS,Plan Is First,Yes for the first plan in the episode.
+_MDD_JCT_X_TXPLANS_PLANS,Previous Plan Date,Date of the episode's previous plan.
+_MDD_JCT_X_TXPLANS_PLANS,Days To First Plan,Days after the episode starts that the first plan is due.
+_MDD_JCT_X_TXPLANS_PLANS,Days Between Plans,Days after a plan that the next plan is due.
+_MDD_JCT_X_TXPLANS_PLANS,Plan Deadline,"The date this plan was due: previous plan plus days between plans, or episode start plus days to first plan."
+_MDD_JCT_X_TXPLANS_PLANS,Days From Enrollment Start To Plan,Days from episode start to this plan.
+_MDD_JCT_X_TXPLANS_PLANS,Days Since Previous Plan,Days since the previous plan.
+_MDD_JCT_X_TXPLANS_PLANS,Plan Days Late,Days the plan was written after its deadline; zero or negative means on time.
+_MDD_JCT_X_TXPLANS_PLANS,Plan On Time,"Yes when the plan was written by its deadline, No when late, blank when there is no deadline."
+_MDD_JCT_X_TXPLANS_PLANS,Plan Month,First day of the month of the plan date.
+_MDD_JCT_X_TXPLANS_PROGRAM_SUMMARY,Txplan Program Key,Source system and program.
+_MDD_JCT_X_TXPLANS_PROGRAM_SUMMARY,Source System,The EHR module the row came from: Credible or NextGen.
+_MDD_JCT_X_TXPLANS_PROGRAM_SUMMARY,Program ID,"The program the plan counts for: the program of the episode the visit is linked to, or the visit's own program when it has no episode."
+_MDD_JCT_X_TXPLANS_PROGRAM_SUMMARY,Program Name,Program name.
+_MDD_JCT_X_TXPLANS_PROGRAM_SUMMARY,Clients Open,Clients with an open episode in the program.
+_MDD_JCT_X_TXPLANS_PROGRAM_SUMMARY,Clients With Current Plan,Open clients whose plan is current.
+_MDD_JCT_X_TXPLANS_PROGRAM_SUMMARY,Plan Coverage Rate,Clients With Current Plan / Clients Open.
+_MDD_JCT_X_TXPLANS_PROGRAM_SUMMARY,Clients Due,Open clients in a reminder window.
+_MDD_JCT_X_TXPLANS_PROGRAM_SUMMARY,Clients Overdue,Open clients past due with a plan.
+_MDD_JCT_X_TXPLANS_PROGRAM_SUMMARY,Clients Missing,Open clients past due with no plan yet.
+_MDD_JCT_X_TXPLANS_PROGRAM_SUMMARY,Clients Not Yet Due,Open clients not yet in a reminder window.
+_MDD_JCT_X_TXPLANS_PROGRAM_SUMMARY,Plans Last 12 Months,Plans written in the 12 months up to the summary date.
+_MDD_JCT_X_TXPLANS_PROGRAM_SUMMARY,Plans On Time Last 12 Months,"Of those, plans written by their deadline."
+_MDD_JCT_X_TXPLANS_PROGRAM_SUMMARY,On Time Rate Last 12 Months,"On-time plans / plans with a deadline, last 12 months."
+_MDD_JCT_X_TXPLANS_PROGRAM_SUMMARY,First Plans Last 12 Months,First plans written in the last 12 months.
+_MDD_JCT_X_TXPLANS_PROGRAM_SUMMARY,Average Days To First Plan Last 12 Months,"Average days from episode start to first plan, first plans in the last 12 months."
+_MDD_JCT_X_TXPLANS_PROGRAM_SUMMARY,Summary Date,The date the summary is for (@current_date of the extension metadata).
+_MDD_JCT_X_TXPLANS_ON_TIME_MONTHLY,Txplan Month Key,"Source system, program, plan visit type, plan form and month."
+_MDD_JCT_X_TXPLANS_ON_TIME_MONTHLY,Source System,The EHR module the row came from: Credible or NextGen.
+_MDD_JCT_X_TXPLANS_ON_TIME_MONTHLY,Program ID,"The program the plan counts for: the program of the episode the visit is linked to, or the visit's own program when it has no episode."
+_MDD_JCT_X_TXPLANS_ON_TIME_MONTHLY,Program Name,Program name.
+_MDD_JCT_X_TXPLANS_ON_TIME_MONTHLY,Plan Visit Type ID,The plans' visit type (NextGen: service).
+_MDD_JCT_X_TXPLANS_ON_TIME_MONTHLY,Plan Visit Type,The plans' visit type name (NextGen: service name).
+_MDD_JCT_X_TXPLANS_ON_TIME_MONTHLY,Plan Form ID,The plans' form.
+_MDD_JCT_X_TXPLANS_ON_TIME_MONTHLY,Plan Form,The plans' form name.
+_MDD_JCT_X_TXPLANS_ON_TIME_MONTHLY,Plan Month,First day of the month of the plan date.
+_MDD_JCT_X_TXPLANS_ON_TIME_MONTHLY,Plans,Plans written in the month.
+_MDD_JCT_X_TXPLANS_ON_TIME_MONTHLY,Plans On Time,Plans in the month written by their deadline.
+_MDD_JCT_X_TXPLANS_ON_TIME_MONTHLY,Plans Late,Plans in the month written after their deadline.
+_MDD_JCT_X_TXPLANS_ON_TIME_MONTHLY,On Time Rate,"On-time plans / plans with a deadline, in the month."
+_MDD_JCT_X_TXPLANS_ON_TIME_MONTHLY,First Plans,First plans written in the month.
+_MDD_JCT_X_TXPLANS_ON_TIME_MONTHLY,Average Days To First Plan,"Average days from episode start to first plan, first plans in the month."
+_MDD_JCT_X_TXPLANS_CASELOAD,Txplan Caseload Key,Due key and staff name.
+_MDD_JCT_X_TXPLANS_CASELOAD,Staff Name,"One staff member from [Plan Staff], or Unassigned."
+_MDD_JCT_X_TXPLANS_CASELOAD,Txplan Due Key,"Source system, client and program."
+_MDD_JCT_X_TXPLANS_CASELOAD,Source System,The EHR module the row came from: Credible or NextGen.
+_MDD_JCT_X_TXPLANS_CASELOAD,Client ID,The client's ID.
+_MDD_JCT_X_TXPLANS_CASELOAD,Client Name,Client first and last name.
+_MDD_JCT_X_TXPLANS_CASELOAD,Program ID,"The program the plan counts for: the program of the episode the visit is linked to, or the visit's own program when it has no episode."
+_MDD_JCT_X_TXPLANS_CASELOAD,Program Name,Program name.
+_MDD_JCT_X_TXPLANS_CASELOAD,Enrollment Start,Start of the episode.
+_MDD_JCT_X_TXPLANS_CASELOAD,Plan Due Date,"When the next plan is due: last plan plus days between plans, or episode start plus days to first plan."
+_MDD_JCT_X_TXPLANS_CASELOAD,Days Until Due,Days from today to the due date; negative when past due.
+_MDD_JCT_X_TXPLANS_CASELOAD,Plan Status,"Overdue (past due, has a plan), Missing (past due, no plan yet), Due (inside a reminder window) or Not Yet Due."
+_MDD_JCT_X_TXPLANS_CASELOAD,Plan Status Sort Order,"1 Overdue, 2 Missing, 3 Due, 4 Not Yet Due."
+_MDD_JCT_X_TXPLANS_CASELOAD,Last Plan Date,Date of the episode's latest plan.
+_MDD_JCT_X_TXPLANS_CASELOAD,Last Plan Visit Type ID,Visit type of the latest plan (NextGen: service).
+_MDD_JCT_X_TXPLANS_CASELOAD,Last Plan Visit Type,Visit type name of the latest plan (NextGen: service name).
+_MDD_JCT_X_TXPLANS_CASELOAD,Last Plan Form ID,Form of the latest plan.
+_MDD_JCT_X_TXPLANS_CASELOAD,Last Plan Form,Form name of the latest plan.
+_MDD_JCT_X_TXPLANS_CASELOAD,Last Plan Link,Link to the latest plan; the email's call to action.
+_MDD_JCT_X_TXPLANS_CASELOAD,Client Link,Link to the client in the EHR.
+_MDD_JCT_X_TXPLANS_CASELOAD,Days From Enrollment Start To First Plan,Days from episode start to the first plan.
