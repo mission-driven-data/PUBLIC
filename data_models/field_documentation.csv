@@ -15879,7 +15879,7 @@ _MDD_JCT_X_MESSENGER_MESSAGES,Message Provider,"The transport used: Twilio, SMTP
 _MDD_JCT_X_MESSENGER_MESSAGES,Message Provider Message ID,"The provider's ID for the message, such as the Twilio message SID or the email Message-ID."
 _MDD_JCT_X_MESSENGER_MESSAGES,Message Provider Status,"Latest status the provider reported, such as queued or delivered."
 _MDD_JCT_X_MESSENGER_MESSAGES,Message Provider Status Date Time,Date and time the provider status was last read.
-_MDD_JCT_X_MESSENGER_MESSAGES,Message Error Code,"Provider error code as text: Twilio numbers (21610), SMTP codes (550, 5.1.1) or Graph codes (ErrorInvalidRecipients)."
+_MDD_JCT_X_MESSENGER_MESSAGES,Message Error Code,"Error code as text, on every outcome except sent: the provider's code exactly as it came (Twilio numbers such as 21610, SMTP codes such as 550, Graph codes such as ErrorInvalidRecipients) or an MDD_ code when Messenger decided the outcome itself (MDD_DAILY_CAP, MDD_OPTED_OUT, MDD_DRY_RUN and the rest). Explained in _MDD_JCT_X_MESSENGER_ERROR_CODES."
 _MDD_JCT_X_MESSENGER_MESSAGES,Message Error Message,Provider error text.
 _MDD_JCT_X_MESSENGER_MESSAGES,Message Run ID,Run ID of the Janet run that made the attempt.
 _MDD_JCT_X_MESSENGER_MESSAGES,Message Origin,Messenger for rows Messenger wrote; Twilio Migration for rows copied from _MDD_JCT_TWILIO_MESSAGES.
@@ -15897,6 +15897,11 @@ _MDD_JCT_X_MESSENGER_OUTCOMES,Outcome Level,"info, warning or error. A cap block
 _MDD_JCT_X_MESSENGER_OUTCOMES,Outcome Burns Trigger,True when the outcome burns the trigger (the allow list).
 _MDD_JCT_X_MESSENGER_OUTCOMES,Outcome Counts Toward Cap,True when a non-dry-run attempt with this outcome counts toward the daily cap.
 _MDD_JCT_X_MESSENGER_OUTCOMES,Outcome Description,Plain-language meaning of the outcome.
+_MDD_JCT_X_MESSENGER_ERROR_CODES,Error Code,"The code as written in [Message Error Code]: an MDD_ code, or the provider's own code."
+_MDD_JCT_X_MESSENGER_ERROR_CODES,Error Code Source,MDD when Messenger decided the outcome itself; otherwise the provider.
+_MDD_JCT_X_MESSENGER_ERROR_CODES,Error Code Outcome,The [Message Outcome] the code goes with; NULL for MDD_UNRECORDED.
+_MDD_JCT_X_MESSENGER_ERROR_CODES,Error Code Meaning,"Plain-language meaning, shown in each dashboard's ""What each error code means"" table."
+_MDD_JCT_X_MESSENGER_ERROR_CODES,Error Code Retried,"True when Messenger leaves the trigger open, so the app's next run may try the message again."
 _MDD_JCT_X_MESSENGER_CAPS,Cap Medium,Text or Email.
 _MDD_JCT_X_MESSENGER_CAPS,Cap Maximum Messages,Most messages one recipient may get in the window.
 _MDD_JCT_X_MESSENGER_CAPS,Cap Window Hours,Length of the rolling window in hours.

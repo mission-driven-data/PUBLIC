@@ -578,6 +578,7 @@ _MDD_JCT_X_MESSENGER,_MDD_JCT_X_MESSENGER_TRIGGERS,"Central ledger of every mess
 _MDD_JCT_X_MESSENGER,_MDD_JCT_X_MESSENGER_MESSAGES,"Shared archive of every send attempt for texts and emails from every source, including cap blocks, opt-out blocks and dry runs."
 _MDD_JCT_X_MESSENGER,_MDD_JCT_X_MESSENGER_OPT_OUTS,"STOP and START state per phone that Twilio has blocked (error 21610). One STOP blocks the phone for every source. Holds only the latest opt-out or opt-in keyword and its date, never other message text."
 _MDD_JCT_X_MESSENGER,_MDD_JCT_X_MESSENGER_OUTCOMES,"Hard-coded list of message outcomes: level, whether each burns the trigger and whether it counts toward the daily cap. Rebuilt every run."
+_MDD_JCT_X_MESSENGER,_MDD_JCT_X_MESSENGER_ERROR_CODES,"Hard-coded: what each [Message Error Code] means, where it comes from and whether the trigger stays open. MDD_ codes are the outcomes Messenger decides itself (daily cap, opt-out, dry run, invalid address and the rest); provider codes MDD explains are listed too. Every Messaging dashboard's code table reads it. Rebuilt every run (order 20261203-1534)."
 _MDD_JCT_X_MESSENGER,_MDD_JCT_X_MESSENGER_CAPS,Hard-coded ceiling per medium across every source combined: 4 texts per phone and 4 emails per address per 24 hours. Rebuilt every run.
 _MDD_JCT_X_MYRC,_MDD_JCT_X_MYRC_CLIENTS,A person whose information is included in the agency's MyRC extract.
 _MDD_JCT_X_MYRC,_MDD_JCT_X_MYRC_CLIENT_ADDRESSES,A distinct address associated with a client.
