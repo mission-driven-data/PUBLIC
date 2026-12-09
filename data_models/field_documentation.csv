@@ -14418,7 +14418,7 @@ _MDD_JCT_X_CREDIBLE_FINANCIALS_ACCOUNTS,Account Side Is Inferred or Unknown,Bina
 _MDD_JCT_X_CREDIBLE_FINANCIALS_CURRENT_BALANCES,Positive Debit Count,Monetary value used for [Positive Debit Count] in accounting and ledger reporting.
 _MDD_JCT_X_CREDIBLE_FINANCIALS_CURRENT_BALANCES,Positive Credit Count,Monetary value used for [Positive Credit Count] in accounting and ledger reporting.
 _MDD_JCT_X_CREDIBLE_FINANCIALS_CURRENT_BALANCES,Account Side ID,Unique identifier for [Account Side ID] in the Credible financials extension context.
-_MDD_JCT_X_CREDIBLE_FINANCIALS_CURRENT_BALANCES,Service ID,Unique identifier for [Service ID] in the Credible financials extension context.
+_MDD_JCT_X_CREDIBLE_FINANCIALS_CURRENT_BALANCES,Service ID,"The Credible service (client visit) the balance belongs to. -1 holds the combined balance of ledger lines that are not attached to any service, the same convention as [_MDD_JCT_X_CREDIBLE_FINANCIALS_JOURNAL_ENTRIES].[Service ID]."
 _MDD_JCT_X_CREDIBLE_FINANCIALS_CURRENT_BALANCES,Debit,Monetary value used for [Debit] in accounting and ledger reporting.
 _MDD_JCT_X_CREDIBLE_FINANCIALS_CURRENT_BALANCES,Credit,Monetary value used for [Credit] in accounting and ledger reporting.
 _MDD_JCT_X_CREDIBLE_FINANCIALS_CURRENT_BALANCES,Balance,Monetary value used for [Balance] in accounting and ledger reporting.
