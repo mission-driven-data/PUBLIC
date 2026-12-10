@@ -12464,7 +12464,7 @@ _MDD_JCT_X_ALERTS,Alert Include Fields,Optional ordered list of source data fiel
 _MDD_JCT_X_ALERTS,Alert Exclude Fields,Optional list of source data fields that must be omitted from the generated alert detail table.
 _MDD_JCT_X_ALERTS,Alert CTA Label,Optional text supplied by the alert source for the email call-to-action button.
 _MDD_JCT_X_ALERTS,Alert CTA Link,Optional destination link supplied by the alert source for the email call-to-action button.
-_MDD_JCT_X_ALERTS,Alert Data,"JSON object containing the alert event's non-control source fields for display in the generated alert detail table. [Alert ID], [Alert Name], [Alert JCT] and the recipient and presentation columns are not in it."
+_MDD_JCT_X_ALERTS,Alert Data,"JSON object containing the alert event's non-control source fields for display in the generated alert detail table. [Alert ID], [Alert Name], [Alert JCT] and the recipient and presentation columns are not in it. Each key is the source column's own name exactly, whatever characters it holds: periods anywhere (Days to Exp., .Lead, a..b, a.b), brackets and quotes all work, with no warning and no setting (order 20261210-1337)."
 _MDD_JCT_X_ALERTS_VALIDATION,Alert Validation ID,Identifier for one validation finding within the current JCT Alerts module run.
 _MDD_JCT_X_ALERTS_VALIDATION,Alert Source,"Schema-qualified dbo source object associated with the validation finding, or a comma-separated list of contributing source objects when the finding applies to an Alert ID spanning multiple sources."
 _MDD_JCT_X_ALERTS_VALIDATION,Alert ID,Source Alert ID associated with the validation finding when it can be determined.
@@ -12475,7 +12475,7 @@ _MDD_JCT_X_ALERTS_VALIDATION,Alert Recipient Email,"Recipient email on the sourc
 _MDD_JCT_X_ALERTS_VALIDATION,Alert Recipient Channel,"Recipient channel on the source row the finding is about, when it can be determined. NULL for source-level and Alert ID-level findings."
 _MDD_JCT_X_ALERTS_VALIDATION,Alert Validation Scope,"Indicates whether the validation finding applies to a source object, an individual source row, or an Alert ID."
 _MDD_JCT_X_ALERTS_VALIDATION,Alert Validation Field,Canonical JCT Alerts field associated with the validation finding when the issue concerns a specific field.
-_MDD_JCT_X_ALERTS_VALIDATION,Alert Validation Code,"Stable machine-readable code identifying the type of validation finding. A recipient with a bad phone, email or channel is not a finding: it is an Invalid row in _MDD_JCT_X_ALERTS with its reason. There are two recipient findings, both Row scope and Failure, and the recipient is also Invalid in _MDD_JCT_X_ALERTS. EMAIL_DOMAIN_NOT_ALLOWED: an email recipient whose domain is not one of the allowed email domains, with the details 'The email domain <domain> is not one of the allowed email domains, so this address gets no email.' PHONE_NOT_ALLOWED (field Alert Recipient Phone): a text recipient whose phone is not in _MDD_JCT_X_ALERTS_ALLOWED_PHONES, with the details 'This phone number is not on the allowed phone numbers list (_MDD_JCT_X_ALERTS_ALLOWED_PHONES), so it gets no text.', or, when the list is empty, 'The allowed phone numbers list (_MDD_JCT_X_ALERTS_ALLOWED_PHONES) is empty, so no phone gets a text.' An empty list is the texts-off state and does not stop the build."
+_MDD_JCT_X_ALERTS_VALIDATION,Alert Validation Code,"Stable machine-readable code identifying the type of validation finding. A recipient with a bad phone, email or channel is not a finding: it is an Invalid row in _MDD_JCT_X_ALERTS with its reason. There are two recipient findings, both Row scope and Failure, and the recipient is also Invalid in _MDD_JCT_X_ALERTS. EMAIL_DOMAIN_NOT_ALLOWED: an email recipient whose domain is not one of the allowed email domains, with the details 'The email domain <domain> is not one of the allowed email domains, so this address gets no email.' PHONE_NOT_ALLOWED (field Alert Recipient Phone): a text recipient whose phone is not in _MDD_JCT_X_ALERTS_ALLOWED_PHONES, with the details 'This phone number is not on the allowed phone numbers list (_MDD_JCT_X_ALERTS_ALLOWED_PHONES), so it gets no text.', or, when the list is empty, 'The allowed phone numbers list (_MDD_JCT_X_ALERTS_ALLOWED_PHONES) is empty, so no phone gets a text.' An empty list is the texts-off state and does not stop the build. SOURCE_READ_FAILED (Source scope): the source could not be read (a view that fails, for example), with the details 'The table could not be read, so none of its rows are used. SQL Server said: <message>'; its rows are skipped and every other source still builds (order 20261210-1337)."
 _MDD_JCT_X_ALERTS_VALIDATION,Alert Validation Severity,Severity assigned to the validation finding.
 _MDD_JCT_X_ALERTS_VALIDATION,Alert Validation Details,Human-readable explanation of the validation finding that does not include alert message content or arbitrary source data.
 _MDD_JCT_X_ALERTS_HISTORY,Alert History ID,Identity key of the history row.
@@ -12502,6 +12502,37 @@ _MDD_JCT_X_ALERTS_SETTINGS,Alerts Allowed Phone Count,"How many distinct phone n
 _MDD_JCT_X_ALERTS_SETTINGS,Alerts History Years Lookback,How many years _MDD_JCT_X_ALERTS_HISTORY keeps a row after it was last seen: the JCT lookback.
 _MDD_JCT_X_ALERTS_SETTINGS,Alerts History Kept Since,The oldest [Alert Last Seen] date the kept history still holds; older rows are removed each run.
 _MDD_JCT_X_ALERTS_SETTINGS,Alerts Built Date Time,When the Alerts extension built this settings row.
+_MDD_JCT_X_ALERTS_LEDGER,Alert ID,"The alert event, as the source gave it."
+_MDD_JCT_X_ALERTS_LEDGER,Alert Source,"The source table or view (or the list of them) the Alert ID came from, for the dashboard."
+_MDD_JCT_X_ALERTS_LEDGER,Alert Name,"The optional [Alert Name], for the dashboard."
+_MDD_JCT_X_ALERTS_LEDGER,Alert ID Opened On Local,"When Apps/Alerts.py first opened the Alert ID, server local time."
+_MDD_JCT_X_ALERTS_LEDGER,Alert ID Closed On Local,When the Alert ID was closed. Blank while it is open.
+_MDD_JCT_X_ALERTS_LEDGER,Alert ID Status,OPEN or CLOSED.
+_MDD_JCT_X_ALERTS_LEDGER,Alert ID Close Reason,Machine-readable reason the Alert ID was closed.
+_MDD_JCT_X_ALERTS_LOGS,Event Timestamp Local,"When the event was logged, server local time."
+_MDD_JCT_X_ALERTS_LOGS,Event Code,Machine-readable event code.
+_MDD_JCT_X_ALERTS_LOGS,Severity,"Success, Info, Warning or Failure."
+_MDD_JCT_X_ALERTS_LOGS,Run ID,Run ID of the Janet run that logged the event.
+_MDD_JCT_X_ALERTS_LOGS,Alert Source,"The source table or view of the alert, when the event is about one."
+_MDD_JCT_X_ALERTS_LOGS,Alert ID,"The Alert ID the event is about, when there is one."
+_MDD_JCT_X_ALERTS_LOGS,Alert Recipient,"The normalized recipient the event is about, when there is one."
+_MDD_JCT_X_ALERTS_LOGS,Alert Medium,"Text or Email, when the event is about one message."
+_MDD_JCT_X_ALERTS_LOGS,Message ID,"Messenger's archive row ([Message ID] in _MDD_JCT_X_MESSENGER_MESSAGES), when there is one."
+_MDD_JCT_X_ALERTS_LOGS,Details,"Plain-English details, without alert body data."
+_MDD_JCT_X_ALERTS_MESSAGES,Message ID,Messenger's archive row.
+_MDD_JCT_X_ALERTS_MESSAGES,Message Medium,Text or Email.
+_MDD_JCT_X_ALERTS_MESSAGES,Message Source,Always ALERTS.
+_MDD_JCT_X_ALERTS_MESSAGES,Alert ID,"The Alert ID the attempt was for: Messenger's key is the Alert ID, a bar and the recipient (Apps/Alerts.py messenger_key), so it is everything before the last bar."
+_MDD_JCT_X_ALERTS_MESSAGES,Message Date Time,Date and time of the attempt.
+_MDD_JCT_X_ALERTS_MESSAGES,Message Dry Run,True when the attempt was a dry run.
+_MDD_JCT_X_ALERTS_MESSAGES,Message Recipient,The phone number or email address as Alerts gave it.
+_MDD_JCT_X_ALERTS_MESSAGES,Message Subject,Email subject. Blank for texts.
+_MDD_JCT_X_ALERTS_MESSAGES,Message Outcome,What happened to the attempt; see _MDD_JCT_X_MESSENGER_OUTCOMES.
+_MDD_JCT_X_ALERTS_MESSAGES,Message Provider,"Twilio, SMTP or Graph."
+_MDD_JCT_X_ALERTS_MESSAGES,Message Error Code,"Error code as text, on every outcome except sent."
+_MDD_JCT_X_ALERTS_MESSAGES,Message Error Message,Provider error text.
+_MDD_JCT_X_ALERTS_MESSAGES,Message Run ID,Run ID of the Janet run that made the attempt.
+_MDD_JCT_X_ALERTS_MESSAGES,Message Error Code Meaning,"What the error code means, from _MDD_JCT_X_MESSENGER_ERROR_CODES. Blank for a code MDD does not explain yet; the dashboard then shows the provider's own message."
 _MDD_JCT_X_CCBHC_PROCEDURE_CODES,Procedure Code,The CPT or HCPCS procedure code. A service whose procedure code matches a flagged code here counts toward that measure's denominator.
 _MDD_JCT_X_CCBHC_PROCEDURE_CODES,Applies to SDOH,"1 when the code is an SDOH denominator encounter code: the 191 codes on manual p. 63 (PDF p. 64), Step 3, plus 14 codes from MIPS #487 2025 (plan items 2.14 and 3.2). Nursing facility, domiciliary and home visit codes 99315 to 99350 are not flagged because no SDOH source lists them."
 _MDD_JCT_X_CCBHC_PROCEDURE_CODES,Applies to ASC,A general ASC flag carried on the code list. The extension does not use it to pick ASC encounters; it uses the two flags below instead.
