@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CCBHC-T Resource Library</title>
+
+  <!-- MDD brand fonts: Poppins for headings, Source Sans 3 for body text. System fonts are the fallback. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Shown only when index.html is opened by double-clicking it on a computer (see README.md) -->
+<div id="preview" hidden>
+  <p id="preview-message" role="status" aria-live="polite"></p>
+  <p>
+    <label for="preview-files">CSV files:</label>
+    <input type="file" id="preview-files" accept=".csv" multiple>
+  </p>
+</div>
+
+<!-- Shown only when someone follows a tracked link (?r=ID): records the click, then opens the file -->
+<div id="opening" role="status" aria-live="polite" hidden>
+  <h1 id="opening-title">Opening your resource…</h1>
+  <p>If it doesn't open in a moment, <a id="opening-link" href="#">use this link</a>.</p>
+</div>
+
+<div class="wrap" id="library">
+  <header>
+    <h1>Resource Library</h1>
+    <p class="intro">Tools, activities and guides from the CCBHC-T program in one place. Search or use the filters to find what you need.</p>
+  </header>
+
+  <!-- One-time clinic question (the script shows one of these, or neither) -->
+  <div id="clinic-ask" class="clinic" hidden>
+    <label for="clinic-select">Which clinic are you with?</label>
+    <select id="clinic-select"><option value="">Choose your clinic</option></select>
+    <button type="button" class="small-btn" id="clinic-save">Save</button>
+    <button type="button" class="linklike" id="clinic-skip">Skip</button>
+    <span class="why">Helps us see which resources are useful. Asked once, saved only in this browser.</span>
+  </div>
+  <div id="clinic-known" class="clinic" hidden>
+    <span class="now">Clinic: <span id="clinic-name"></span></span>
+    <button type="button" class="linklike" id="clinic-change">Change</button>
+  </div>
+
+  <label class="sr-only" for="search">Search resources</label>
+  <input type="search" id="search" placeholder="Search resources" autocomplete="off">
+
+  <div class="layout">
+    <!-- On phones this button shows or hides the filters -->
+    <button type="button" id="filter-toggle" class="small-btn" aria-expanded="false" aria-controls="filters">Show filters</button>
+
+    <!-- Filter switches. Built automatically from the tags used in data/resources.csv. -->
+    <nav id="filters" class="panel" aria-label="Filters" data-collapsed="true"></nav>
+
+    <main>
+      <div class="panel">
+        <h2 class="sr-only">Resources</h2>
+        <div class="bar">
+          <p id="count" role="status" aria-live="polite"></p>
+          <button type="button" id="clear" class="linklike">Clear all</button>
+        </div>
+        <ul id="list" aria-label="Resources"></ul>
+      </div>
+      <footer>
+        <p id="updated"></p>
+        <p><button type="button" class="linklike" id="clinic-footer" hidden>Tell us which clinic you're with</button></p>
+      </footer>
+    </main>
+  </div>
+</div>
+
+<!-- Resources and clinics are in the data folder (CSV files). Settings are in settings.js.
+     The scripts share their functions, so keep them in this order. -->
+<script src="settings.js"></script>
+<script src="js/helpers.js"></script>
+<script src="js/csv.js"></script>
+<script src="js/data.js"></script>
+<script src="js/clinic.js"></script>
+<script src="js/analytics.js"></script>
+<script src="js/library.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
