@@ -8917,7 +8917,7 @@ _MDD_JCT_NEXTGEN_CLIENTS,Client Name First,The client's first name.
 _MDD_JCT_NEXTGEN_CLIENTS,Client Name Last,The client's last name.
 _MDD_JCT_NEXTGEN_CLIENTS,Client Date of Birth,The date of the individual's birth. The client's date of birth.
 _MDD_JCT_NEXTGEN_CLIENTS,Client Date of Death,The date of the individual's death.
-_MDD_JCT_NEXTGEN_CLIENTS,Client Admission Date,The date associated with the admission or start. The date the client was admitted.
+_MDD_JCT_NEXTGEN_CLIENTS,Client Admission Date,"The date associated with the admission or start. The date the client was admitted. An enrollment whose NextGen start is blank counts from the client's first encounter in that program, as in [Enrollment Start]."
 _MDD_JCT_NEXTGEN_CLIENTS,Client Admission Date Fiscal Year,The organization's fiscal year that is associated with the admission date. The fiscal year of the client admission date.
 _MDD_JCT_NEXTGEN_CLIENTS,Client Discharge Date,The date the individual was discharged. The date the client was discharged.
 _MDD_JCT_NEXTGEN_CLIENTS,Client Discharge Date Fiscal Year,The organization's fiscal year that is associated with the discharge date. The fiscal year of the client discharge date.
@@ -9119,7 +9119,7 @@ _MDD_JCT_NEXTGEN_CONTACTS,Client Name First,The client's first name.
 _MDD_JCT_NEXTGEN_CONTACTS,Client Name Last,The client's last name.
 _MDD_JCT_NEXTGEN_CONTACTS,Client Date of Birth,The date of the individual's birth. The client's date of birth.
 _MDD_JCT_NEXTGEN_CONTACTS,Client Date of Death,The date of the individual's death.
-_MDD_JCT_NEXTGEN_CONTACTS,Client Admission Date,The date associated with the admission or start. The date the client was admitted.
+_MDD_JCT_NEXTGEN_CONTACTS,Client Admission Date,"The date associated with the admission or start. The date the client was admitted. An enrollment whose NextGen start is blank counts from the client's first encounter in that program, as in [Enrollment Start]."
 _MDD_JCT_NEXTGEN_CONTACTS,Client Admission Date Fiscal Year,The organization's fiscal year that is associated with the admission date. The fiscal year of the client admission date.
 _MDD_JCT_NEXTGEN_CONTACTS,Client Discharge Date,The date the individual was discharged. The date the client was discharged.
 _MDD_JCT_NEXTGEN_CONTACTS,Client Discharge Date Fiscal Year,The organization's fiscal year that is associated with the discharge date. The fiscal year of the client discharge date.
@@ -9318,10 +9318,11 @@ _MDD_JCT_NEXTGEN_EMPLOYEE_CLIENT_ASSIGNMENT_PRIMARY,Client Assigned Users Active
 _MDD_JCT_NEXTGEN_ENROLLMENTS,Enrollment ID,Unique ID of the Enrollment.
 _MDD_JCT_NEXTGEN_ENROLLMENTS,Client ID,Unique ID of the Client.
 _MDD_JCT_NEXTGEN_ENROLLMENTS,Program ID,Unique ID of the Program.
-_MDD_JCT_NEXTGEN_ENROLLMENTS,Enrollment Start,"The start of the time span, as a date or datetime value."
+_MDD_JCT_NEXTGEN_ENROLLMENTS,Enrollment Start,"The start of the time span, as a date or datetime value. When NextGen's enrollment date is blank (NextGen stores a blank as 19000101), this is the date of the client's first encounter in that program; [Enrollment Start Date Source] says which."
+_MDD_JCT_NEXTGEN_ENROLLMENTS,Enrollment Start Date Source,"Where [Enrollment Start] came from: 'Enrollment' when NextGen's enrollment date is filled, 'First Encounter' when it was blank (NextGen stores a blank as 19000101) and the start is the date of the client's first encounter in that program, or empty when neither exists and the enrollment has no start."
 _MDD_JCT_NEXTGEN_ENROLLMENTS,Enrollment End,"The end of the time span, as a date or datetime value."
 _MDD_JCT_NEXTGEN_ENROLLMENTS,Enrollment Discharge Date,The date the individual was discharged. The date the client was discharged.
-_MDD_JCT_NEXTGEN_ENROLLMENTS,Enrollment Admission Date,The date associated with the admission or start. The date the client was admitted.
+_MDD_JCT_NEXTGEN_ENROLLMENTS,Enrollment Admission Date,"The date associated with the admission or start. The date the client was admitted. When NextGen's enrollment date is blank (NextGen stores a blank as 19000101), this is the date of the client's first encounter in that program; [Enrollment Start Date Source] says which."
 _MDD_JCT_NEXTGEN_ENROLLMENTS,Enrollment Status,"Closed when the enrollment's discharge date has passed, else Open."
 _MDD_JCT_NEXTGEN_ENROLLMENTS,Client Assigned Employees Primary,DO NOT USE.
 _MDD_JCT_NEXTGEN_ENROLLMENTS,Enrollment Updated Date,The date the Enrollment record was last updated.
@@ -9367,7 +9368,7 @@ _MDD_JCT_NEXTGEN_ENROLLMENTS,Client Name First,The client's first name.
 _MDD_JCT_NEXTGEN_ENROLLMENTS,Client Name Last,The client's last name.
 _MDD_JCT_NEXTGEN_ENROLLMENTS,Client Date of Birth,The date of the individual's birth. The client's date of birth.
 _MDD_JCT_NEXTGEN_ENROLLMENTS,Client Date of Death,The date of the individual's death.
-_MDD_JCT_NEXTGEN_ENROLLMENTS,Client Admission Date,The date associated with the admission or start. The date the client was admitted.
+_MDD_JCT_NEXTGEN_ENROLLMENTS,Client Admission Date,"The date associated with the admission or start. The date the client was admitted. An enrollment whose NextGen start is blank counts from the client's first encounter in that program, as in [Enrollment Start]."
 _MDD_JCT_NEXTGEN_ENROLLMENTS,Client Admission Date Fiscal Year,The organization's fiscal year that is associated with the admission date. The fiscal year of the client admission date.
 _MDD_JCT_NEXTGEN_ENROLLMENTS,Client Discharge Date,The date the individual was discharged. The date the client was discharged.
 _MDD_JCT_NEXTGEN_ENROLLMENTS,Client Discharge Date Fiscal Year,The organization's fiscal year that is associated with the discharge date. The fiscal year of the client discharge date.
@@ -9478,7 +9479,7 @@ _MDD_JCT_NEXTGEN_PROGRAM_MEMBERSHIP_CLIENTS,Client Name First,The client's first
 _MDD_JCT_NEXTGEN_PROGRAM_MEMBERSHIP_CLIENTS,Client Name Last,The client's last name.
 _MDD_JCT_NEXTGEN_PROGRAM_MEMBERSHIP_CLIENTS,Client Date of Birth,The date of the individual's birth. The client's date of birth.
 _MDD_JCT_NEXTGEN_PROGRAM_MEMBERSHIP_CLIENTS,Client Date of Death,The date of the individual's death.
-_MDD_JCT_NEXTGEN_PROGRAM_MEMBERSHIP_CLIENTS,Client Admission Date,The date associated with the admission or start. The date the client was admitted.
+_MDD_JCT_NEXTGEN_PROGRAM_MEMBERSHIP_CLIENTS,Client Admission Date,"The date associated with the admission or start. The date the client was admitted. An enrollment whose NextGen start is blank counts from the client's first encounter in that program, as in [Enrollment Start]."
 _MDD_JCT_NEXTGEN_PROGRAM_MEMBERSHIP_CLIENTS,Client Admission Date Fiscal Year,The organization's fiscal year that is associated with the admission date. The fiscal year of the client admission date.
 _MDD_JCT_NEXTGEN_PROGRAM_MEMBERSHIP_CLIENTS,Client Discharge Date,The date the individual was discharged. The date the client was discharged.
 _MDD_JCT_NEXTGEN_PROGRAM_MEMBERSHIP_CLIENTS,Client Discharge Date Fiscal Year,The organization's fiscal year that is associated with the discharge date. The fiscal year of the client discharge date.
@@ -9879,7 +9880,7 @@ _MDD_JCT_NEXTGEN_SERVICES,Client Name First,The client's first name.
 _MDD_JCT_NEXTGEN_SERVICES,Client Name Last,The client's last name.
 _MDD_JCT_NEXTGEN_SERVICES,Client Date of Birth,The date of the individual's birth. The client's date of birth.
 _MDD_JCT_NEXTGEN_SERVICES,Client Date of Death,The date of the individual's death.
-_MDD_JCT_NEXTGEN_SERVICES,Client Admission Date,The date associated with the admission or start. The date the client was admitted.
+_MDD_JCT_NEXTGEN_SERVICES,Client Admission Date,"The date associated with the admission or start. The date the client was admitted. An enrollment whose NextGen start is blank counts from the client's first encounter in that program, as in [Enrollment Start]."
 _MDD_JCT_NEXTGEN_SERVICES,Client Admission Date Fiscal Year,The organization's fiscal year that is associated with the admission date. The fiscal year of the client admission date.
 _MDD_JCT_NEXTGEN_SERVICES,Client Discharge Date,The date the individual was discharged. The date the client was discharged.
 _MDD_JCT_NEXTGEN_SERVICES,Client Discharge Date Fiscal Year,The organization's fiscal year that is associated with the discharge date. The fiscal year of the client discharge date.
@@ -10000,10 +10001,11 @@ _MDD_JCT_NEXTGEN_SERVICES,User ID Provider Number,A generic number defined withi
 _MDD_JCT_NEXTGEN_SERVICES,User NPI Number,The National Provider Identifier ID of the individual.
 _MDD_JCT_NEXTGEN_SERVICES,User Role Client Care,Indicates whether or not the individual provides direct care.
 _MDD_JCT_NEXTGEN_SERVICES,User NPI Number Link,The URL to the National Provider Identifier registry for the individual.
-_MDD_JCT_NEXTGEN_SERVICES,Enrollment Start,"The start of the time span, as a date or datetime value."
+_MDD_JCT_NEXTGEN_SERVICES,Enrollment Start,"The start of the time span, as a date or datetime value. When NextGen's enrollment date is blank (NextGen stores a blank as 19000101), this is the date of the client's first encounter in that program; [Enrollment Start Date Source] says which."
+_MDD_JCT_NEXTGEN_SERVICES,Enrollment Start Date Source,"Where [Enrollment Start] came from: 'Enrollment' when NextGen's enrollment date is filled, 'First Encounter' when it was blank (NextGen stores a blank as 19000101) and the start is the date of the client's first encounter in that program, or empty when neither exists and the enrollment has no start."
 _MDD_JCT_NEXTGEN_SERVICES,Enrollment End,"The end of the time span, as a date or datetime value."
 _MDD_JCT_NEXTGEN_SERVICES,Enrollment Discharge Date,The date the individual was discharged. The date the client was discharged.
-_MDD_JCT_NEXTGEN_SERVICES,Enrollment Admission Date,The date associated with the admission or start. The date the client was admitted.
+_MDD_JCT_NEXTGEN_SERVICES,Enrollment Admission Date,"The date associated with the admission or start. The date the client was admitted. When NextGen's enrollment date is blank (NextGen stores a blank as 19000101), this is the date of the client's first encounter in that program; [Enrollment Start Date Source] says which."
 _MDD_JCT_NEXTGEN_SERVICES,Enrollment Status,"Closed when the enrollment's discharge date has passed, else Open."
 _MDD_JCT_NEXTGEN_SERVICES,Client Assigned Employees Primary,DO NOT USE.
 _MDD_JCT_NEXTGEN_SERVICES,Enrollment Updated Date,The date the Enrollment record was last updated.
@@ -10261,7 +10263,7 @@ _MDD_JCT_NEXTGEN_CLIENT_MEDS,Client Name First,The client's first name.
 _MDD_JCT_NEXTGEN_CLIENT_MEDS,Client Name Last,The client's last name.
 _MDD_JCT_NEXTGEN_CLIENT_MEDS,Client Date of Birth,The date of the individual's birth. The client's date of birth.
 _MDD_JCT_NEXTGEN_CLIENT_MEDS,Client Date of Death,The date of the individual's death.
-_MDD_JCT_NEXTGEN_CLIENT_MEDS,Client Admission Date,The date associated with the admission or start. The date the client was admitted.
+_MDD_JCT_NEXTGEN_CLIENT_MEDS,Client Admission Date,"The date associated with the admission or start. The date the client was admitted. An enrollment whose NextGen start is blank counts from the client's first encounter in that program, as in [Enrollment Start]."
 _MDD_JCT_NEXTGEN_CLIENT_MEDS,Client Admission Date Fiscal Year,The organization's fiscal year that is associated with the admission date. The fiscal year of the client admission date.
 _MDD_JCT_NEXTGEN_CLIENT_MEDS,Client Discharge Date,The date the individual was discharged. The date the client was discharged.
 _MDD_JCT_NEXTGEN_CLIENT_MEDS,Client Discharge Date Fiscal Year,The organization's fiscal year that is associated with the discharge date. The fiscal year of the client discharge date.
@@ -10424,7 +10426,7 @@ _MDD_JCT_NEXTGEN_ORDERS,Client Name First,The client's first name.
 _MDD_JCT_NEXTGEN_ORDERS,Client Name Last,The client's last name.
 _MDD_JCT_NEXTGEN_ORDERS,Client Date of Birth,The date of the individual's birth. The client's date of birth.
 _MDD_JCT_NEXTGEN_ORDERS,Client Date of Death,The date of the individual's death.
-_MDD_JCT_NEXTGEN_ORDERS,Client Admission Date,The date associated with the admission or start. The date the client was admitted.
+_MDD_JCT_NEXTGEN_ORDERS,Client Admission Date,"The date associated with the admission or start. The date the client was admitted. An enrollment whose NextGen start is blank counts from the client's first encounter in that program, as in [Enrollment Start]."
 _MDD_JCT_NEXTGEN_ORDERS,Client Admission Date Fiscal Year,The organization's fiscal year that is associated with the admission date. The fiscal year of the client admission date.
 _MDD_JCT_NEXTGEN_ORDERS,Client Discharge Date,The date the individual was discharged. The date the client was discharged.
 _MDD_JCT_NEXTGEN_ORDERS,Client Discharge Date Fiscal Year,The organization's fiscal year that is associated with the discharge date. The fiscal year of the client discharge date.
@@ -10545,7 +10547,7 @@ _MDD_JCT_NEXTGEN_ORDER_ITEMS,Client Name First,The client's first name.
 _MDD_JCT_NEXTGEN_ORDER_ITEMS,Client Name Last,The client's last name.
 _MDD_JCT_NEXTGEN_ORDER_ITEMS,Client Date of Birth,The date of the individual's birth. The client's date of birth.
 _MDD_JCT_NEXTGEN_ORDER_ITEMS,Client Date of Death,The date of the individual's death.
-_MDD_JCT_NEXTGEN_ORDER_ITEMS,Client Admission Date,The date associated with the admission or start. The date the client was admitted.
+_MDD_JCT_NEXTGEN_ORDER_ITEMS,Client Admission Date,"The date associated with the admission or start. The date the client was admitted. An enrollment whose NextGen start is blank counts from the client's first encounter in that program, as in [Enrollment Start]."
 _MDD_JCT_NEXTGEN_ORDER_ITEMS,Client Admission Date Fiscal Year,The organization's fiscal year that is associated with the admission date. The fiscal year of the client admission date.
 _MDD_JCT_NEXTGEN_ORDER_ITEMS,Client Discharge Date,The date the individual was discharged. The date the client was discharged.
 _MDD_JCT_NEXTGEN_ORDER_ITEMS,Client Discharge Date Fiscal Year,The organization's fiscal year that is associated with the discharge date. The fiscal year of the client discharge date.
@@ -10709,7 +10711,7 @@ _MDD_JCT_NEXTGEN_CLIENT_LAB_TESTS,Client Name First,The client's first name.
 _MDD_JCT_NEXTGEN_CLIENT_LAB_TESTS,Client Name Last,The client's last name.
 _MDD_JCT_NEXTGEN_CLIENT_LAB_TESTS,Client Date of Birth,The date of the individual's birth. The client's date of birth.
 _MDD_JCT_NEXTGEN_CLIENT_LAB_TESTS,Client Date of Death,The date of the individual's death.
-_MDD_JCT_NEXTGEN_CLIENT_LAB_TESTS,Client Admission Date,The date associated with the admission or start. The date the client was admitted.
+_MDD_JCT_NEXTGEN_CLIENT_LAB_TESTS,Client Admission Date,"The date associated with the admission or start. The date the client was admitted. An enrollment whose NextGen start is blank counts from the client's first encounter in that program, as in [Enrollment Start]."
 _MDD_JCT_NEXTGEN_CLIENT_LAB_TESTS,Client Admission Date Fiscal Year,The organization's fiscal year that is associated with the admission date. The fiscal year of the client admission date.
 _MDD_JCT_NEXTGEN_CLIENT_LAB_TESTS,Client Discharge Date,The date the individual was discharged. The date the client was discharged.
 _MDD_JCT_NEXTGEN_CLIENT_LAB_TESTS,Client Discharge Date Fiscal Year,The organization's fiscal year that is associated with the discharge date. The fiscal year of the client discharge date.
@@ -10869,7 +10871,7 @@ _MDD_JCT_NEXTGEN_CLIENT_LAB_TEST_RESULTS,Client Name First,The client's first na
 _MDD_JCT_NEXTGEN_CLIENT_LAB_TEST_RESULTS,Client Name Last,The client's last name.
 _MDD_JCT_NEXTGEN_CLIENT_LAB_TEST_RESULTS,Client Date of Birth,The date of the individual's birth. The client's date of birth.
 _MDD_JCT_NEXTGEN_CLIENT_LAB_TEST_RESULTS,Client Date of Death,The date of the individual's death.
-_MDD_JCT_NEXTGEN_CLIENT_LAB_TEST_RESULTS,Client Admission Date,The date associated with the admission or start. The date the client was admitted.
+_MDD_JCT_NEXTGEN_CLIENT_LAB_TEST_RESULTS,Client Admission Date,"The date associated with the admission or start. The date the client was admitted. An enrollment whose NextGen start is blank counts from the client's first encounter in that program, as in [Enrollment Start]."
 _MDD_JCT_NEXTGEN_CLIENT_LAB_TEST_RESULTS,Client Admission Date Fiscal Year,The organization's fiscal year that is associated with the admission date. The fiscal year of the client admission date.
 _MDD_JCT_NEXTGEN_CLIENT_LAB_TEST_RESULTS,Client Discharge Date,The date the individual was discharged. The date the client was discharged.
 _MDD_JCT_NEXTGEN_CLIENT_LAB_TEST_RESULTS,Client Discharge Date Fiscal Year,The organization's fiscal year that is associated with the discharge date. The fiscal year of the client discharge date.
@@ -11102,7 +11104,7 @@ _MDD_JCT_NEXTGEN_INSURANCE_PLANS,Client Name First,The client's first name.
 _MDD_JCT_NEXTGEN_INSURANCE_PLANS,Client Name Last,The client's last name.
 _MDD_JCT_NEXTGEN_INSURANCE_PLANS,Client Date of Birth,The date of the individual's birth. The client's date of birth.
 _MDD_JCT_NEXTGEN_INSURANCE_PLANS,Client Date of Death,The date of the individual's death.
-_MDD_JCT_NEXTGEN_INSURANCE_PLANS,Client Admission Date,The date associated with the admission or start. The date the client was admitted.
+_MDD_JCT_NEXTGEN_INSURANCE_PLANS,Client Admission Date,"The date associated with the admission or start. The date the client was admitted. An enrollment whose NextGen start is blank counts from the client's first encounter in that program, as in [Enrollment Start]."
 _MDD_JCT_NEXTGEN_INSURANCE_PLANS,Client Admission Date Fiscal Year,The organization's fiscal year that is associated with the admission date. The fiscal year of the client admission date.
 _MDD_JCT_NEXTGEN_INSURANCE_PLANS,Client Discharge Date,The date the individual was discharged. The date the client was discharged.
 _MDD_JCT_NEXTGEN_INSURANCE_PLANS,Client Discharge Date Fiscal Year,The organization's fiscal year that is associated with the discharge date. The fiscal year of the client discharge date.
@@ -11192,7 +11194,7 @@ _MDD_JCT_NEXTGEN_TXPLANS_DUE,Program ID,The program with the client's open enrol
 _MDD_JCT_NEXTGEN_TXPLANS_DUE,Enrollment ID,The client's open enrollment in the program (the latest start when there are two).
 _MDD_JCT_NEXTGEN_TXPLANS_DUE,Client Name,Client first and last name.
 _MDD_JCT_NEXTGEN_TXPLANS_DUE,Program Name,Program name.
-_MDD_JCT_NEXTGEN_TXPLANS_DUE,Enrollment Start,Start of the enrollment.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE,Enrollment Start,"Start of the enrollment. When NextGen's enrollment date is blank (NextGen stores a blank as 19000101), this is the date of the client's first encounter in that program; [Enrollment Start Date Source] says which."
 _MDD_JCT_NEXTGEN_TXPLANS_DUE,Plan Staff,"The client's active assigned users ([Client Assigned Users Active Primary]: the providers on the client's open enrollments), for the Caseload page. Not the recipient list."
 _MDD_JCT_NEXTGEN_TXPLANS_DUE,Days To First Plan,Days after the enrollment starts that the first plan is due.
 _MDD_JCT_NEXTGEN_TXPLANS_DUE,Days Between Plans,Days after a plan that the next plan is due.
@@ -11231,7 +11233,7 @@ _MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Program ID,"The program the plan counts for
 _MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Enrollment ID,"The enrollment the plan counts for: the client's enrollment in the encounter's program open on the encounter date (latest start wins), as the services sections assign it."
 _MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Client Name,Client first and last name.
 _MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Program Name,Program name.
-_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Enrollment Start,Start of the enrollment.
+_MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Enrollment Start,"Start of the enrollment. When NextGen's enrollment date is blank (NextGen stores a blank as 19000101), this is the date of the client's first encounter in that program; [Enrollment Start Date Source] says which."
 _MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Plan Date,The encounter date.
 _MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Plan Visit Type ID,"The encounter's service: the event of its linked appointment (events.event_id, [Service Type ID] in _MDD_JCT_NEXTGEN_SERVICES). One of the three columns that must match the plan definitions table. An encounter with no linked appointment has no service and is never a plan."
 _MDD_JCT_NEXTGEN_TXPLANS_DUE_HISTORY,Plan Visit Type,The service's name (events.event_short).
@@ -12464,6 +12466,9 @@ _MDD_JCT_X_ALERTS,Alert Include Fields,Optional ordered list of source data fiel
 _MDD_JCT_X_ALERTS,Alert Exclude Fields,Optional list of source data fields that must be omitted from the generated alert detail table.
 _MDD_JCT_X_ALERTS,Alert CTA Label,Optional text supplied by the alert source for the email call-to-action button.
 _MDD_JCT_X_ALERTS,Alert CTA Link,Optional destination link supplied by the alert source for the email call-to-action button.
+_MDD_JCT_X_ALERTS,Alert Is Digest,"Optional digest switch from the alert source, as text, trimmed (order 20261218-1233, plan section 23). Yes, true or 1, in any case, with a non-blank [Alert Name] puts this alert's emails in each recipient's daily digest for that Alert Name and source; Apps/Alerts.py decides the value. With a blank Alert Name the alert is sent on its own and gets a DIGEST_NAME_MISSING finding. Texts are never digested. Never a field in [Alert Data]."
+_MDD_JCT_X_ALERTS,Alert Digest Sort,"Optional card order inside a digest, as text (order 20261218-1233). Apps/Alerts.py sorts ascending, numbers as numbers before text, blanks last, ties by Alert ID; cards read left to right, then the next row. Never a field in [Alert Data]."
+_MDD_JCT_X_ALERTS,Alert Digest Results As Attachment,"Optional switch, as text, trimmed (order 20261218-1233). Yes, true or 1, in any case (the first non-blank value in digest order), attaches an .xlsx of the digest's rows to the digest email, built in memory by Apps/Excel.py. Never a field in [Alert Data]."
 _MDD_JCT_X_ALERTS,Alert Data,"JSON object containing the alert event's non-control source fields for display in the generated alert detail table. [Alert ID], [Alert Name], [Alert JCT] and the recipient and presentation columns are not in it. Each key is the source column's own name exactly, whatever characters it holds: periods anywhere (Days to Exp., .Lead, a..b, a.b), brackets and quotes all work, with no warning and no setting (order 20261210-1337)."
 _MDD_JCT_X_ALERTS_VALIDATION,Alert Validation ID,Identifier for one validation finding within the current JCT Alerts module run.
 _MDD_JCT_X_ALERTS_VALIDATION,Alert Source,"Schema-qualified dbo source object associated with the validation finding, or a comma-separated list of contributing source objects when the finding applies to an Alert ID spanning multiple sources."
@@ -12475,8 +12480,8 @@ _MDD_JCT_X_ALERTS_VALIDATION,Alert Recipient Email,"Recipient email on the sourc
 _MDD_JCT_X_ALERTS_VALIDATION,Alert Recipient Channel,"Recipient channel on the source row the finding is about, when it can be determined. NULL for source-level and Alert ID-level findings."
 _MDD_JCT_X_ALERTS_VALIDATION,Alert Validation Scope,"Indicates whether the validation finding applies to a source object, an individual source row, or an Alert ID."
 _MDD_JCT_X_ALERTS_VALIDATION,Alert Validation Field,Canonical JCT Alerts field associated with the validation finding when the issue concerns a specific field.
-_MDD_JCT_X_ALERTS_VALIDATION,Alert Validation Code,"Stable machine-readable code identifying the type of validation finding. A recipient with a bad phone, email or channel is not a finding: it is an Invalid row in _MDD_JCT_X_ALERTS with its reason. There are two recipient findings, both Row scope and Failure, and the recipient is also Invalid in _MDD_JCT_X_ALERTS. EMAIL_DOMAIN_NOT_ALLOWED: an email recipient whose domain is not one of the allowed email domains, with the details 'The email domain <domain> is not one of the allowed email domains, so this address gets no email.' PHONE_NOT_ALLOWED (field Alert Recipient Phone): a text recipient whose phone is not in _MDD_JCT_X_ALERTS_ALLOWED_PHONES, with the details 'This phone number is not on the allowed phone numbers list (_MDD_JCT_X_ALERTS_ALLOWED_PHONES), so it gets no text.', or, when the list is empty, 'The allowed phone numbers list (_MDD_JCT_X_ALERTS_ALLOWED_PHONES) is empty, so no phone gets a text.' An empty list is the texts-off state and does not stop the build. SOURCE_READ_FAILED (Source scope): the source could not be read (a view that fails, for example), with the details 'The table could not be read, so none of its rows are used. SQL Server said: <message>'; its rows are skipped and every other source still builds (order 20261210-1337)."
-_MDD_JCT_X_ALERTS_VALIDATION,Alert Validation Severity,Severity assigned to the validation finding.
+_MDD_JCT_X_ALERTS_VALIDATION,Alert Validation Code,"Stable machine-readable code identifying the type of validation finding. A recipient with a bad phone, email or channel is not a finding: it is an Invalid row in _MDD_JCT_X_ALERTS with its reason. There are two recipient findings, both Row scope and Failure, and the recipient is also Invalid in _MDD_JCT_X_ALERTS. EMAIL_DOMAIN_NOT_ALLOWED: an email recipient whose domain is not one of the allowed email domains, with the details 'The email domain <domain> is not one of the allowed email domains, so this address gets no email.' PHONE_NOT_ALLOWED (field Alert Recipient Phone): a text recipient whose phone is not in _MDD_JCT_X_ALERTS_ALLOWED_PHONES, with the details 'This phone number is not on the allowed phone numbers list (_MDD_JCT_X_ALERTS_ALLOWED_PHONES), so it gets no text.', or, when the list is empty, 'The allowed phone numbers list (_MDD_JCT_X_ALERTS_ALLOWED_PHONES) is empty, so no phone gets a text.' An empty list is the texts-off state and does not stop the build. SOURCE_READ_FAILED (Source scope): the source could not be read (a view that fails, for example), with the details 'The table could not be read, so none of its rows are used. SQL Server said: <message>'; its rows are skipped and every other source still builds (order 20261210-1337). DIGEST_NAME_MISSING (Row scope, field Alert Name, severity Warning, one per Alert ID): [Alert Is Digest] is yes, true or 1 but [Alert Name] is blank, with the details 'Alert Is Digest is on but Alert Name is blank, so this alert is sent on its own. Give it an Alert Name to put it in a digest.'; the alert still goes, on its own (order 20261218-1233, plan section 23)."
+_MDD_JCT_X_ALERTS_VALIDATION,Alert Validation Severity,Severity assigned to the validation finding. Failure skips what it names; Warning (DIGEST_NAME_MISSING) does not.
 _MDD_JCT_X_ALERTS_VALIDATION,Alert Validation Details,Human-readable explanation of the validation finding that does not include alert message content or arbitrary source data.
 _MDD_JCT_X_ALERTS_HISTORY,Alert History ID,Identity key of the history row.
 _MDD_JCT_X_ALERTS_HISTORY,Alert Source,Schema-qualified dbo table or view the row came from.
