@@ -1884,7 +1884,7 @@ _MDD_JCT_CREDIBLE_APPOINTMENTS_USERS,Appointment Type Is Multi-Stage Approval,
 _MDD_JCT_CREDIBLE_APPOINTMENTS_USERS,Appointment Type Is Shift Note,
 _MDD_JCT_CREDIBLE_APPOINTMENTS_USERS,Appointment Type Is Private,
 _MDD_JCT_CREDIBLE_APPOINTMENT_DX,Appointment ID,Unique ID of the Appointment.
-_MDD_JCT_CREDIBLE_APPOINTMENT_DX,Appointment Dx Order,Andrew will think about how to handle the Dx Order field.
+_MDD_JCT_CREDIBLE_APPOINTMENT_DX,Appointment Dx Order,"The position of the diagnosis on the appointment, starting at 1 for the first diagnosis listed."
 _MDD_JCT_CREDIBLE_APPOINTMENT_DX,Dx Code,
 _MDD_JCT_CREDIBLE_APPOINTMENT_DX,Appointment Dx Sequence ASC,"An integer, starting at 1, in the sequence of events in chronological order associated with the time span."
 _MDD_JCT_CREDIBLE_APPOINTMENT_DX,Appointment Dx Sequence DESC,"An integer, ending at 1, in the sequence of events in chronological order associated with the time span."
@@ -2079,7 +2079,7 @@ _MDD_JCT_CREDIBLE_APPOINTMENT_SIGNATURES_BOX_8,Signature Signatory Name,
 _MDD_JCT_CREDIBLE_APPOINTMENT_SIGNATURES_BOX_8,Signature Time Last Signature To Signature (Hours),
 _MDD_JCT_CREDIBLE_APPOINTMENT_SIGNATURES_BOX_8,Previous Signature Signatory,
 _MDD_JCT_CREDIBLE_APPOINTMENT_SIGNATURES_BOX_8,Previous Signature ID,Unique ID of the Previous Signature.
-_MDD_JCT_CREDIBLE_APPOINTMENT_SIGNATURES_LBLS,Order,Andrew will think about how to handle the Dx Order field.
+_MDD_JCT_CREDIBLE_APPOINTMENT_SIGNATURES_LBLS,Order,"The position of the signature box the label belongs to, from 1 to 8."
 _MDD_JCT_CREDIBLE_APPOINTMENT_SIGNATURES_LBLS,Label,
 _MDD_JCT_CREDIBLE_APPOINTMENT_SIGNATURES_SEQUENCE,Appointment ID,Unique ID of the Appointment.
 _MDD_JCT_CREDIBLE_APPOINTMENT_SIGNATURES_SEQUENCE,Signature Sequence ASC,
@@ -2836,7 +2836,7 @@ _MDD_JCT_CREDIBLE_CLIENTS_VALUES,First Name,
 _MDD_JCT_CREDIBLE_CLIENTS_VALUES,First Name Id,
 _MDD_JCT_CREDIBLE_CLIENTS_VALUES,Mi,
 _MDD_JCT_CREDIBLE_CLIENTS_VALUES,Mi Id,
-_MDD_JCT_CREDIBLE_CLIENTS_VALUES,Dob,NEED TO RENAME [Date of Birth].
+_MDD_JCT_CREDIBLE_CLIENTS_VALUES,Dob,The individual's date of birth.
 _MDD_JCT_CREDIBLE_CLIENTS_VALUES,Dob Id,
 _MDD_JCT_CREDIBLE_CLIENTS_VALUES,Address1,
 _MDD_JCT_CREDIBLE_CLIENTS_VALUES,Address1 Id,
@@ -2984,7 +2984,7 @@ _MDD_JCT_CREDIBLE_CLIENTS_VALUES,Release Information,
 _MDD_JCT_CREDIBLE_CLIENTS_VALUES,Release Information Id,
 _MDD_JCT_CREDIBLE_CLIENTS_VALUES,Sig Source,
 _MDD_JCT_CREDIBLE_CLIENTS_VALUES,Sig Source Id,
-_MDD_JCT_CREDIBLE_CLIENTS_VALUES,Company,NEED TO RENAME [Agency Name].
+_MDD_JCT_CREDIBLE_CLIENTS_VALUES,Company,The agency name.
 _MDD_JCT_CREDIBLE_CLIENTS_VALUES,Company Id,
 _MDD_JCT_CREDIBLE_CLIENTS_VALUES,Date Created,
 _MDD_JCT_CREDIBLE_CLIENTS_VALUES,Date Created Id,
@@ -3635,7 +3635,7 @@ _MDD_JCT_CREDIBLE_CLIENT_LAB_ACCESSIONS,Order Signed Date,
 _MDD_JCT_CREDIBLE_CLIENT_LAB_ACCESSIONS,Order Signed By,
 _MDD_JCT_CREDIBLE_CLIENT_LAB_ACCESSIONS,Ordering Prescriber User ID,Unique ID of the Ordering Prescriber User.
 _MDD_JCT_CREDIBLE_CLIENT_LAB_ACCESSIONS,Ordering Prescriber User Name First & Last w/Initial,The ordering prescriber's name.
-_MDD_JCT_CREDIBLE_CLIENT_LAB_ACCESSIONS,Order Type,The order type value as shaped by this module. A source SQL comment notes that the human-readable mapping of order type code values is still pending confirmation. Human-readable order-type mappings are still pending external confirmation.
+_MDD_JCT_CREDIBLE_CLIENT_LAB_ACCESSIONS,Order Type,The order type value as shaped by this module.
 _MDD_JCT_CREDIBLE_CLIENT_LAB_ACCESSIONS,Order Status,The status of the order as shaped by this module. This status is determined by module logic using whether the order end date is missing or in the future.
 _MDD_JCT_CREDIBLE_CLIENT_LAB_ACCESSIONS,Order Created Date,The date the Order record was created.
 _MDD_JCT_CREDIBLE_CLIENT_LAB_ACCESSIONS,Order Updated Date,The date the Order record was last updated.
@@ -3847,7 +3847,7 @@ _MDD_JCT_CREDIBLE_CLIENT_LAB_ACCESSIONS,Order Item Reason,
 _MDD_JCT_CREDIBLE_CLIENT_LAB_ACCESSIONS,Order Item Type,
 _MDD_JCT_CREDIBLE_CLIENT_LAB_ACCESSIONS,Order Item Is Medication,"This is an inferred classification based on medication-like details, not an explicit structured medication flag from QuickMAR. Indicates whether the order item is considered a medication item."
 _MDD_JCT_CREDIBLE_CLIENT_LAB_ACCESSIONS,Order Item Is Prescription,Indicates whether the item is treated as a prescription.
-_MDD_JCT_CREDIBLE_CLIENT_LAB_ACCESSIONS,Order Item Is Lab,Indicates whether the order item is treated as a lab item. A source SQL comment notes this field is currently placeholder logic and may later be inferred from [Order Type]. This is currently a provisional placeholder because lab classification may later be inferred from [Order Type].
+_MDD_JCT_CREDIBLE_CLIENT_LAB_ACCESSIONS,Order Item Is Lab,Indicates whether the order item is treated as a lab item.
 _MDD_JCT_CREDIBLE_CLIENT_LAB_ACCESSIONS,Medication ID,Unique ID of the Medication.
 _MDD_JCT_CREDIBLE_CLIENT_LAB_ACCESSIONS,Enrollment ID,Unique ID of the Enrollment.
 _MDD_JCT_CREDIBLE_CLIENT_LAB_ACCESSIONS,Order Item Acknowledged Date,
@@ -3999,7 +3999,7 @@ _MDD_JCT_CREDIBLE_CLIENT_LAB_TESTS,Order Signed Date,
 _MDD_JCT_CREDIBLE_CLIENT_LAB_TESTS,Order Signed By,
 _MDD_JCT_CREDIBLE_CLIENT_LAB_TESTS,Ordering Prescriber User ID,Unique ID of the Ordering Prescriber User.
 _MDD_JCT_CREDIBLE_CLIENT_LAB_TESTS,Ordering Prescriber User Name First & Last w/Initial,The ordering prescriber's name.
-_MDD_JCT_CREDIBLE_CLIENT_LAB_TESTS,Order Type,The order type value as shaped by this module. A source SQL comment notes that the human-readable mapping of order type code values is still pending confirmation. Human-readable order-type mappings are still pending external confirmation.
+_MDD_JCT_CREDIBLE_CLIENT_LAB_TESTS,Order Type,The order type value as shaped by this module.
 _MDD_JCT_CREDIBLE_CLIENT_LAB_TESTS,Order Status,The status of the order as shaped by this module. This status is determined by module logic using whether the order end date is missing or in the future.
 _MDD_JCT_CREDIBLE_CLIENT_LAB_TESTS,Order Created Date,The date the Order record was created.
 _MDD_JCT_CREDIBLE_CLIENT_LAB_TESTS,Order Updated Date,The date the Order record was last updated.
@@ -4211,7 +4211,7 @@ _MDD_JCT_CREDIBLE_CLIENT_LAB_TESTS,Order Item Reason,
 _MDD_JCT_CREDIBLE_CLIENT_LAB_TESTS,Order Item Type,
 _MDD_JCT_CREDIBLE_CLIENT_LAB_TESTS,Order Item Is Medication,"This is an inferred classification based on medication-like details, not an explicit structured medication flag from QuickMAR. Indicates whether the order item is considered a medication item."
 _MDD_JCT_CREDIBLE_CLIENT_LAB_TESTS,Order Item Is Prescription,Indicates whether the item is treated as a prescription.
-_MDD_JCT_CREDIBLE_CLIENT_LAB_TESTS,Order Item Is Lab,Indicates whether the order item is treated as a lab item. A source SQL comment notes this field is currently placeholder logic and may later be inferred from [Order Type]. This is currently a provisional placeholder because lab classification may later be inferred from [Order Type].
+_MDD_JCT_CREDIBLE_CLIENT_LAB_TESTS,Order Item Is Lab,Indicates whether the order item is treated as a lab item.
 _MDD_JCT_CREDIBLE_CLIENT_LAB_TESTS,Medication ID,Unique ID of the Medication.
 _MDD_JCT_CREDIBLE_CLIENT_LAB_TESTS,Enrollment ID,Unique ID of the Enrollment.
 _MDD_JCT_CREDIBLE_CLIENT_LAB_TESTS,Order Item Acknowledged Date,
@@ -4366,7 +4366,7 @@ _MDD_JCT_CREDIBLE_CLIENT_LAB_TEST_RESULTS,Order Signed Date,
 _MDD_JCT_CREDIBLE_CLIENT_LAB_TEST_RESULTS,Order Signed By,
 _MDD_JCT_CREDIBLE_CLIENT_LAB_TEST_RESULTS,Ordering Prescriber User ID,Unique ID of the Ordering Prescriber User.
 _MDD_JCT_CREDIBLE_CLIENT_LAB_TEST_RESULTS,Ordering Prescriber User Name First & Last w/Initial,The ordering prescriber's name.
-_MDD_JCT_CREDIBLE_CLIENT_LAB_TEST_RESULTS,Order Type,The order type value as shaped by this module. A source SQL comment notes that the human-readable mapping of order type code values is still pending confirmation. Human-readable order-type mappings are still pending external confirmation.
+_MDD_JCT_CREDIBLE_CLIENT_LAB_TEST_RESULTS,Order Type,The order type value as shaped by this module.
 _MDD_JCT_CREDIBLE_CLIENT_LAB_TEST_RESULTS,Order Status,The status of the order as shaped by this module. This status is determined by module logic using whether the order end date is missing or in the future.
 _MDD_JCT_CREDIBLE_CLIENT_LAB_TEST_RESULTS,Order Created Date,The date the Order record was created.
 _MDD_JCT_CREDIBLE_CLIENT_LAB_TEST_RESULTS,Order Updated Date,The date the Order record was last updated.
@@ -4578,7 +4578,7 @@ _MDD_JCT_CREDIBLE_CLIENT_LAB_TEST_RESULTS,Order Item Reason,
 _MDD_JCT_CREDIBLE_CLIENT_LAB_TEST_RESULTS,Order Item Type,
 _MDD_JCT_CREDIBLE_CLIENT_LAB_TEST_RESULTS,Order Item Is Medication,"This is an inferred classification based on medication-like details, not an explicit structured medication flag from QuickMAR. Indicates whether the order item is considered a medication item."
 _MDD_JCT_CREDIBLE_CLIENT_LAB_TEST_RESULTS,Order Item Is Prescription,Indicates whether the item is treated as a prescription.
-_MDD_JCT_CREDIBLE_CLIENT_LAB_TEST_RESULTS,Order Item Is Lab,Indicates whether the order item is treated as a lab item. A source SQL comment notes this field is currently placeholder logic and may later be inferred from [Order Type]. This is currently a provisional placeholder because lab classification may later be inferred from [Order Type].
+_MDD_JCT_CREDIBLE_CLIENT_LAB_TEST_RESULTS,Order Item Is Lab,Indicates whether the order item is treated as a lab item.
 _MDD_JCT_CREDIBLE_CLIENT_LAB_TEST_RESULTS,Medication ID,Unique ID of the Medication.
 _MDD_JCT_CREDIBLE_CLIENT_LAB_TEST_RESULTS,Enrollment ID,Unique ID of the Enrollment.
 _MDD_JCT_CREDIBLE_CLIENT_LAB_TEST_RESULTS,Order Item Acknowledged Date,
@@ -4886,7 +4886,7 @@ _MDD_JCT_CREDIBLE_CLIENT_MEDS,Order Signed Date,
 _MDD_JCT_CREDIBLE_CLIENT_MEDS,Order Signed By,
 _MDD_JCT_CREDIBLE_CLIENT_MEDS,Ordering Prescriber User ID,Unique ID of the Ordering Prescriber User.
 _MDD_JCT_CREDIBLE_CLIENT_MEDS,Ordering Prescriber User Name First & Last w/Initial,The ordering prescriber's name.
-_MDD_JCT_CREDIBLE_CLIENT_MEDS,Order Type,The order type value as shaped by this module. A source SQL comment notes that the human-readable mapping of order type code values is still pending confirmation. Human-readable order-type mappings are still pending external confirmation.
+_MDD_JCT_CREDIBLE_CLIENT_MEDS,Order Type,The order type value as shaped by this module.
 _MDD_JCT_CREDIBLE_CLIENT_MEDS,Order Status,The status of the order as shaped by this module. This status is determined by module logic using whether the order end date is missing or in the future.
 _MDD_JCT_CREDIBLE_CLIENT_MEDS,Order Created Date,The date the Order record was created.
 _MDD_JCT_CREDIBLE_CLIENT_MEDS,Order Updated Date,The date the Order record was last updated.
@@ -4967,7 +4967,7 @@ _MDD_JCT_CREDIBLE_CLIENT_ORDERS_LAB_ITEMS,Order Item Reason,
 _MDD_JCT_CREDIBLE_CLIENT_ORDERS_LAB_ITEMS,Order Item Type,
 _MDD_JCT_CREDIBLE_CLIENT_ORDERS_LAB_ITEMS,Order Item Is Medication,"This is an inferred classification based on medication-like details, not an explicit structured medication flag from QuickMAR. Indicates whether the order item is considered a medication item."
 _MDD_JCT_CREDIBLE_CLIENT_ORDERS_LAB_ITEMS,Order Item Is Prescription,Indicates whether the item is treated as a prescription.
-_MDD_JCT_CREDIBLE_CLIENT_ORDERS_LAB_ITEMS,Order Item Is Lab,Indicates whether the order item is treated as a lab item. A source SQL comment notes this field is currently placeholder logic and may later be inferred from [Order Type]. This is currently a provisional placeholder because lab classification may later be inferred from [Order Type].
+_MDD_JCT_CREDIBLE_CLIENT_ORDERS_LAB_ITEMS,Order Item Is Lab,Indicates whether the order item is treated as a lab item.
 _MDD_JCT_CREDIBLE_CLIENT_ORDERS_LAB_ITEMS,Medication ID,Unique ID of the Medication.
 _MDD_JCT_CREDIBLE_CLIENT_ORDERS_LAB_ITEMS,Enrollment ID,Unique ID of the Enrollment.
 _MDD_JCT_CREDIBLE_CLIENT_ORDERS_LAB_ITEMS,Order Item Acknowledged Date,
@@ -4982,7 +4982,7 @@ _MDD_JCT_CREDIBLE_CLIENT_ORDERS_LAB_ITEMS,Lab Order ID,Unique ID of the Lab Orde
 _MDD_JCT_CREDIBLE_CLIENT_ORDERS_LAB_ITEMS,Order Signed Date,
 _MDD_JCT_CREDIBLE_CLIENT_ORDERS_LAB_ITEMS,Order Signed By,
 _MDD_JCT_CREDIBLE_CLIENT_ORDERS_LAB_ITEMS,Ordering Prescriber User ID,Unique ID of the Ordering Prescriber User.
-_MDD_JCT_CREDIBLE_CLIENT_ORDERS_LAB_ITEMS,Order Type,The order type value as shaped by this module. A source SQL comment notes that the human-readable mapping of order type code values is still pending confirmation. Human-readable order-type mappings are still pending external confirmation.
+_MDD_JCT_CREDIBLE_CLIENT_ORDERS_LAB_ITEMS,Order Type,The order type value as shaped by this module.
 _MDD_JCT_CREDIBLE_CLIENT_ORDERS_LAB_ITEMS,Order Status,The status of the order as shaped by this module. This status is determined by module logic using whether the order end date is missing or in the future.
 _MDD_JCT_CREDIBLE_CLIENT_ORDERS_LAB_ITEMS,Order Created Date,The date the Order record was created.
 _MDD_JCT_CREDIBLE_CLIENT_ORDERS_LAB_ITEMS,Order Updated Date,The date the Order record was last updated.
@@ -5308,7 +5308,7 @@ _MDD_JCT_CREDIBLE_CLIENT_UNRESTRICTED,Do Not Block For Debt,
 _MDD_JCT_CREDIBLE_CLIENT_UNRESTRICTED,First Name,
 _MDD_JCT_CREDIBLE_CLIENT_UNRESTRICTED,Mi,
 _MDD_JCT_CREDIBLE_CLIENT_UNRESTRICTED,Last Name,
-_MDD_JCT_CREDIBLE_CLIENT_UNRESTRICTED,Dob,NEED TO RENAME [Date of Birth].
+_MDD_JCT_CREDIBLE_CLIENT_UNRESTRICTED,Dob,The individual's date of birth.
 _MDD_JCT_CREDIBLE_CLIENT_UNRESTRICTED,Date Of Death,The date of the individual's death.
 _MDD_JCT_CREDIBLE_CLIENT_UNRESTRICTED,Ssn,
 _MDD_JCT_CREDIBLE_CLIENT_UNRESTRICTED,Sex,"The sex of the individual. If applicable for the system, this is the value indicated on the indentification used for Medicaid service. The client's sex as recorded. QuickMAR does not provide separate source fields for sex and gender, so this value is sourced from the same underlying field as [Client Gender]."
@@ -5328,7 +5328,7 @@ _MDD_JCT_CREDIBLE_CLIENT_UNRESTRICTED,Client Email,
 _MDD_JCT_CREDIBLE_CLIENT_UNRESTRICTED,Spouse Name,
 _MDD_JCT_CREDIBLE_CLIENT_UNRESTRICTED,Marital Status,The individual's marital status.
 _MDD_JCT_CREDIBLE_CLIENT_UNRESTRICTED,Mother Maiden Name,
-_MDD_JCT_CREDIBLE_CLIENT_UNRESTRICTED,Company,NEED TO RENAME [Agency Name].
+_MDD_JCT_CREDIBLE_CLIENT_UNRESTRICTED,Company,The agency name.
 _MDD_JCT_CREDIBLE_CLIENT_UNRESTRICTED,Billing First Name,
 _MDD_JCT_CREDIBLE_CLIENT_UNRESTRICTED,Billing Last Name,
 _MDD_JCT_CREDIBLE_CLIENT_UNRESTRICTED,Billing Address1,
@@ -6020,7 +6020,7 @@ _MDD_JCT_CREDIBLE_EMPLOYEES_VALUES,Is Supervisor Flag,
 _MDD_JCT_CREDIBLE_EMPLOYEES_VALUES,Is Supervisor Flag Id,
 _MDD_JCT_CREDIBLE_EMPLOYEES_VALUES,Ssn,
 _MDD_JCT_CREDIBLE_EMPLOYEES_VALUES,Ssn Id,
-_MDD_JCT_CREDIBLE_EMPLOYEES_VALUES,Dob,NEED TO RENAME [Date of Birth].
+_MDD_JCT_CREDIBLE_EMPLOYEES_VALUES,Dob,The individual's date of birth.
 _MDD_JCT_CREDIBLE_EMPLOYEES_VALUES,Dob Id,
 _MDD_JCT_CREDIBLE_EMPLOYEES_VALUES,Home Phone,
 _MDD_JCT_CREDIBLE_EMPLOYEES_VALUES,Home Phone Id,
@@ -6710,7 +6710,7 @@ _MDD_JCT_CREDIBLE_FORM_ELEMENTS,Element Text With HTML,
 _MDD_JCT_CREDIBLE_FORM_ELEMENTS,Element Format,
 _MDD_JCT_CREDIBLE_FORM_ELEMENTS,Element Required (Section),
 _MDD_JCT_CREDIBLE_FORM_ELEMENTS,Element Required (Form),
-_MDD_JCT_CREDIBLE_FORM_ELEMENTS,Element Order,Andrew will think about how to handle the Dx Order field.
+_MDD_JCT_CREDIBLE_FORM_ELEMENTS,Element Order,The position of the element (question) on the form.
 _MDD_JCT_CREDIBLE_FORM_ELEMENTS,Element Is Injected,
 _MDD_JCT_CREDIBLE_FORM_ELEMENTS,Form ID,Unique ID of the Form.
 _MDD_JCT_CREDIBLE_FORM_ELEMENTS,Form Name,
@@ -6925,7 +6925,7 @@ _MDD_JCT_CREDIBLE_LOCATIONS,Location Address Country,
 _MDD_JCT_CREDIBLE_LOOKUP,Lookup ID,Unique ID of the Lookup.
 _MDD_JCT_CREDIBLE_LOOKUP,Lookup Category,The lookup list this value belongs to (LookupDict lookup_category).
 _MDD_JCT_CREDIBLE_LOOKUP,Lookup Classification,Standard lookup column; same value as Lookup Category in Credible.
-_MDD_JCT_CREDIBLE_LOOKUP,Lookup Cateogry,"Deprecated misspelled alias of Lookup Category, kept for one release. Remove in the first release after 11/24/2026."
+_MDD_JCT_CREDIBLE_LOOKUP,Lookup Cateogry,"Deprecated misspelled alias of Lookup Category, kept for one release."
 _MDD_JCT_CREDIBLE_LOOKUP,Lookup Shortcode,
 _MDD_JCT_CREDIBLE_LOOKUP,Lookup Description,
 _MDD_JCT_CREDIBLE_LOOKUP,Lookup Description Short,
@@ -6940,7 +6940,7 @@ _MDD_JCT_CREDIBLE_ORDERS,Order Signed Date,The date which the given time span wa
 _MDD_JCT_CREDIBLE_ORDERS,Order Signed By,A free text field indicating who signed the given time span.
 _MDD_JCT_CREDIBLE_ORDERS,Ordering Prescriber User ID,Unique ID of the Ordering Prescriber User.
 _MDD_JCT_CREDIBLE_ORDERS,Ordering Prescriber User Name First & Last w/Initial,The ordering prescriber's name.
-_MDD_JCT_CREDIBLE_ORDERS,Order Type,The order type value as shaped by this module. A source SQL comment notes that the human-readable mapping of order type code values is still pending confirmation. Human-readable order-type mappings are still pending external confirmation.
+_MDD_JCT_CREDIBLE_ORDERS,Order Type,The order type value as shaped by this module.
 _MDD_JCT_CREDIBLE_ORDERS,Order Status,"The individual's status in the system, typically ""active"", ""inactive"", or ""pending"". The client status value as recorded."
 _MDD_JCT_CREDIBLE_ORDERS,Order Created Date,The date the Order record was created.
 _MDD_JCT_CREDIBLE_ORDERS,Order Updated Date,The date the Order record was last updated.
@@ -7150,8 +7150,8 @@ _MDD_JCT_CREDIBLE_ORDER_ITEMS,Order Item Is Prescription,Indicates whether the t
 _MDD_JCT_CREDIBLE_ORDER_ITEMS,Order Item Is Lab,Indicates whether the time span is associated with a lab order or event.
 _MDD_JCT_CREDIBLE_ORDER_ITEMS,Medication ID,Unique ID of the Medication.
 _MDD_JCT_CREDIBLE_ORDER_ITEMS,Enrollment ID,Unique ID of the Enrollment.
-_MDD_JCT_CREDIBLE_ORDER_ITEMS,Order Item Acknowledged Date,*asked Slack.
-_MDD_JCT_CREDIBLE_ORDER_ITEMS,Order Item Acknowledgement,*asked Slack.
+_MDD_JCT_CREDIBLE_ORDER_ITEMS,Order Item Acknowledged Date,"The date the order item was acknowledged, as recorded in Credible."
+_MDD_JCT_CREDIBLE_ORDER_ITEMS,Order Item Acknowledgement,The acknowledgement recorded for the order item in Credible.
 _MDD_JCT_CREDIBLE_ORDER_ITEMS,Dx ID,Unique ID of the Dx.
 _MDD_JCT_CREDIBLE_ORDER_ITEMS,Dx ICD10 Code,"The ICD-10-CM diagnosis code, written with its dot."
 _MDD_JCT_CREDIBLE_ORDER_ITEMS,Order Item Due Date,The deadline of a given task associated with a given time span.
@@ -7163,7 +7163,7 @@ _MDD_JCT_CREDIBLE_ORDER_ITEMS,Lab Order Item ID,Unique ID of the Lab Order Item.
 _MDD_JCT_CREDIBLE_ORDER_ITEMS,Order Signed Date,
 _MDD_JCT_CREDIBLE_ORDER_ITEMS,Order Signed By,
 _MDD_JCT_CREDIBLE_ORDER_ITEMS,Ordering Prescriber User ID,Unique ID of the Ordering Prescriber User.
-_MDD_JCT_CREDIBLE_ORDER_ITEMS,Order Type,The order type value as shaped by this module. A source SQL comment notes that the human-readable mapping of order type code values is still pending confirmation. Human-readable order-type mappings are still pending external confirmation.
+_MDD_JCT_CREDIBLE_ORDER_ITEMS,Order Type,The order type value as shaped by this module.
 _MDD_JCT_CREDIBLE_ORDER_ITEMS,Order Status,The status of the order as shaped by this module. This status is determined by module logic using whether the order end date is missing or in the future.
 _MDD_JCT_CREDIBLE_ORDER_ITEMS,Order Created Date,The date the Order record was created.
 _MDD_JCT_CREDIBLE_ORDER_ITEMS,Order Updated Date,The date the Order record was last updated.
@@ -8212,7 +8212,7 @@ _MDD_JCT_CREDIBLE_USERS,User Email Secondary,
 _MDD_JCT_CREDIBLE_USERS,User Username,The individual's username for the system.
 _MDD_JCT_CREDIBLE_USERS,User Username SSO,The username associated with a individual's single sign on identity management system.
 _MDD_JCT_CREDIBLE_USERS,User Username SSO PIN Set,True or false to indicate whether a username's SSO PIN is set.
-_MDD_JCT_CREDIBLE_USERS,User DOB,NEED TO RENAME [Date of Birth].
+_MDD_JCT_CREDIBLE_USERS,User DOB,The individual's date of birth.
 _MDD_JCT_CREDIBLE_USERS,User Age in Hours,The individual's age in hours.
 _MDD_JCT_CREDIBLE_USERS,User Age in Days,The individual's age in days. The client's age expressed in days based on date of birth.
 _MDD_JCT_CREDIBLE_USERS,User Age in Months,The individual's age in months. The client's age expressed in months based on date of birth.
@@ -8254,7 +8254,7 @@ _MDD_JCT_CREDIBLE_USERS,User Created Date,The date the User record was created.
 _MDD_JCT_CREDIBLE_USERS,User Created By User ID,Unique ID of the User Created By User.
 _MDD_JCT_CREDIBLE_USERS,User Updated Date,The date the User record was last updated.
 _MDD_JCT_CREDIBLE_USERS,User Department,The individual's reporting unit within it's organization.
-_MDD_JCT_CREDIBLE_USERS,User Company,NEED TO RENAME [Agency Name].
+_MDD_JCT_CREDIBLE_USERS,User Company,The agency name.
 _MDD_JCT_CREDIBLE_USERS,User Employment Type,The individual's full-time or part-time employment status. Options are Part Time or Not Part Time.
 _MDD_JCT_CREDIBLE_USERS,User Client Assignment Active Primary Count,
 _MDD_JCT_CREDIBLE_USERS,User ID Provider Number,A generic number defined within the context of the system associated with the individual's licensing or credentialing.
@@ -11738,7 +11738,7 @@ _MDD_JCT_QUICKMAR_ORDERS,Order ID,Unique ID of the Order.
 _MDD_JCT_QUICKMAR_ORDERS,Client ID,Unique ID of the Client.
 _MDD_JCT_QUICKMAR_ORDERS,Ordering Prescriber User Name Last & First,"The prescriber name associated with the order, formatted as last, first."
 _MDD_JCT_QUICKMAR_ORDERS,Order Type Code,The order type code from QuickMAR.
-_MDD_JCT_QUICKMAR_ORDERS,Order Type,The order type value as shaped by this module. A source SQL comment notes that the human-readable mapping of order type code values is still pending confirmation. Human-readable order-type mappings are still pending external confirmation.
+_MDD_JCT_QUICKMAR_ORDERS,Order Type,The order type value as shaped by this module.
 _MDD_JCT_QUICKMAR_ORDERS,Order Status,The status of the order as shaped by this module. This status is determined by module logic using whether the order end date is missing or in the future.
 _MDD_JCT_QUICKMAR_ORDERS,Location ID,Unique ID of the Location.
 _MDD_JCT_QUICKMAR_ORDERS,Client ID Pharmacy,The client's pharmacy-facing id.
@@ -11797,12 +11797,12 @@ _MDD_JCT_QUICKMAR_ORDER_EXCEPTIONS,User ID,Unique ID of the User.
 _MDD_JCT_QUICKMAR_ORDER_EXCEPTIONS,Order Exception Updated Date,The date the Order Exception record was last updated.
 _MDD_JCT_QUICKMAR_ORDER_EXCEPTIONS,Order Item Title,The title or label of the order item.
 _MDD_JCT_QUICKMAR_ORDER_EXCEPTIONS,Order Item Status,The status recorded for the order item.
-_MDD_JCT_QUICKMAR_ORDER_EXCEPTIONS,Order Type,The order type value as shaped by this module. A source SQL comment notes that the human-readable mapping of order type code values is still pending confirmation. Human-readable order-type mappings are still pending external confirmation.
+_MDD_JCT_QUICKMAR_ORDER_EXCEPTIONS,Order Type,The order type value as shaped by this module.
 _MDD_JCT_QUICKMAR_ORDER_EXCEPTIONS,Order Item Is Medication,"This is an inferred classification based on medication-like details, not an explicit structured medication flag from QuickMAR. Indicates whether the order item is considered a medication item."
 _MDD_JCT_QUICKMAR_ORDER_EXCEPTIONS,Medication Instructions,The medication instructions associated with the item.
 _MDD_JCT_QUICKMAR_ORDER_EXCEPTIONS,Order Item Instructions,The instructions recorded on the order item.
 _MDD_JCT_QUICKMAR_ORDER_EXCEPTIONS,Order Item Is Prescription,Indicates whether the item is treated as a prescription.
-_MDD_JCT_QUICKMAR_ORDER_EXCEPTIONS,Order Item Is Lab,Indicates whether the order item is treated as a lab item. A source SQL comment notes this field is currently placeholder logic and may later be inferred from [Order Type]. This is currently a provisional placeholder because lab classification may later be inferred from [Order Type].
+_MDD_JCT_QUICKMAR_ORDER_EXCEPTIONS,Order Item Is Lab,Indicates whether the order item is treated as a lab item. Not filled in for QuickMAR.
 _MDD_JCT_QUICKMAR_ORDER_EXCEPTIONS,Order Item Approval Status,A friendly status describing whether review or approval is needed and whether it is approved.
 _MDD_JCT_QUICKMAR_ORDER_EXCEPTIONS,Order Item Is Red Flagged,Indicates whether the order item is marked as red flagged.
 _MDD_JCT_QUICKMAR_ORDER_EXCEPTIONS,Medication RX Number,The prescription number recorded for the item.
@@ -11865,12 +11865,12 @@ _MDD_JCT_QUICKMAR_ORDER_ITEMS,Client ID,Unique ID of the Client.
 _MDD_JCT_QUICKMAR_ORDER_ITEMS,Order Item Title,The title or label of the order item.
 _MDD_JCT_QUICKMAR_ORDER_ITEMS,Location ID,Unique ID of the Location.
 _MDD_JCT_QUICKMAR_ORDER_ITEMS,Order Item Status,The status recorded for the order item.
-_MDD_JCT_QUICKMAR_ORDER_ITEMS,Order Type,The order type value as shaped by this module. A source SQL comment notes that the human-readable mapping of order type code values is still pending confirmation. Human-readable order-type mappings are still pending external confirmation.
+_MDD_JCT_QUICKMAR_ORDER_ITEMS,Order Type,The order type value as shaped by this module.
 _MDD_JCT_QUICKMAR_ORDER_ITEMS,Order Item Is Medication,"This is an inferred classification based on medication-like details, not an explicit structured medication flag from QuickMAR. Indicates whether the order item is considered a medication item."
 _MDD_JCT_QUICKMAR_ORDER_ITEMS,Medication Instructions,The medication instructions associated with the item.
 _MDD_JCT_QUICKMAR_ORDER_ITEMS,Order Item Instructions,The instructions recorded on the order item.
 _MDD_JCT_QUICKMAR_ORDER_ITEMS,Order Item Is Prescription,Indicates whether the item is treated as a prescription.
-_MDD_JCT_QUICKMAR_ORDER_ITEMS,Order Item Is Lab,Indicates whether the order item is treated as a lab item. A source SQL comment notes this field is currently placeholder logic and may later be inferred from [Order Type]. This is currently a provisional placeholder because lab classification may later be inferred from [Order Type].
+_MDD_JCT_QUICKMAR_ORDER_ITEMS,Order Item Is Lab,Indicates whether the order item is treated as a lab item. Not filled in for QuickMAR.
 _MDD_JCT_QUICKMAR_ORDER_ITEMS,Order Item Approval Status,A friendly status describing whether review or approval is needed and whether it is approved.
 _MDD_JCT_QUICKMAR_ORDER_ITEMS,Order Item Is Red Flagged,Indicates whether the order item is marked as red flagged.
 _MDD_JCT_QUICKMAR_ORDER_ITEMS,Medication RX Number,The prescription number recorded for the item.
@@ -11938,12 +11938,12 @@ _MDD_JCT_QUICKMAR_ORDER_MISSED,Medication Scheduled Time End,The scheduled end t
 _MDD_JCT_QUICKMAR_ORDER_MISSED,Medication Strength Display,A display-friendly medication strength value.
 _MDD_JCT_QUICKMAR_ORDER_MISSED,Order Item Title,The title or label of the order item.
 _MDD_JCT_QUICKMAR_ORDER_MISSED,Order Item Status,The status recorded for the order item.
-_MDD_JCT_QUICKMAR_ORDER_MISSED,Order Type,The order type value as shaped by this module. A source SQL comment notes that the human-readable mapping of order type code values is still pending confirmation. Human-readable order-type mappings are still pending external confirmation.
+_MDD_JCT_QUICKMAR_ORDER_MISSED,Order Type,The order type value as shaped by this module.
 _MDD_JCT_QUICKMAR_ORDER_MISSED,Order Item Is Medication,"This is an inferred classification based on medication-like details, not an explicit structured medication flag from QuickMAR. Indicates whether the order item is considered a medication item."
 _MDD_JCT_QUICKMAR_ORDER_MISSED,Medication Instructions,The medication instructions associated with the item.
 _MDD_JCT_QUICKMAR_ORDER_MISSED,Order Item Instructions,The instructions recorded on the order item.
 _MDD_JCT_QUICKMAR_ORDER_MISSED,Order Item Is Prescription,Indicates whether the item is treated as a prescription.
-_MDD_JCT_QUICKMAR_ORDER_MISSED,Order Item Is Lab,Indicates whether the order item is treated as a lab item. A source SQL comment notes this field is currently placeholder logic and may later be inferred from [Order Type]. This is currently a provisional placeholder because lab classification may later be inferred from [Order Type].
+_MDD_JCT_QUICKMAR_ORDER_MISSED,Order Item Is Lab,Indicates whether the order item is treated as a lab item. Not filled in for QuickMAR.
 _MDD_JCT_QUICKMAR_ORDER_MISSED,Order Item Approval Status,A friendly status describing whether review or approval is needed and whether it is approved.
 _MDD_JCT_QUICKMAR_ORDER_MISSED,Order Item Is Red Flagged,Indicates whether the order item is marked as red flagged.
 _MDD_JCT_QUICKMAR_ORDER_MISSED,Medication RX Number,The prescription number recorded for the item.
@@ -12029,7 +12029,7 @@ _MDD_JCT_QUICKMAR_VITAL_MEASURES,Measure Value,"The value as recorded, kept as t
 _MDD_JCT_QUICKMAR_VITAL_MEASURES,Measure Value Float,The value parsed into a number when possible.
 _MDD_JCT_QUICKMAR_VITAL_MEASURES,Ordering Prescriber User Name Last & First,"The prescriber name associated with the order, formatted as last, first."
 _MDD_JCT_QUICKMAR_VITAL_MEASURES,Order Type Code,The order type code from QuickMAR.
-_MDD_JCT_QUICKMAR_VITAL_MEASURES,Order Type,The order type value as shaped by this module. A source SQL comment notes that the human-readable mapping of order type code values is still pending confirmation. Human-readable order-type mappings are still pending external confirmation.
+_MDD_JCT_QUICKMAR_VITAL_MEASURES,Order Type,The order type value as shaped by this module.
 _MDD_JCT_QUICKMAR_VITAL_MEASURES,Order Status,The status of the order as shaped by this module. This status is determined by module logic using whether the order end date is missing or in the future.
 _MDD_JCT_QUICKMAR_VITAL_MEASURES,Location ID,Unique ID of the Location.
 _MDD_JCT_QUICKMAR_VITAL_MEASURES,Client ID Pharmacy,The client's pharmacy-facing id.
@@ -12464,10 +12464,10 @@ _MDD_JCT_X_ALERTS,Alert Include Fields,Optional ordered list of source data fiel
 _MDD_JCT_X_ALERTS,Alert Exclude Fields,Optional list of source data fields that must be omitted from the generated alert detail table.
 _MDD_JCT_X_ALERTS,Alert CTA Label,Optional text supplied by the alert source for the email call-to-action button.
 _MDD_JCT_X_ALERTS,Alert CTA Link,Optional destination link supplied by the alert source for the email call-to-action button.
-_MDD_JCT_X_ALERTS,Alert Is Digest,"Optional digest switch from the alert source, as text, trimmed (order 20261218-1233, plan section 23). Yes, true or 1, in any case, with a non-blank [Alert Name] puts this alert's emails in each recipient's daily digest for that Alert Name and source; Apps/Alerts.py decides the value. With a blank Alert Name the alert is sent on its own and gets a DIGEST_NAME_MISSING finding. Texts are never digested. Never a field in [Alert Data]."
-_MDD_JCT_X_ALERTS,Alert Digest Sort,"Optional card order inside a digest, as text (order 20261218-1233). Apps/Alerts.py sorts ascending, numbers as numbers before text, blanks last, ties by Alert ID; cards read left to right, then the next row. Never a field in [Alert Data]."
-_MDD_JCT_X_ALERTS,Alert Digest Results As Attachment,"Optional switch, as text, trimmed (order 20261218-1233). Yes, true or 1, in any case (the first non-blank value in digest order), attaches an .xlsx of the digest's rows to the digest email, built in memory by Apps/Excel.py. Never a field in [Alert Data]."
-_MDD_JCT_X_ALERTS,Alert Data,"JSON object containing the alert event's non-control source fields for display in the generated alert detail table. [Alert ID], [Alert Name], [Alert JCT] and the recipient and presentation columns are not in it. Each key is the source column's own name exactly, whatever characters it holds: periods anywhere (Days to Exp., .Lead, a..b, a.b), brackets and quotes all work, with no warning and no setting (order 20261210-1337)."
+_MDD_JCT_X_ALERTS,Alert Is Digest,"Optional digest switch from the alert source, as text, trimmed. Yes, true or 1, in any case, with a non-blank [Alert Name] puts this alert's emails in each recipient's daily digest for that Alert Name and source; Apps/Alerts.py decides the value. With a blank Alert Name the alert is sent on its own and gets a DIGEST_NAME_MISSING finding. Texts are never digested. Never a field in [Alert Data]."
+_MDD_JCT_X_ALERTS,Alert Digest Sort,"Optional card order inside a digest, as text. Apps/Alerts.py sorts ascending, numbers as numbers before text, blanks last, ties by Alert ID; cards read left to right, then the next row. Never a field in [Alert Data]."
+_MDD_JCT_X_ALERTS,Alert Digest Results As Attachment,"Optional switch, as text, trimmed. Yes, true or 1, in any case (the first non-blank value in digest order), attaches an .xlsx of the digest's rows to the digest email, built in memory by Apps/Excel.py. Never a field in [Alert Data]."
+_MDD_JCT_X_ALERTS,Alert Data,"JSON object containing the alert event's non-control source fields for display in the generated alert detail table. [Alert ID], [Alert Name], [Alert JCT] and the recipient and presentation columns are not in it. Each key is the source column's own name exactly, whatever characters it holds: periods anywhere (Days to Exp., .Lead, a..b, a.b), brackets and quotes all work, with no warning and no setting."
 _MDD_JCT_X_ALERTS_VALIDATION,Alert Validation ID,Identifier for one validation finding within the current JCT Alerts module run.
 _MDD_JCT_X_ALERTS_VALIDATION,Alert Source,"Schema-qualified dbo source object associated with the validation finding, or a comma-separated list of contributing source objects when the finding applies to an Alert ID spanning multiple sources."
 _MDD_JCT_X_ALERTS_VALIDATION,Alert ID,Source Alert ID associated with the validation finding when it can be determined.
@@ -12478,7 +12478,7 @@ _MDD_JCT_X_ALERTS_VALIDATION,Alert Recipient Email,"Recipient email on the sourc
 _MDD_JCT_X_ALERTS_VALIDATION,Alert Recipient Channel,"Recipient channel on the source row the finding is about, when it can be determined. NULL for source-level and Alert ID-level findings."
 _MDD_JCT_X_ALERTS_VALIDATION,Alert Validation Scope,"Indicates whether the validation finding applies to a source object, an individual source row, or an Alert ID."
 _MDD_JCT_X_ALERTS_VALIDATION,Alert Validation Field,Canonical JCT Alerts field associated with the validation finding when the issue concerns a specific field.
-_MDD_JCT_X_ALERTS_VALIDATION,Alert Validation Code,"Stable machine-readable code identifying the type of validation finding. A recipient with a bad phone, email or channel is not a finding: it is an Invalid row in _MDD_JCT_X_ALERTS with its reason. There are two recipient findings, both Row scope and Failure, and the recipient is also Invalid in _MDD_JCT_X_ALERTS. EMAIL_DOMAIN_NOT_ALLOWED: an email recipient whose domain is not one of the allowed email domains, with the details 'The email domain <domain> is not one of the allowed email domains, so this address gets no email.' PHONE_NOT_ALLOWED (field Alert Recipient Phone): a text recipient whose phone is not in _MDD_JCT_X_ALERTS_ALLOWED_PHONES, with the details 'This phone number is not on the allowed phone numbers list (_MDD_JCT_X_ALERTS_ALLOWED_PHONES), so it gets no text.', or, when the list is empty, 'The allowed phone numbers list (_MDD_JCT_X_ALERTS_ALLOWED_PHONES) is empty, so no phone gets a text.' An empty list is the texts-off state and does not stop the build. SOURCE_READ_FAILED (Source scope): the source could not be read (a view that fails, for example), with the details 'The table could not be read, so none of its rows are used. SQL Server said: <message>'; its rows are skipped and every other source still builds (order 20261210-1337). DIGEST_NAME_MISSING (Row scope, field Alert Name, severity Warning, one per Alert ID): [Alert Is Digest] is yes, true or 1 but [Alert Name] is blank, with the details 'Alert Is Digest is on but Alert Name is blank, so this alert is sent on its own. Give it an Alert Name to put it in a digest.'; the alert still goes, on its own (order 20261218-1233, plan section 23)."
+_MDD_JCT_X_ALERTS_VALIDATION,Alert Validation Code,"Stable machine-readable code identifying the type of validation finding. A recipient with a bad phone, email or channel is not a finding: it is an Invalid row in _MDD_JCT_X_ALERTS with its reason. There are two recipient findings, both Row scope and Failure, and the recipient is also Invalid in _MDD_JCT_X_ALERTS. EMAIL_DOMAIN_NOT_ALLOWED: an email recipient whose domain is not one of the allowed email domains, with the details 'The email domain <domain> is not one of the allowed email domains, so this address gets no email.' PHONE_NOT_ALLOWED (field Alert Recipient Phone): a text recipient whose phone is not in _MDD_JCT_X_ALERTS_ALLOWED_PHONES, with the details 'This phone number is not on the allowed phone numbers list (_MDD_JCT_X_ALERTS_ALLOWED_PHONES), so it gets no text.', or, when the list is empty, 'The allowed phone numbers list (_MDD_JCT_X_ALERTS_ALLOWED_PHONES) is empty, so no phone gets a text.' An empty list is the texts-off state and does not stop the build. SOURCE_READ_FAILED (Source scope): the source could not be read (a view that fails, for example), with the details 'The table could not be read, so none of its rows are used. SQL Server said: <message>'; its rows are skipped and every other source still builds. DIGEST_NAME_MISSING (Row scope, field Alert Name, severity Warning, one per Alert ID): [Alert Is Digest] is yes, true or 1 but [Alert Name] is blank, with the details 'Alert Is Digest is on but Alert Name is blank, so this alert is sent on its own. Give it an Alert Name to put it in a digest.'; the alert still goes, on its own."
 _MDD_JCT_X_ALERTS_VALIDATION,Alert Validation Severity,Severity assigned to the validation finding. Failure skips what it names; Warning (DIGEST_NAME_MISSING) does not.
 _MDD_JCT_X_ALERTS_VALIDATION,Alert Validation Details,Human-readable explanation of the validation finding that does not include alert message content or arbitrary source data.
 _MDD_JCT_X_ALERTS_HISTORY,Alert History ID,Identity key of the history row.
@@ -12537,11 +12537,11 @@ _MDD_JCT_X_ALERTS_MESSAGES,Message Error Message,Provider error text.
 _MDD_JCT_X_ALERTS_MESSAGES,Message Run ID,Run ID of the Janet run that made the attempt.
 _MDD_JCT_X_ALERTS_MESSAGES,Message Error Code Meaning,"What the error code means, from _MDD_JCT_X_MESSENGER_ERROR_CODES. Blank for a code MDD does not explain yet; the dashboard then shows the provider's own message."
 _MDD_JCT_X_CCBHC_PROCEDURE_CODES,Procedure Code,The CPT or HCPCS procedure code. A service whose procedure code matches a flagged code here counts toward that measure's denominator.
-_MDD_JCT_X_CCBHC_PROCEDURE_CODES,Applies to SDOH,"1 when the code is an SDOH denominator encounter code: the 191 codes on manual p. 63 (PDF p. 64), Step 3, plus 14 codes from MIPS #487 2025 (plan items 2.14 and 3.2). Nursing facility, domiciliary and home visit codes 99315 to 99350 are not flagged because no SDOH source lists them."
+_MDD_JCT_X_CCBHC_PROCEDURE_CODES,Applies to SDOH,"1 when the code is an SDOH denominator encounter code: the 191 codes on manual p. 63 (PDF p. 64), Step 3, plus 14 codes from MIPS #487 2025. Nursing facility, domiciliary and home visit codes 99315 to 99350 are not flagged because no SDOH source lists them."
 _MDD_JCT_X_CCBHC_PROCEDURE_CODES,Applies to ASC,A general ASC flag carried on the code list. The extension does not use it to pick ASC encounters; it uses the two flags below instead.
 _MDD_JCT_X_CCBHC_PROCEDURE_CODES,Applies to ASC 1,"1 when one encounter with this code is enough to put a client in the ASC denominator (the extension's 'Requires 1 Encounter' pathway, mostly preventive visit and annual wellness codes)."
 _MDD_JCT_X_CCBHC_PROCEDURE_CODES,Applies to ASC 2,1 when a client needs two encounters with codes like this one in the measurement year to be in the ASC denominator (the extension's 'Requires 2 Encounters' pathway).
-_MDD_JCT_X_CCBHC_PROCEDURE_CODES,Applies to CDF,"1 when the code is a CDF denominator outpatient visit code. The list follows MIPS #134 2025, the source the 2025 errata's Table CDF-A names, without audio-only and telephone codes (manual p. 21) and without codes CMS deleted in 2023; the 2025 video telehealth codes 98000 to 98007 are kept (plan item 6.1)."
+_MDD_JCT_X_CCBHC_PROCEDURE_CODES,Applies to CDF,"1 when the code is a CDF denominator outpatient visit code. The list follows MIPS #134 2025, the source the 2025 errata's Table CDF-A names, without audio-only and telephone codes (manual p. 21) and without codes CMS deleted in 2023; the 2025 video telehealth codes 98000 to 98007 are kept."
 _MDD_JCT_X_CCBHC_PROCEDURE_CODES,Applies to DEP-REM,1 when the code is a DEP-REM denominator encounter code.
 _MDD_JCT_X_CCBHC_PROCEDURE_CODES,Procedure Code NLM Description,"Plain description of the procedure code, as published by the National Library of Medicine value sets."
 _MDD_JCT_X_CCBHC_PROCEDURE_CODES,Procedure Code System,The coding system the code belongs to: CPT or HCPCS.
@@ -12556,7 +12556,7 @@ _MDD_JCT_X_CCBHC_M_ASC_PROCEDURE_CODES_DENOMINATOR,Applies to ASC 2,1 when a cli
 _MDD_JCT_X_CCBHC_M_ASC_PROCEDURE_CODES_DENOMINATOR,Procedure Code NLM Description,"Plain description of the procedure code, as published by the National Library of Medicine value sets."
 _MDD_JCT_X_CCBHC_M_ASC_PROCEDURE_CODES_DENOMINATOR,Procedure Code System,The coding system the code belongs to: CPT or HCPCS.
 _MDD_JCT_X_CCBHC_M_ASC_PROCEDURE_CODES_DENOMINATOR,Procedure Code System Version,The year of the code system version the code and description were taken from.
-_MDD_JCT_X_CCBHC_M_CDF_PROCEDURE_CODES_DENOMINATOR,Procedure Code,A CPT or HCPCS code that counts as a CDF denominator outpatient visit (plan item 6.1).
+_MDD_JCT_X_CCBHC_M_CDF_PROCEDURE_CODES_DENOMINATOR,Procedure Code,A CPT or HCPCS code that counts as a CDF denominator outpatient visit.
 _MDD_JCT_X_CCBHC_M_CDF_PROCEDURE_CODES_DENOMINATOR,Procedure Code NLM Description,"Plain description of the procedure code, as published by the National Library of Medicine value sets."
 _MDD_JCT_X_CCBHC_M_CDF_PROCEDURE_CODES_DENOMINATOR,Procedure Code System,The coding system the code belongs to: CPT or HCPCS.
 _MDD_JCT_X_CCBHC_M_CDF_PROCEDURE_CODES_DENOMINATOR,Procedure Code System Version,The year of the code system version the code and description were taken from.
@@ -12574,7 +12574,7 @@ _MDD_JCT_X_CCBHC_PERIODS,CCBHC Period Month Abbreviation,"Three-letter month nam
 _MDD_JCT_X_CCBHC_PERIODS,CCBHC Period Month Name,"Full month name, for example January."
 _MDD_JCT_X_CCBHC_PERIODS,CCBHC Period Month (M),"Month number, 1 to 12."
 _MDD_JCT_X_CCBHC_PERIODS,CCBHC Period Month (MM),"Two-digit month number as text, 01 to 12."
-_MDD_JCT_X_CCBHC_PERIODS,CCBHC Period Measurement Year Start,"First day of the measurement year this month belongs to. In the program's first year it is the first day of the program start month from the agency specifics; in every other year it is 01/01 (reporting-logic.txt, Measurement Year and Periods)."
+_MDD_JCT_X_CCBHC_PERIODS,CCBHC Period Measurement Year Start,First day of the measurement year this month belongs to. In the program's first year it is the first day of the program start month from the agency specifics; in every other year it is 01/01.
 _MDD_JCT_X_CCBHC_PERIODS,CCBHC Period Measurement Year End,"Last day of the measurement year this month belongs to: always 12/31 of the month's year, including the program's first (partial) year."
 _MDD_JCT_X_CCBHC_YEARS,CCBHC Measurement Year,"The measurement year, as a four-digit calendar year."
 _MDD_JCT_X_CCBHC_YEARS,CCBHC Measurement Year Start,"First day of the measurement year: the first day of the program start month in the program's first year, otherwise 01/01."
@@ -12583,7 +12583,7 @@ _MDD_JCT_X_CCBHC_STATE_HOLIDAYS,Date,The date offices are closed: the holiday's 
 _MDD_JCT_X_CCBHC_STATE_HOLIDAYS,CCBHC State,"Two-letter state the holiday belongs to, or 'US' for a federal one-time closure by presidential executive order, which applies to every state."
 _MDD_JCT_X_CCBHC_STATE_HOLIDAYS,CCBHC State Holiday,"Name of the holiday or closure, for example 'Day after Thanksgiving' or 'One-time: Christmas Eve'. One-time closures start with 'One-time:'; half days say so in the name."
 _MDD_JCT_X_CCBHC_STATE_HOLIDAYS,CCBHC State Holiday Actual Date,"The holiday's date from its rule before any weekend observance shift. For days a governor sets next to Christmas or New Year's by a fixed pattern, this is Christmas Day or New Year's Day itself and [Date] is the extra day."
-_MDD_JCT_X_CCBHC_STATE_HOLIDAYS,CCBHC State Holiday Day Fraction,"Share of the day state offices are closed: 1.000 for a full day, 0.500 for a half day (plan item 4.8)."
+_MDD_JCT_X_CCBHC_STATE_HOLIDAYS,CCBHC State Holiday Day Fraction,"Share of the day state offices are closed: 1.000 for a full day, 0.500 for a half day."
 _MDD_JCT_X_CCBHC_STATE_HOLIDAYS,CCBHC State Holiday Source,"The legal or official source for the holiday: a statute, personnel rule or holiday schedule for standing holidays, or the link to the governor's announcement, state notice or Federal Register executive order for a one-time closure."
 _MDD_JCT_X_CCBHC_DATES,CCBHC Date ID,Unique ID of the CCBHC date: the number of days from 01/01/1900 to the date. Other CCBHC tables store date IDs in this form (for example [Service Start Date ID]) and join here.
 _MDD_JCT_X_CCBHC_DATES,CCBHC Period ID FA0,Unique ID of the CCBHC period (calendar month) the date falls in.
@@ -12611,7 +12611,7 @@ _MDD_JCT_X_CCBHC_DATES,Fiscal Quarter Range mmmm dd yyyy,"The fiscal quarter's f
 _MDD_JCT_X_CCBHC_DATES,Fiscal Quarter Range MM/dd/yyyy,The fiscal quarter's first and last day as text in MM/DD/YYYY form.
 _MDD_JCT_X_CCBHC_DATES,Fiscal Quarter Range QX (MM/dd/yyyy),"The fiscal quarter label with its date range, for example 'Q1 (07/01/2026 - 09/30/2026)'."
 _MDD_JCT_X_CCBHC_DATES,Date Holiday Federal,"1 when the date is an observed standing federal holiday (New Year's Day, Martin Luther King Jr. Day, Washington's Birthday, Memorial Day, Juneteenth from 2021, Independence Day, Labor Day, Columbus Day, Veterans Day, Thanksgiving, Christmas), with a Saturday holiday observed the Friday before and a Sunday holiday the Monday after."
-_MDD_JCT_X_CCBHC_DATES,Date Holiday Agency,"1 when the date is one of the agency's own holidays from foundational JCT, or a weekend when the agency is set as closed on weekends. The CCBHC extension deliberately does not use it for business days (plan item 4.8)."
+_MDD_JCT_X_CCBHC_DATES,Date Holiday Agency,"1 when the date is one of the agency's own holidays from foundational JCT, or a weekend when the agency is set as closed on weekends. The CCBHC extension deliberately does not use it for business days."
 _MDD_JCT_X_CCBHC_DATES,Date,The calendar date.
 _MDD_JCT_X_CCBHC_DATES,Date Format mmmm dd yyyy,"The date written out, for example 'December 01, 2026'."
 _MDD_JCT_X_CCBHC_DATES,Date Weekday Name,"Name of the day of the week, for example 'Monday'."
@@ -12658,15 +12658,15 @@ _MDD_JCT_X_CCBHC_DATES,Date Time Between Epoch & Date 1900 (Days),Number of days
 _MDD_JCT_X_CCBHC_DATES,Date Time Between Date & Today (Days),Days from the day foundational JCT was built to the date; negative for past dates.
 _MDD_JCT_X_CCBHC_DATES,Date Time Between Date & Today (Months),Calendar months from the day foundational JCT was built to the date; negative for past dates.
 _MDD_JCT_X_CCBHC_DATES,Date Time Between Date & Today (Years),Calendar years from the day foundational JCT was built to the date; negative for past dates.
-_MDD_JCT_X_CCBHC_DATES,CCBHC IS Buisiness Day,"'TRUE' when the date is a business day under SAMHSA's definition (manual p. 32, PDF p. 33): a Monday to Friday that is not a federal holiday and not a full-day state holiday or closure for the agency's state. A date with only a state half-day holiday is 'TRUE'. 'FALSE' otherwise. The agency's own closures are not considered (plan item 4.8)."
-_MDD_JCT_X_CCBHC_DATES,CCBHC Business Day Value,"How much of a business day the date is: 1 for a full business day, 0.5 for a state half-day holiday, 0 for a weekend, a federal holiday or a full-day state holiday or closure. I-SERV adds these up, so a half day counts as half a business day (plan item 4.8)."
+_MDD_JCT_X_CCBHC_DATES,CCBHC IS Buisiness Day,"'TRUE' when the date is a business day under SAMHSA's definition (manual p. 32, PDF p. 33): a Monday to Friday that is not a federal holiday and not a full-day state holiday or closure for the agency's state. A date with only a state half-day holiday is 'TRUE'. 'FALSE' otherwise. The agency's own closures are not considered."
+_MDD_JCT_X_CCBHC_DATES,CCBHC Business Day Value,"How much of a business day the date is: 1 for a full business day, 0.5 for a state half-day holiday, 0 for a weekend, a federal holiday or a full-day state holiday or closure. I-SERV adds these up, so a half day counts as half a business day."
 _MDD_JCT_X_CCBHC_DATES,CCBHC State Holiday,"Name of the state holiday or one-time closure on the date, blank when there is none. When several apply, the one closing the largest share of the day is shown, the state's own ahead of a federal ('US') one-time closure on a tie."
 _MDD_JCT_X_CCBHC_CLIENTS,Client ID,Unique ID of the Client.
-_MDD_JCT_X_CCBHC_CLIENTS,Client Date of Birth,The client's date of birth. Measures use it to work out age as of the last day of the measurement year (reporting-logic.txt).
+_MDD_JCT_X_CCBHC_CLIENTS,Client Date of Birth,The client's date of birth. Measures use it to work out age as of the last day of the measurement year.
 _MDD_JCT_X_CCBHC_CLIENTS,Client Sex,The client's sex as recorded in the EHR.
-_MDD_JCT_X_CCBHC_CLIENTS,Client Gender Identity,"The client's gender identity as supplied by the agency, or 'Unknown' when blank. It does not stratify any quality measure; it appears only in Caseload Characteristics (reporting-logic.txt)."
-_MDD_JCT_X_CCBHC_CLIENTS,Client Ethnicity,"The client's ethnicity, which should be one of SAMHSA's groups: Not Hispanic or Latino, Hispanic or Latino, or Unknown. 'Unknown' when blank (plan item 2.12)."
-_MDD_JCT_X_CCBHC_CLIENTS,Client Race,"The client's race, which should be one of SAMHSA's seven groups: White or Caucasian, Black or African American, American Indian or Alaska Native, Asian, Native Hawaiian or Pacific Islander, More than one race, or Unknown. 'Unknown' when blank (plan item 2.12)."
+_MDD_JCT_X_CCBHC_CLIENTS,Client Gender Identity,"The client's gender identity as supplied by the agency, or 'Unknown' when blank. It does not stratify any quality measure; it appears only in Caseload Characteristics."
+_MDD_JCT_X_CCBHC_CLIENTS,Client Ethnicity,"The client's ethnicity, which should be one of SAMHSA's groups: Not Hispanic or Latino, Hispanic or Latino, or Unknown. 'Unknown' when blank."
+_MDD_JCT_X_CCBHC_CLIENTS,Client Race,"The client's race, which should be one of SAMHSA's seven groups: White or Caucasian, Black or African American, American Indian or Alaska Native, Asian, Native Hawaiian or Pacific Islander, More than one race, or Unknown. 'Unknown' when blank."
 _MDD_JCT_X_CCBHC_CLIENTS,Client Military Status,The client's military or veteran status as supplied by the agency.
 _MDD_JCT_X_CCBHC_CLIENTS,Client Link,A link to the client's record in the agency's EHR.
 _MDD_JCT_X_CCBHC_SERVICES,Service ID,Unique ID of the Service.
@@ -12698,7 +12698,7 @@ _MDD_JCT_X_CCBHC_SERVICES,CCBHC Period Measurement Year,CCBHC measurement year (
 _MDD_JCT_X_CCBHC_SERVICES,CCBHC Period ID FA0,Unique ID of the CCBHC Period (month) that the service end date falls in.
 _MDD_JCT_X_CCBHC_SERVICES,Period ID Client ID,"Unique ID of the client in the CCBHC period (month) of the service end date, written as client ID, hyphen, period ID."
 _MDD_JCT_X_CCBHC_SERVICES,Date Year Last Day,Last day (12/31) of the calendar year of the service end date.
-_MDD_JCT_X_CCBHC_SERVICES,Client Age at End of Service Year,"Not a usable age. The SQL counts the years between the service end date and the measurement year number read as a date, so the value comes out at about 120 for every service and never uses the date of birth. Use [Service Client Age In Years Old] or the Caseload Characteristics age instead. Listed as a SQL issue in order 20261201-0300."
+_MDD_JCT_X_CCBHC_SERVICES,Client Age at End of Service Year,"Not a usable age. The SQL counts the years between the service end date and the measurement year number read as a date, so the value comes out at about 120 for every service and never uses the date of birth. Use [Service Client Age In Years Old] or the Caseload Characteristics age instead."
 _MDD_JCT_X_CCBHC_SERVICES,Age Stratification at Measurement Year End,"Client's age group at the end of the measurement year of the service: 'Below 12', '12 to 17' or '18 Plus'."
 _MDD_JCT_X_CCBHC_SERVICES,Service Client Age In Years Old,Client's age in whole years on the service end date.
 _MDD_JCT_X_CCBHC_ELIGIBLE_SERVICES,Service ID,Unique ID of the Service.
@@ -12730,7 +12730,7 @@ _MDD_JCT_X_CCBHC_ELIGIBLE_SERVICES,CCBHC Period Measurement Year,CCBHC measureme
 _MDD_JCT_X_CCBHC_ELIGIBLE_SERVICES,CCBHC Period ID FA0,Unique ID of the CCBHC Period (month) that the service end date falls in.
 _MDD_JCT_X_CCBHC_ELIGIBLE_SERVICES,Period ID Client ID,"Unique ID of the client in the CCBHC period (month) of the service end date, written as client ID, hyphen, period ID."
 _MDD_JCT_X_CCBHC_ELIGIBLE_SERVICES,Date Year Last Day,Last day (12/31) of the calendar year of the service end date.
-_MDD_JCT_X_CCBHC_ELIGIBLE_SERVICES,Client Age at End of Service Year,"Not a usable age. The SQL counts the years between the service end date and the measurement year number read as a date, so the value comes out at about 120 for every service and never uses the date of birth. Use [Service Client Age In Years Old] or the Caseload Characteristics age instead. Listed as a SQL issue in order 20261201-0300."
+_MDD_JCT_X_CCBHC_ELIGIBLE_SERVICES,Client Age at End of Service Year,"Not a usable age. The SQL counts the years between the service end date and the measurement year number read as a date, so the value comes out at about 120 for every service and never uses the date of birth. Use [Service Client Age In Years Old] or the Caseload Characteristics age instead."
 _MDD_JCT_X_CCBHC_ELIGIBLE_SERVICES,Age Stratification at Measurement Year End,"Client's age group at the end of the measurement year of the service: 'Below 12', '12 to 17' or '18 Plus'."
 _MDD_JCT_X_CCBHC_ELIGIBLE_SERVICES,Service Client Age In Years Old,Client's age in whole years on the service end date.
 _MDD_JCT_X_CCBHC_PAYERS,Payer ID,Unique ID of the Payer.
@@ -12790,7 +12790,7 @@ _MDD_JCT_X_CCBHC_INSURANCE_COVERAGE_BY_YEAR,Insurance Uninsured,"'True' when the
 _MDD_JCT_X_CCBHC_INSURANCE_COVERAGE_BY_YEAR,Insurance Other,"'True' when the client had Other coverage on at least one day of the measurement year, otherwise 'False'."
 _MDD_JCT_X_CCBHC_INSURANCE_COVERAGE_BY_YEAR,Insurance Medicaid/Medicare Dually Eligible,"'True' when the client had Medicaid and Medicare active on the same day at least once in the measurement year, otherwise 'False'."
 _MDD_JCT_X_CCBHC_INSURANCE_COVERAGE_BY_YEAR,Insurance Unclassified,Meant to be 'True' when the client had unclassified coverage in the year; always 'False' because the daily summary never counts it.
-_MDD_JCT_X_CCBHC_INSURANCE_COVERAGE_BY_YEAR,Insurance Medicaid QM Stratification,"Older two-way payer label: 'Medicaid' when the client had any Medicaid day in the year, otherwise 'Non-Medicaid (including dually eligible for Medicare and Medicaid)'. Dually eligible and Medicaid-plus-other clients land in Medicaid. Superseded for measures by [Payer Stratification] (plan items 2.1 and 2.4)."
+_MDD_JCT_X_CCBHC_INSURANCE_COVERAGE_BY_YEAR,Insurance Medicaid QM Stratification,"Older two-way payer label: 'Medicaid' when the client had any Medicaid day in the year, otherwise 'Non-Medicaid (including dually eligible for Medicare and Medicaid)'. Dually eligible and Medicaid-plus-other clients land in Medicaid. Superseded for measures by [Payer Stratification]."
 _MDD_JCT_X_CCBHC_MEMBERSHIP,CCBHC Period ID FA0,Unique ID of the CCBHC Period (month).
 _MDD_JCT_X_CCBHC_MEMBERSHIP,CCBHC Period Measurement Year,CCBHC measurement year of the period.
 _MDD_JCT_X_CCBHC_MEMBERSHIP,CCBHC Period Measurement Year Start,"First day of the measurement year: the first day of the program start month in the first CCBHC year, otherwise 01/01."
@@ -12810,7 +12810,7 @@ _MDD_JCT_X_CCBHC_MEMBERSHIP,Insurance Uninsured,"'True' when the client had an U
 _MDD_JCT_X_CCBHC_MEMBERSHIP,Insurance Other,"'True' when the client had Other coverage on at least one day of the measurement year, otherwise 'False'; blank when no classified coverage that year."
 _MDD_JCT_X_CCBHC_MEMBERSHIP,Insurance Medicaid/Medicare Dually Eligible,"'True' when the client had Medicaid and Medicare on the same day at least once in the measurement year, otherwise 'False'; blank when no classified coverage that year."
 _MDD_JCT_X_CCBHC_MEMBERSHIP,Insurance Unclassified,Always 'False' or blank: unclassified coverage is never counted upstream.
-_MDD_JCT_X_CCBHC_MEMBERSHIP,Insurance Medicaid QM Stratification,"Older two-way payer label for the year: 'Medicaid' when any Medicaid day in the year (duals included), otherwise 'Non-Medicaid (including dually eligible for Medicare and Medicaid)'. Superseded for measures by [Payer Stratification] (plan item 2.4)."
+_MDD_JCT_X_CCBHC_MEMBERSHIP,Insurance Medicaid QM Stratification,"Older two-way payer label for the year: 'Medicaid' when any Medicaid day in the year (duals included), otherwise 'Non-Medicaid (including dually eligible for Medicare and Medicaid)'. Superseded for measures by [Payer Stratification]."
 _MDD_JCT_X_CCBHC_MEMBERSHIP,Client Age At End of CCBHC Measurement Year,Client's age in years on the last day (12/31) of the measurement year.
 _MDD_JCT_X_CCBHC_MEMBERSHIP,Client Age At End of CCBHC Measurement Period,Client's age in years on the last day of the period (month).
 _MDD_JCT_X_CCBHC_MEMBERSHIP,Client Age Today,Client's age in years on the day the data was refreshed.
@@ -12829,20 +12829,20 @@ _MDD_JCT_X_CCBHC_PAYER_FIRST_VISIT,Payer First Visit Service ID,Unique ID of the
 _MDD_JCT_X_CCBHC_PAYER_FIRST_VISIT,Payer First Visit Date,Start date and time of the first eligible service in the measurement year.
 _MDD_JCT_X_CCBHC_PAYER_FIRST_VISIT,Payer First Visit Date ID,Day number of the first eligible service's start date; the day coverage is read on.
 _MDD_JCT_X_CCBHC_PAYER_FIRST_VISIT,Payer First Visit Source,Which event set the payer. Always 'First eligible service' in this table.
-_MDD_JCT_X_CCBHC_PAYER_FIRST_VISIT,Payer At First Visit,"Three-way payer for the whole measurement year, read on the day of the first eligible service: 'Medicaid/Medicare Dually Eligible' when Medicaid and Medicare are both active that day; 'Medicaid Only' when Medicaid or CHIP (or both) is active and no other coverage is; otherwise 'Other', including no coverage recorded. Supports the dual slice on dashboards (plan items 2.4, 2.5 and 2.11)."
-_MDD_JCT_X_CCBHC_PAYER_FIRST_VISIT,Payer Stratification,"Two-way payer SAMHSA reports for every quality measure, fixed for the whole measurement year at the first eligible service: 'Medicaid Only' when Medicaid or CHIP (or both) is the only coverage that day, otherwise 'Other'. Dually eligible clients go to Other (manual p. 18 as quoted in plan item 2.4 and the SQL comment); CHIP counts as Medicaid (plan item 2.11)."
+_MDD_JCT_X_CCBHC_PAYER_FIRST_VISIT,Payer At First Visit,"Three-way payer for the whole measurement year, read on the day of the first eligible service: 'Medicaid/Medicare Dually Eligible' when Medicaid and Medicare are both active that day; 'Medicaid Only' when Medicaid or CHIP (or both) is active and no other coverage is; otherwise 'Other', including no coverage recorded. Supports the dual slice on dashboards."
+_MDD_JCT_X_CCBHC_PAYER_FIRST_VISIT,Payer Stratification,"Two-way payer SAMHSA reports for every quality measure, fixed for the whole measurement year at the first eligible service: 'Medicaid Only' when Medicaid or CHIP (or both) is the only coverage that day, otherwise 'Other'. Dually eligible clients go to Other (manual p. 18); CHIP counts as Medicaid."
 _MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Client ID,Unique ID of the Client.
 _MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Client Date of Birth,Client's date of birth.
 _MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Client Sex,Client's sex as mapped by the agency.
-_MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Client Gender Identity,Client's gender identity as mapped by the agency. Reported only on Caseload Characteristics; it stratifies no measure (plan item 8.2).
-_MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Client Ethnicity,"Client's ethnicity in SAMHSA's groups, as delivered by the agency (plan item 2.12)."
-_MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Client Race,"Client's race in SAMHSA's groups, including 'More than one race' when the agency sets it. The agency owns the mapping (plan item 2.12)."
+_MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Client Gender Identity,Client's gender identity as mapped by the agency. Reported only on Caseload Characteristics; it stratifies no measure.
+_MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Client Ethnicity,"Client's ethnicity in SAMHSA's groups, as delivered by the agency."
+_MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Client Race,"Client's race in SAMHSA's groups, including 'More than one race' when the agency sets it. The agency owns the mapping."
 _MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Client Military Status,Client's veteran or military status as delivered by the agency.
-_MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Client Age At End of CCBHC Measurement Year,"Client's age in years on 12/31 of the measurement year. Kept for reference; the caseload age range reads [Client Age At First Eligible Service] since 12/14/2026, and each quality measure keeps its own age rule."
-_MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Client Measure Age Stratification,"Measure age group at the end of the measurement year: '0-11 years', '12-17 years' or '18+ Years'. Unchanged by the 12/14/2026 caseload age change."
-_MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Client Age At First Eligible Service,"Client's age in whole years on the day of their first CCBHC eligible service in the measurement year, the same service as [First Eligible Service Start] and _MDD_JCT_X_CCBHC_PAYER_FIRST_VISIT. When the client has no eligible service that year, the age on the first Initial Contact date instead ([Client Age Source] says which). Blank when date of birth is unknown. SAMHSA CCBHC data reporting templates webinar, 03/14/2024, slide 14: caseload age is taken ""at the time of the first visit during the measurement year"" (decided by Andrew Sather, 12/14/2026)."
+_MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Client Age At End of CCBHC Measurement Year,"Client's age in years on 12/31 of the measurement year. Kept for reference; the caseload age range reads [Client Age At First Eligible Service], and each quality measure keeps its own age rule."
+_MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Client Measure Age Stratification,"Measure age group at the end of the measurement year: '0-11 years', '12-17 years' or '18+ Years'."
+_MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Client Age At First Eligible Service,"Client's age in whole years on the day of their first CCBHC eligible service in the measurement year, the same service as [First Eligible Service Start] and _MDD_JCT_X_CCBHC_PAYER_FIRST_VISIT. When the client has no eligible service that year, the age on the first Initial Contact date instead ([Client Age Source] says which). Blank when date of birth is unknown. SAMHSA CCBHC data reporting templates webinar, 03/14/2024, slide 14: caseload age is taken ""at the time of the first visit during the measurement year""."
 _MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Client Age Source,"Which date [Client Age At First Eligible Service] was read on: 'First eligible service', or 'First Contact' when the client had no eligible service that year (same fallback as the payer)."
-_MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Client Caseload Characteristics Age Range,"Caseload age range at the client's first eligible CCBHC service of the measurement year (the same day caseload payer is read): '0-11 years', '12-17 years', '18-64 years' or '65+ years'; 'ERROR / Please Report' when age is unknown. Was the end-of-year age before 12/14/2026. SAMHSA CCBHC data reporting templates webinar, 03/14/2024, slide 14: caseload age is taken ""at the time of the first visit during the measurement year"" (decided by Andrew Sather, 12/14/2026)."
+_MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Client Caseload Characteristics Age Range,"Caseload age range at the client's first eligible CCBHC service of the measurement year (the same day caseload payer is read): '0-11 years', '12-17 years', '18-64 years' or '65+ years'; 'ERROR / Please Report' when age is unknown. SAMHSA CCBHC data reporting templates webinar, 03/14/2024, slide 14: caseload age is taken ""at the time of the first visit during the measurement year""."
 _MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Client Link,Link that opens the client in the EHR.
 _MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,CCBHC Period Measurement Year,CCBHC measurement year.
 _MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,CCBHC Period Measurement Year Start,First day of the measurement year.
@@ -12857,11 +12857,11 @@ _MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Insurance Includes Uninsured,"'True' w
 _MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Insurance Includes Other,"'True' when the client had Other coverage on any day of the measurement year, otherwise 'False'; blank when no classified coverage that year."
 _MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Insurance Includes Medicaid/Medicare Dually Eligible,"'True' when the client had Medicaid and Medicare on the same day at least once in the measurement year, otherwise 'False'; blank when no classified coverage that year."
 _MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Insurance Includes Unclassified,Always 'False' or blank: unclassified coverage is never counted upstream.
-_MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Insurance Medicaid QM Stratification,"Older two-way label: 'Medicaid' when any Medicaid day in the year (duals included), otherwise 'Non-Medicaid (including dually eligible for Medicare and Medicaid)'. Measures now use [Payer Stratification] from the measure table (plan items 2.4 and 8.4)."
-_MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Insurance Status For Measurement Year,"Caseload insurance category for the year, read on the day of the first eligible service (the same day as the measure payer) and picking one winner in this order: 'Medicaid/Medicare Dually Eligible', 'Medicaid - Not Dually Enrolled', 'Medicare - Not Dually Enrolled', 'CHIP', 'VHA/TRICARE', 'Uninsured', 'Commercially Insured', 'Other', 'Unclassified / Error', otherwise 'ERROR / Please Report'. CHIP stays its own category here (plan item 2.11). The first-visit timing borrows the measure rule, an MDD decision of 11/13/2026 (plan item 2.4); the priority order is MDD's own choice."
+_MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Insurance Medicaid QM Stratification,"Older two-way label: 'Medicaid' when any Medicaid day in the year (duals included), otherwise 'Non-Medicaid (including dually eligible for Medicare and Medicaid)'. Measures now use [Payer Stratification] from the measure table."
+_MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Insurance Status For Measurement Year,"Caseload insurance category for the year, read on the day of the first eligible service (the same day as the measure payer) and picking one winner in this order: 'Medicaid/Medicare Dually Eligible', 'Medicaid - Not Dually Enrolled', 'Medicare - Not Dually Enrolled', 'CHIP', 'VHA/TRICARE', 'Uninsured', 'Commercially Insured', 'Other', 'Unclassified / Error', otherwise 'ERROR / Please Report'. CHIP stays its own category here. The first-visit timing borrows the measure rule; the priority order is MDD's own choice."
 _MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,Insurance Status Date,Day [Insurance Status For Measurement Year] was read on (the first eligible service date). Blank when the client has no first-visit payer row.
 _MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,First Eligible Service ID,Unique ID of the Service that is the client's first CCBHC eligible service in the measurement year.
-_MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,First Eligible Service Start,"Start date and time of the first eligible service in the year, which is when the client joined that year's caseload. Dashboards count caseload growth by its month (plan item 8.5)."
+_MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,First Eligible Service Start,"Start date and time of the first eligible service in the year, which is when the client joined that year's caseload. Dashboards count caseload growth by its month."
 _MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,First Eligible Service Link,Link that opens the first eligible service in the EHR.
 _MDD_JCT_X_CCBHC_CASELOAD_CHARACTERISTICS,First Eligible Service Type,Service type of the first eligible service.
 _MDD_JCT_X_CCBHC_M_SDOH,Client ID,Unique ID of the Client.
@@ -12886,10 +12886,10 @@ _MDD_JCT_X_CCBHC_M_SDOH,First Numerator Service Start 18+,Start date and time of
 _MDD_JCT_X_CCBHC_M_SDOH,First Numerator Service Type 18+,Service type of the First Numerator Service ID 18+.
 _MDD_JCT_X_CCBHC_M_SDOH,First Numerator Service Link,Link to open the First Numerator Service ID 18+ in the EHR.
 _MDD_JCT_X_CCBHC_M_SDOH,Service Procedure Code,"Procedure code of the First Denominator Service ID 18+, the encounter that put the client in the denominator."
-_MDD_JCT_X_CCBHC_M_SDOH,Payer First Visit Date,"Date of the client's first CCBHC eligible service in the measurement year, the day the year's payer is read (2024 manual p. 18 as quoted in the SQL; plan section 2)."
+_MDD_JCT_X_CCBHC_M_SDOH,Payer First Visit Date,"Date of the client's first CCBHC eligible service in the measurement year, the day the year's payer is read (2024 manual p. 18)."
 _MDD_JCT_X_CCBHC_M_SDOH,Payer First Visit Source,"Where the year's payer was read: 'First eligible service', or 'No first visit found'."
-_MDD_JCT_X_CCBHC_M_SDOH,Payer At First Visit,"Payer on the first visit day: 'Medicaid Only', 'Medicaid/Medicare Dually Eligible' or 'Other'. CHIP counts as Medicaid (plan item 2.11)."
-_MDD_JCT_X_CCBHC_M_SDOH,Payer Stratification,"SAMHSA two-way payer split for the measurement year: 'Medicaid Only' or 'Other' (dually eligible go to Other, 2024 manual p. 18 as quoted in the SQL). Use this for SAMHSA reporting."
+_MDD_JCT_X_CCBHC_M_SDOH,Payer At First Visit,"Payer on the first visit day: 'Medicaid Only', 'Medicaid/Medicare Dually Eligible' or 'Other'. CHIP counts as Medicaid."
+_MDD_JCT_X_CCBHC_M_SDOH,Payer Stratification,"SAMHSA two-way payer split for the measurement year: 'Medicaid Only' or 'Other' (dually eligible go to Other, 2024 manual p. 18). Use this for SAMHSA reporting."
 _MDD_JCT_X_CCBHC_M_SDOH,In Denominator (Incl. Minors),"The Client ID when the client is in the SDOH denominator year to date at any age, otherwise blank. Count distinct values to get the denominator."
 _MDD_JCT_X_CCBHC_M_SDOH,In Numerator (Incl. Minors),"The Client ID when the client is in the any-age denominator and has at least one SDOH screening year to date, otherwise blank."
 _MDD_JCT_X_CCBHC_M_SDOH,Had Screening (Incl. Minors),"For clients in the any-age denominator, 'Yes' if screened year to date and 'No' if not; blank for clients not in the denominator."
@@ -12908,7 +12908,7 @@ _MDD_JCT_X_CCBHC_M_SDOH,Insurance Uninsured,"'True' when the client had an Unins
 _MDD_JCT_X_CCBHC_M_SDOH,Insurance Other,"'True' when the client had Other coverage on at least one day of the measurement year, otherwise 'False'; blank when no classified coverage that year."
 _MDD_JCT_X_CCBHC_M_SDOH,Insurance Medicaid/Medicare Dually Eligible,"'True' when the client had Medicaid and Medicare on the same day at least once in the measurement year, otherwise 'False'; blank when no classified coverage that year."
 _MDD_JCT_X_CCBHC_M_SDOH,Insurance Unclassified,Always 'False' or blank: unclassified coverage is never counted upstream.
-_MDD_JCT_X_CCBHC_M_SDOH,Insurance Medicaid QM Stratification,"Older two-way payer label for the year: 'Medicaid' when any Medicaid day in the year (duals included), otherwise 'Non-Medicaid (including dually eligible for Medicare and Medicaid)'. Superseded for measures by [Payer Stratification] (plan item 2.4)."
+_MDD_JCT_X_CCBHC_M_SDOH,Insurance Medicaid QM Stratification,"Older two-way payer label for the year: 'Medicaid' when any Medicaid day in the year (duals included), otherwise 'Non-Medicaid (including dually eligible for Medicare and Medicaid)'. Superseded for measures by [Payer Stratification]."
 _MDD_JCT_X_CCBHC_M_SDOH,Client Age At End of CCBHC Measurement Year,Client's age in years on the last day (12/31) of the measurement year.
 _MDD_JCT_X_CCBHC_M_SDOH,Client Age At End of CCBHC Measurement Period,Client's age in years on the last day of the period (month).
 _MDD_JCT_X_CCBHC_M_SDOH,Client Age Today,Client's age in years on the day the data was refreshed.
@@ -12932,7 +12932,7 @@ _MDD_JCT_X_CCBHC_M_ISERV_INIT_EVAL,Client ID,Unique ID of the Client.
 _MDD_JCT_X_CCBHC_M_ISERV_INIT_EVAL,Service Link,Link to open the Initial Evaluation in the EHR.
 _MDD_JCT_X_CCBHC_M_ISERV_INIT_EVAL,User ID,Unique ID of the User (staff member) who provided the service.
 _MDD_JCT_X_CCBHC_M_ISERV_INIT_EVAL,Service Client Age In Years Old,Client's age in whole years at the end of the service.
-_MDD_JCT_X_CCBHC_M_ISERV_INIT_EVAL,Client Age at End of Service Year,"Not a usable age. The SQL counts the years between the service end date and the measurement year number read as a date, so the value comes out at about 120 for every service and never uses the date of birth. Use [Service Client Age In Years Old] or the Caseload Characteristics age instead. Listed as a SQL issue in order 20261201-0300."
+_MDD_JCT_X_CCBHC_M_ISERV_INIT_EVAL,Client Age at End of Service Year,"Not a usable age. The SQL counts the years between the service end date and the measurement year number read as a date, so the value comes out at about 120 for every service and never uses the date of birth. Use [Service Client Age In Years Old] or the Caseload Characteristics age instead."
 _MDD_JCT_X_CCBHC_M_ISERV_INIT_EVAL,CCBHC Date ID,Unique ID of the CCBHC date: the number of days from 01/01/1900 to the date. Other CCBHC tables store date IDs in this form (for example [Service Start Date ID]) and join here.
 _MDD_JCT_X_CCBHC_M_ISERV_INIT_EVAL,CCBHC Period ID FA0,Unique ID of the CCBHC Period (month) of the service.
 _MDD_JCT_X_CCBHC_M_ISERV_INITIAL_CONTACTS,Initial Contact Service ID,"Unique ID of the Initial Contact Service, when the agency records Initial Contact as a service. Blank when it is recorded on the episode."
@@ -12979,24 +12979,24 @@ _MDD_JCT_X_CCBHC_M_ISERV,Next Clinical Service ID,Unique ID of the client's firs
 _MDD_JCT_X_CCBHC_M_ISERV,Next Clinical Service Start,Start date and time of the Next Clinical Service.
 _MDD_JCT_X_CCBHC_M_ISERV,Next Clinical Service Link,Link to open the Next Clinical Service in the EHR.
 _MDD_JCT_X_CCBHC_M_ISERV,Initial Contact Measurement Year End,"Last day (12/31) of the First Contact's measurement year, used by the year-end rules."
-_MDD_JCT_X_CCBHC_M_ISERV,Initial Contact In Last Month Of Measurement Year,"1 when the First Contact falls in the final calendar month of its measurement year (12/01 to 12/31); these leave the submeasure 1 and 2 denominators (2024 manual p. 32 and Figure flow step 2, pp. 35 to 37, as quoted in the SQL)."
+_MDD_JCT_X_CCBHC_M_ISERV,Initial Contact In Last Month Of Measurement Year,"1 when the First Contact falls in the final calendar month of its measurement year (12/01 to 12/31); these leave the submeasure 1 and 2 denominators (2024 manual p. 32 and Figure flow step 2, pp. 35 to 37)."
 _MDD_JCT_X_CCBHC_M_ISERV,Initial Evaluation After Measurement Year,"1 when the Next Initial Evaluation fell after the measurement year end, so its time was set to 31 instead of counted."
 _MDD_JCT_X_CCBHC_M_ISERV,Clinical Service After Measurement Year,"1 when the Next Clinical Service fell after the measurement year end, so its time was set to 31 instead of counted."
-_MDD_JCT_X_CCBHC_M_ISERV,Time To Clinical Service (Whole Days),"Business days from the First Contact to the Next Clinical Service, or 31 when the service is after the measurement year end (plan items 4.6 and 4.8)."
+_MDD_JCT_X_CCBHC_M_ISERV,Time To Clinical Service (Whole Days),"Business days from the First Contact to the Next Clinical Service, or 31 when the service is after the measurement year end."
 _MDD_JCT_X_CCBHC_M_ISERV,Time to Clinical Service (Partial Days),"Business days from the First Contact to the Next Clinical Service including fractions of the first and last day, or 31 when the service is after the measurement year end."
 _MDD_JCT_X_CCBHC_M_ISERV,Time to Clinical Service (Partial Days) Validation,"Calendar days (to two decimals) from the First Contact to the Next Clinical Service, for checking."
 _MDD_JCT_X_CCBHC_M_ISERV,Time to Clinical Service (Whole Hours),"Elapsed hours from the First Contact to the Next Clinical Service, for checking."
-_MDD_JCT_X_CCBHC_M_ISERV,Time to Initial Evaluation (Whole Days),"Business days from the First Contact to the Next Initial Evaluation, or 31 when the evaluation is after the measurement year end (plan items 4.6 and 4.8)."
+_MDD_JCT_X_CCBHC_M_ISERV,Time to Initial Evaluation (Whole Days),"Business days from the First Contact to the Next Initial Evaluation, or 31 when the evaluation is after the measurement year end."
 _MDD_JCT_X_CCBHC_M_ISERV,Time to Initial Evaluation (Whole Days) Validation,"Calendar days from the First Contact to the Next Initial Evaluation, for checking."
 _MDD_JCT_X_CCBHC_M_ISERV,Time to Initial Evaluation (Partial Days) Validation,"Calendar days (to two decimals) from the First Contact to the Next Initial Evaluation, for checking."
 _MDD_JCT_X_CCBHC_M_ISERV,Time to Initial Evaluation (Partial Days),"Business days from the First Contact to the Next Initial Evaluation including fractions of the first and last day, or 31 when after the measurement year end."
 _MDD_JCT_X_CCBHC_M_ISERV,Time to Initial Evaluation (Whole Hours),"Elapsed hours from the First Contact to the Next Initial Evaluation, for checking."
-_MDD_JCT_X_CCBHC_M_ISERV,Clinical Service Count (6 Months Prior to Contact),Number of the client's clinical services in the six months before the First Contact. Above zero means the client is not a New Client and leaves the measure (manual p. 34 New Client per plan item 4.9).
+_MDD_JCT_X_CCBHC_M_ISERV,Clinical Service Count (6 Months Prior to Contact),Number of the client's clinical services in the six months before the First Contact. Above zero means the client is not a New Client and leaves the measure (manual p. 34 New Client).
 _MDD_JCT_X_CCBHC_M_ISERV,Period ID Client ID,"Unique ID of the client in the CCBHC period (month) of the service end date, written as client ID, hyphen, period ID."
 _MDD_JCT_X_CCBHC_M_ISERV,Measurement Year Client ID,"Unique ID of the client in the measurement year, written as client ID, hyphen, year."
 _MDD_JCT_X_CCBHC_M_ISERV,Payer First Visit Date,"Date the year's payer was read: the first CCBHC eligible service of the year, or the first First Contact of the year when there is no eligible service."
 _MDD_JCT_X_CCBHC_M_ISERV,Payer First Visit Source,"Where the year's payer was read: 'First eligible service', 'First Contact', or 'No first visit found'."
-_MDD_JCT_X_CCBHC_M_ISERV,Payer At First Visit,"Payer on the day read: 'Medicaid Only', 'Medicaid/Medicare Dually Eligible' or 'Other'. CHIP counts as Medicaid (plan item 2.11)."
+_MDD_JCT_X_CCBHC_M_ISERV,Payer At First Visit,"Payer on the day read: 'Medicaid Only', 'Medicaid/Medicare Dually Eligible' or 'Other'. CHIP counts as Medicaid."
 _MDD_JCT_X_CCBHC_M_ISERV,Payer Stratification,SAMHSA two-way payer split for the year: 'Medicaid Only' or 'Other' (duals in Other). Use this for SAMHSA reporting.
 _MDD_JCT_X_CCBHC_M_ISERV,Time to Initial Evaluation (Days),"Reported time to Initial Evaluation (submeasure 1): the whole days or partial days value, as chosen by the agency setting @ieval_time_methedology (default whole days)."
 _MDD_JCT_X_CCBHC_M_ISERV,Time to Clinical Service (Days),"Reported time to first clinical service (submeasure 2), whole or partial days per @ieval_time_methedology."
@@ -13005,11 +13005,11 @@ _MDD_JCT_X_CCBHC_M_ISERV,Initial Evaluation Within 10 Days Yes or No,"'Yes' or '
 _MDD_JCT_X_CCBHC_M_ISERV,Time to Clinical Service (Days) Within 10 Days,"'Yes' when the reported time to clinical service is 10 business days or less, 'No' when more, 'Missing Clinical Service' when there is none."
 _MDD_JCT_X_CCBHC_M_ISERV,Clinical Service Within 10 Days Yes or No,"'Yes' or 'No' as in Time to Clinical Service (Days) Within 10 Days, but blank when there is no clinical service."
 _MDD_JCT_X_CCBHC_M_ISERV,Measure Exclusion Reason,Why the First Contact leaves submeasures 1 and 2: 'Services in the last 6 months' (not a New Client) or 'First Contact in the last month of the measurement year'. Blank means the row counts.
-_MDD_JCT_X_CCBHC_M_ISERV,Client Date of Birth,The client's date of birth. Measures use it to work out age as of the last day of the measurement year (reporting-logic.txt).
+_MDD_JCT_X_CCBHC_M_ISERV,Client Date of Birth,The client's date of birth. Measures use it to work out age as of the last day of the measurement year.
 _MDD_JCT_X_CCBHC_M_ISERV,Client Sex,The client's sex as recorded in the EHR.
-_MDD_JCT_X_CCBHC_M_ISERV,Client Gender Identity,"The client's gender identity as supplied by the agency, or 'Unknown' when blank. It does not stratify any quality measure; it appears only in Caseload Characteristics (reporting-logic.txt)."
-_MDD_JCT_X_CCBHC_M_ISERV,Client Ethnicity,"The client's ethnicity, which should be one of SAMHSA's groups: Not Hispanic or Latino, Hispanic or Latino, or Unknown. 'Unknown' when blank (plan item 2.12)."
-_MDD_JCT_X_CCBHC_M_ISERV,Client Race,"The client's race, which should be one of SAMHSA's seven groups: White or Caucasian, Black or African American, American Indian or Alaska Native, Asian, Native Hawaiian or Pacific Islander, More than one race, or Unknown. 'Unknown' when blank (plan item 2.12)."
+_MDD_JCT_X_CCBHC_M_ISERV,Client Gender Identity,"The client's gender identity as supplied by the agency, or 'Unknown' when blank. It does not stratify any quality measure; it appears only in Caseload Characteristics."
+_MDD_JCT_X_CCBHC_M_ISERV,Client Ethnicity,"The client's ethnicity, which should be one of SAMHSA's groups: Not Hispanic or Latino, Hispanic or Latino, or Unknown. 'Unknown' when blank."
+_MDD_JCT_X_CCBHC_M_ISERV,Client Race,"The client's race, which should be one of SAMHSA's seven groups: White or Caucasian, Black or African American, American Indian or Alaska Native, Asian, Native Hawaiian or Pacific Islander, More than one race, or Unknown. 'Unknown' when blank."
 _MDD_JCT_X_CCBHC_M_ISERV,Client Military Status,The client's military or veteran status as supplied by the agency.
 _MDD_JCT_X_CCBHC_M_ISERV,Client Link,A link to the client's record in the agency's EHR.
 _MDD_JCT_X_CCBHC_M_ISERV,CCBHC Period Measurement Year Last Period ID,"The [CCBHC Period ID FA0] of the December period of the same calendar year, that is, the last period of this period's measurement year."
@@ -13020,7 +13020,7 @@ _MDD_JCT_X_CCBHC_M_ISERV,CCBHC Period Month Abbreviation,"Three-letter month nam
 _MDD_JCT_X_CCBHC_M_ISERV,CCBHC Period Month Name,"Full month name, for example January."
 _MDD_JCT_X_CCBHC_M_ISERV,CCBHC Period Month (M),"Month number, 1 to 12."
 _MDD_JCT_X_CCBHC_M_ISERV,CCBHC Period Month (MM),"Two-digit month number as text, 01 to 12."
-_MDD_JCT_X_CCBHC_M_ISERV,CCBHC Period Measurement Year Start,"First day of the measurement year this month belongs to. In the program's first year it is the first day of the program start month from the agency specifics; in every other year it is 01/01 (reporting-logic.txt, Measurement Year and Periods)."
+_MDD_JCT_X_CCBHC_M_ISERV,CCBHC Period Measurement Year Start,First day of the measurement year this month belongs to. In the program's first year it is the first day of the program start month from the agency specifics; in every other year it is 01/01.
 _MDD_JCT_X_CCBHC_M_ISERV,CCBHC Period Measurement Year End,"Last day of the measurement year this month belongs to: always 12/31 of the month's year, including the program's first (partial) year."
 _MDD_JCT_X_CCBHC_M_ISERV,CCBHC Period Measurement Year End Datetime,The last second (11:59:59 PM) of the last day of the measurement year.
 _MDD_JCT_X_CCBHC_M_ISERV,Eligible Services Count,Number of the client's CCBHC eligible services from the start of the measurement year through the end of this period (year to date). Always 1 or more in this table.
@@ -13033,7 +13033,7 @@ _MDD_JCT_X_CCBHC_M_ISERV,Insurance Uninsured,"'True' when the client had an Unin
 _MDD_JCT_X_CCBHC_M_ISERV,Insurance Other,"'True' when the client had Other coverage on at least one day of the measurement year, otherwise 'False'; blank when no classified coverage that year."
 _MDD_JCT_X_CCBHC_M_ISERV,Insurance Medicaid/Medicare Dually Eligible,"'True' when the client had Medicaid and Medicare on the same day at least once in the measurement year, otherwise 'False'; blank when no classified coverage that year."
 _MDD_JCT_X_CCBHC_M_ISERV,Insurance Unclassified,Always 'False' or blank: unclassified coverage is never counted upstream.
-_MDD_JCT_X_CCBHC_M_ISERV,Insurance Medicaid QM Stratification,"Older two-way payer label for the year: 'Medicaid' when any Medicaid day in the year (duals included), otherwise 'Non-Medicaid (including dually eligible for Medicare and Medicaid)'. Superseded for measures by [Payer Stratification] (plan item 2.4)."
+_MDD_JCT_X_CCBHC_M_ISERV,Insurance Medicaid QM Stratification,"Older two-way payer label for the year: 'Medicaid' when any Medicaid day in the year (duals included), otherwise 'Non-Medicaid (including dually eligible for Medicare and Medicaid)'. Superseded for measures by [Payer Stratification]."
 _MDD_JCT_X_CCBHC_M_ISERV,Client Age At End of CCBHC Measurement Year,Client's age in years on the last day (12/31) of the measurement year.
 _MDD_JCT_X_CCBHC_M_ISERV,Client Age At End of CCBHC Measurement Period,Client's age in years on the last day of the period (month).
 _MDD_JCT_X_CCBHC_M_ISERV,Client Age Today,Client's age in years on the day the data was refreshed.
@@ -13053,11 +13053,11 @@ _MDD_JCT_X_CCBHC_M_CRISIS,First Crisis Response After 24h Date,Date and time of 
 _MDD_JCT_X_CCBHC_M_CRISIS,Crisis Response Date Within 24h,Date and time of the first follow-up within 24 hours of the episode start; blank if none.
 _MDD_JCT_X_CCBHC_M_CRISIS,Previous Crisis Episode Start,Start of the client's previous Crisis Episode; blank for the first.
 _MDD_JCT_X_CCBHC_M_CRISIS,Previous Crisis Response Date,Matched response date of the client's previous Crisis Episode.
-_MDD_JCT_X_CCBHC_M_CRISIS,Crisis Response Time (Hours),"Hours from the episode start to the matched response, or 24 when the response is after the measurement year end (2024 manual p. 38 as quoted in the SQL). Average this for submeasure 3 over rows in the denominator."
+_MDD_JCT_X_CCBHC_M_CRISIS,Crisis Response Time (Hours),"Hours from the episode start to the matched response, or 24 when the response is after the measurement year end (2024 manual p. 38). Average this for submeasure 3 over rows in the denominator."
 _MDD_JCT_X_CCBHC_M_CRISIS,Crisis Response After Measurement Year,"1 when the response fell after the measurement year end, so the time is set to 24."
-_MDD_JCT_X_CCBHC_M_CRISIS,Crisis Episode In Denominator,"1 when the episode counts in the submeasure 3 denominator; 0 when the client has no date of birth, is under 12 at the end of the measurement year, the episode starts in the last 24 hours of the year, or there is no response (plan items 4.7 and 4.10)."
+_MDD_JCT_X_CCBHC_M_CRISIS,Crisis Episode In Denominator,"1 when the episode counts in the submeasure 3 denominator; 0 when the client has no date of birth, is under 12 at the end of the measurement year, the episode starts in the last 24 hours of the year, or there is no response."
 _MDD_JCT_X_CCBHC_M_CRISIS,Crisis Episode Denominator Exclusion Reason,"Why the episode is out of the denominator: 'Client age unknown (no date of birth)', 'Client under 12 at the end of the measurement year', 'Crisis Episode started in the last 24 hours of the measurement year' or 'No crisis response recorded'. Blank when in."
-_MDD_JCT_X_CCBHC_M_CRISIS,Crisis Episode Potential Outlier (Positive),"'True' when the real response time is over the agency's outlier threshold (@ieval_define_outliers, 24 hours when not set); otherwise 'False'. A QA flag, not an exclusion (plan item 4.4)."
+_MDD_JCT_X_CCBHC_M_CRISIS,Crisis Episode Potential Outlier (Positive),"'True' when the real response time is over the agency's outlier threshold (@ieval_define_outliers, 24 hours when not set); otherwise 'False'. A QA flag, not an exclusion."
 _MDD_JCT_X_CCBHC_M_CRISIS,Crisis Episode Missing Response Within 24h,1 when no follow-up was recorded within 24 hours of the episode start.
 _MDD_JCT_X_CCBHC_M_CRISIS,Crisis Episode Response Status,"Plain-language response status: within 24 hours, found after 24 hours but before the next episode, or no follow-up recorded."
 _MDD_JCT_X_CCBHC_M_CRISIS,Hours Since Episode Start (If Missing),"For episodes with no response, hours from the episode start to the time the data was built."
@@ -13081,7 +13081,7 @@ _MDD_JCT_X_CCBHC_M_CRISIS,Client Race,Client's race.
 _MDD_JCT_X_CCBHC_M_CRISIS,Measurement Year Client ID,"Unique ID of the client in the measurement year, written as client ID, hyphen, year."
 _MDD_JCT_X_CCBHC_M_CRISIS,Payer First Visit Date,"Date the year's payer was read: the first CCBHC eligible service of the year, or the first First Contact when there is none."
 _MDD_JCT_X_CCBHC_M_CRISIS,Payer First Visit Source,"Where the year's payer was read: 'First eligible service', 'First Contact', or 'No first visit found'."
-_MDD_JCT_X_CCBHC_M_CRISIS,Payer At First Visit,"Payer on the day read: 'Medicaid Only', 'Medicaid/Medicare Dually Eligible' or 'Other'. CHIP counts as Medicaid (plan item 2.11)."
+_MDD_JCT_X_CCBHC_M_CRISIS,Payer At First Visit,"Payer on the day read: 'Medicaid Only', 'Medicaid/Medicare Dually Eligible' or 'Other'. CHIP counts as Medicaid."
 _MDD_JCT_X_CCBHC_M_CRISIS,Payer Stratification,SAMHSA two-way payer split for the year: 'Medicaid Only' or 'Other' (duals in Other). Use this for SAMHSA reporting.
 _MDD_JCT_X_CCBHC_M_CRISIS,Insurance Anchor Date,"Day the older anchor-date payer is read: the response date when there is one, else the episode start date."
 _MDD_JCT_X_CCBHC_M_CRISIS,Insurance Medicaid Only vs Other (At Anchor Date),Older payer split on the anchor date: 'Medicaid Only' when Medicaid is active and no other coverage (including CHIP) is; otherwise 'Other'. Use Payer Stratification for SAMHSA reporting.
@@ -13096,19 +13096,19 @@ _MDD_JCT_X_CCBHC_M_CRISIS,Insurance Unclassified,Unclassified coverage indicator
 _MDD_JCT_X_CCBHC_DST_DATA,DST Service ID,Unique ID of the service on which the PHQ screening was recorded.
 _MDD_JCT_X_CCBHC_DST_DATA,DST ID,"Unique ID of the retained screening: the service ID joined to the tool name kept for that service, for example 12345-PHQ-9."
 _MDD_JCT_X_CCBHC_DST_DATA,Client ID,Unique ID of the Client.
-_MDD_JCT_X_CCBHC_DST_DATA,DST Assessment Type,"The PHQ tool kept for this service: PHQ-9 (adult version) or PHQ-A (adolescent version, also called PHQ-9M), or PHQ-M for review-only rows. For a service with one PHQ record it is the label the agency supplied. For a service with more than one, it is the tool chosen by the duplicate rules (plan items 6.5 and 6.8)."
-_MDD_JCT_X_CCBHC_DST_DATA,DST Score,"The PHQ total score kept for this service, as a whole number (0 to 27 on both tools). Where one service has two scores of the same tool, the highest is kept (plan items 6.5 and 15.3)."
+_MDD_JCT_X_CCBHC_DST_DATA,DST Assessment Type,"The PHQ tool kept for this service: PHQ-9 (adult version) or PHQ-A (adolescent version, also called PHQ-9M), or PHQ-M for review-only rows. For a service with one PHQ record it is the label the agency supplied. For a service with more than one, it is the tool chosen by the duplicate rules."
+_MDD_JCT_X_CCBHC_DST_DATA,DST Score,"The PHQ total score kept for this service, as a whole number (0 to 27 on both tools). Where one service has two scores of the same tool, the highest is kept."
 _MDD_JCT_X_CCBHC_DST_DATA,DST Service Start,Start date and time of the service on which the PHQ was recorded. Used as the screening date.
 _MDD_JCT_X_CCBHC_DST_DATA,DST Service Link,Link that opens the PHQ service in the agency's EHR.
 _MDD_JCT_X_CCBHC_DST_DATA,DST Service CCBHC Period Measurement Year,CCBHC measurement year the PHQ service falls in.
 _MDD_JCT_X_CCBHC_DST_DATA,DST Service CCBHC Period ID FA0,Unique ID of the CCBHC period (month) the PHQ service falls in.
 _MDD_JCT_X_CCBHC_DST_DATA,DST Client Age At Screening,"Client's age in whole years on the PHQ service, worked out from date of birth and the service end date."
-_MDD_JCT_X_CCBHC_DST_DATA,DST CDF Denominator Eligible,"1 when this screening can satisfy CDF: any PHQ-9, or a PHQ-A for a client under 18. A PHQ-A given to an adult does not count for CDF-AD (2025 errata Appendix A, plan items 6.3 and 6.4). Otherwise 0."
-_MDD_JCT_X_CCBHC_DST_DATA,DST CDF Score Result,"Positive when the score is 10 or more, otherwise Negative (plan item 6.3: both tools use the same cut point)."
+_MDD_JCT_X_CCBHC_DST_DATA,DST CDF Denominator Eligible,"1 when this screening can satisfy CDF: any PHQ-9, or a PHQ-A for a client under 18. A PHQ-A given to an adult does not count for CDF-AD (2025 errata Appendix A). Otherwise 0."
+_MDD_JCT_X_CCBHC_DST_DATA,DST CDF Score Result,"Positive when the score is 10 or more, otherwise Negative (both tools use the same cut point)."
 _MDD_JCT_X_CCBHC_DST_DATA,DST CDF Follow-Up Requirement,"Whether CDF needs a follow-up plan for this screening: 'CDF Positive - Follow-Up Required' for a score of 10 or more, otherwise 'CDF Negative - Follow-Up Not Required'."
-_MDD_JCT_X_CCBHC_DST_DATA,DST DEPREM Denominator Eligible,"1 when the retained tool is a PHQ-9 or PHQ-A at any age, so DEP-REM-6 can use it; otherwise 0. Unlike CDF, an adult PHQ-A counts here (deliberately unchanged, plan item 6.4)."
+_MDD_JCT_X_CCBHC_DST_DATA,DST DEPREM Denominator Eligible,"1 when the retained tool is a PHQ-9 or PHQ-A at any age, so DEP-REM-6 can use it; otherwise 0. Unlike CDF, an adult PHQ-A counts here."
 _MDD_JCT_X_CCBHC_DST_DATA,DST DEPREM Numerator Eligible,"1 when the retained tool is a PHQ-9 or PHQ-A and the score is under 5, the DEP-REM-6 remission threshold; otherwise 0."
-_MDD_JCT_X_CCBHC_DST_DATA,DST Duplicate QA,"Review label saying how this service's PHQ records were handled: 'Single PHQ screening.' when there was one scored record, or a sentence naming the duplicate rule applied (adolescent, adult, under 12, unknown age or PHQ-M only) plus notes when a tool appeared more than once and the highest was kept. Added so duplicates can be reviewed on the CDF and DEP-REM dashboards (plan items 6.5, 6.7 and 6.8)."
+_MDD_JCT_X_CCBHC_DST_DATA,DST Duplicate QA,"Review label saying how this service's PHQ records were handled: 'Single PHQ screening.' when there was one scored record, or a sentence naming the duplicate rule applied (adolescent, adult, under 12, unknown age or PHQ-M only) plus notes when a tool appeared more than once and the highest was kept. Added so duplicates can be reviewed on the CDF and DEP-REM dashboards."
 _MDD_JCT_X_CCBHC_M_CDF_DENOMINATOR_ENCOUNTERS,CDF Denominator Encounter Service ID,Unique ID of the CDF qualifying encounter (service).
 _MDD_JCT_X_CCBHC_M_CDF_DENOMINATOR_ENCOUNTERS,CDF Denominator Encounter Service Start,Start date and time of the qualifying encounter. Its date is the encounter date used for the 14-day screening window and the same-day follow-up check.
 _MDD_JCT_X_CCBHC_M_CDF_DENOMINATOR_ENCOUNTERS,CDF Denominator Encounter Service Link,Link that opens the qualifying encounter in the agency's EHR.
@@ -13116,7 +13116,7 @@ _MDD_JCT_X_CCBHC_M_CDF_DENOMINATOR_ENCOUNTERS,Client ID,Unique ID of the Client.
 _MDD_JCT_X_CCBHC_M_CDF_DENOMINATOR_ENCOUNTERS,User ID,Unique ID of the User (staff member) who provided the service.
 _MDD_JCT_X_CCBHC_M_CDF_DENOMINATOR_ENCOUNTERS,Program ID,Unique ID of the Program the service was delivered under.
 _MDD_JCT_X_CCBHC_M_CDF_DENOMINATOR_ENCOUNTERS,Service Type,The agency's service type (visit type) for the encounter.
-_MDD_JCT_X_CCBHC_M_CDF_DENOMINATOR_ENCOUNTERS,Service Procedure Code,Procedure code (CPT or HCPCS) on the encounter; it is on the CDF qualifying encounter list (plan item 6.1).
+_MDD_JCT_X_CCBHC_M_CDF_DENOMINATOR_ENCOUNTERS,Service Procedure Code,Procedure code (CPT or HCPCS) on the encounter; it is on the CDF qualifying encounter list.
 _MDD_JCT_X_CCBHC_M_CDF_DENOMINATOR_ENCOUNTERS,Service Start Date ID,"Day number of the service start date (days since 01/01/1900), used to join to date tables."
 _MDD_JCT_X_CCBHC_M_CDF_DENOMINATOR_ENCOUNTERS,CCBHC Date ID,Unique ID of the CCBHC date: the number of days from 01/01/1900 to the date. Other CCBHC tables store date IDs in this form (for example [Service Start Date ID]) and join here.
 _MDD_JCT_X_CCBHC_M_CDF_DENOMINATOR_ENCOUNTERS,CCBHC Period ID FA0,Unique ID of the CCBHC period (month) the encounter falls in.
@@ -13129,10 +13129,10 @@ _MDD_JCT_X_CCBHC_M_CDF_DENOMINATOR_ENCOUNTERS,Measurement Year Client ID,"Unique
 _MDD_JCT_X_CCBHC_M_CDF_DENOMINATOR_ENCOUNTERS,Period ID Client ID,"Unique ID of the client in the CCBHC period (month) of the service end date, written as client ID, hyphen, period ID."
 _MDD_JCT_X_CCBHC_M_CDF_DENOMINATOR_ENCOUNTERS,Client Race,"Client's race, used to stratify CDF results."
 _MDD_JCT_X_CCBHC_M_CDF_DENOMINATOR_ENCOUNTERS,Client Ethnicity,"Client's ethnicity, used to stratify CDF results."
-_MDD_JCT_X_CCBHC_M_CDF_DENOMINATOR_ENCOUNTERS,CDF Age At Encounter,"Client's age in whole years on the encounter, which decides CDF-CH or CDF-AD (age on the encounter date, plan item 6.8)."
+_MDD_JCT_X_CCBHC_M_CDF_DENOMINATOR_ENCOUNTERS,CDF Age At Encounter,"Client's age in whole years on the encounter, which decides CDF-CH or CDF-AD (age on the encounter date)."
 _MDD_JCT_X_CCBHC_M_CDF_DENOMINATOR_ENCOUNTERS,CDF Age Group At Encounter,Age band on the encounter: '12-17' or '18+'.
 _MDD_JCT_X_CCBHC_M_CDF_DENOMINATOR_ENCOUNTERS,CDF Measure Population,"Which CDF measure the encounter belongs to: 'CDF-CH' for ages 12 to 17, 'CDF-AD' for 18 and older, by age on the encounter."
-_MDD_JCT_X_CCBHC_M_CDF_DENOMINATOR_ENCOUNTERS,Insurance Medicaid Only vs Other (At Encounter Date),"Payer on the encounter date: 'Medicaid Only' when Medicaid is active and no other coverage (Medicare, CHIP, VHA/TRICARE, Commercial, Uninsured, Other, Unclassified) is active that day; otherwise 'Other'. Older payer field kept for the CDF dashboard; use Payer Stratification for SAMHSA reporting (plan item 2.4)."
+_MDD_JCT_X_CCBHC_M_CDF_DENOMINATOR_ENCOUNTERS,Insurance Medicaid Only vs Other (At Encounter Date),"Payer on the encounter date: 'Medicaid Only' when Medicaid is active and no other coverage (Medicare, CHIP, VHA/TRICARE, Commercial, Uninsured, Other, Unclassified) is active that day; otherwise 'Other'. Older payer field kept for the CDF dashboard; use Payer Stratification for SAMHSA reporting."
 _MDD_JCT_X_CCBHC_M_CDF_DENOMINATOR_ENCOUNTERS,CDF Encounter Sequence In Measurement Year ASC,"Order of this encounter among the client's CDF encounters in the measurement year, earliest first (1 = first)."
 _MDD_JCT_X_CCBHC_M_CDF_DENOMINATOR_ENCOUNTERS,CDF Encounter Sequence In Measurement Year DESC,"Order of this encounter among the client's CDF encounters in the measurement year, latest first (1 = last)."
 _MDD_JCT_X_CCBHC_M_CDF_DENOMINATOR_ENCOUNTERS,CDF Encounter Sequence In Measurement Year By Population ASC,"Order of this encounter among the client's encounters in the same measurement year and CDF population (CDF-CH or CDF-AD), earliest first."
@@ -13144,7 +13144,7 @@ _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,Client ID,Unique ID of the Client.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,User ID,Unique ID of the User (staff member) who provided the service.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,Program ID,Unique ID of the Program the service was delivered under.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,Service Type,The agency's service type (visit type) for the encounter.
-_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,Service Procedure Code,Procedure code on the encounter; on the CDF qualifying list (plan item 6.1).
+_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,Service Procedure Code,Procedure code on the encounter; on the CDF qualifying list.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,CCBHC Period ID FA0,Unique ID of the CCBHC period (month) the encounter falls in.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,CCBHC Period Measurement Year,CCBHC measurement year the encounter falls in.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,CCBHC Period Start Date,First day of the CCBHC period (month) of the encounter.
@@ -13158,7 +13158,7 @@ _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,Period ID Client ID,"Unique ID of t
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,CDF Age At Encounter,Client's age in whole years on the encounter.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,CDF Age Group At Encounter,Age band on the encounter: '12-17' or '18+'.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,CDF Measure Population,"'CDF-CH' (ages 12 to 17) or 'CDF-AD' (18 and older), by age on the encounter."
-_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,Insurance Medicaid Only vs Other (At Encounter Date),"Payer on the encounter date, 'Medicaid Only' or 'Other'. Older field kept for the CDF dashboard; use Payer Stratification for SAMHSA reporting (plan item 2.4)."
+_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,Insurance Medicaid Only vs Other (At Encounter Date),"Payer on the encounter date, 'Medicaid Only' or 'Other'. Older field kept for the CDF dashboard; use Payer Stratification for SAMHSA reporting."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,CDF Encounter Sequence In Measurement Year ASC,"Order of the encounter among the client's CDF encounters in the measurement year, earliest first."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,CDF Encounter Sequence In Measurement Year DESC,"Order of the encounter among the client's CDF encounters in the measurement year, latest first."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,CDF Encounter Sequence In Measurement Year By Population ASC,"Order of the encounter within the client's year and CDF population, earliest first."
@@ -13172,12 +13172,12 @@ _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,DST Service Link,Link that opens th
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,DST Service CCBHC Period Measurement Year,"Measurement year of the screening's service, which can differ from the encounter's when the 14-day window crosses a year boundary."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,DST Service CCBHC Period ID FA0,Unique ID of the CCBHC period (month) of the screening's service.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,DST Client Age At Screening,Client's age in whole years on the screening's service.
-_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,DST CDF Denominator Eligible,"1 when the screening counts for CDF (PHQ-9 at any age, PHQ-A under 18, plan item 6.4). Always 1 on matched rows, since only such screenings are matched; blank when no screening matched."
+_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,DST CDF Denominator Eligible,"1 when the screening counts for CDF (PHQ-9 at any age, PHQ-A under 18). Always 1 on matched rows, since only such screenings are matched; blank when no screening matched."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,DST CDF Score Result,"'Positive' for a score of 10 or more, otherwise 'Negative'; blank when no screening matched."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,DST CDF Follow-Up Requirement,Whether the screening needs a follow-up plan: 'CDF Positive - Follow-Up Required' or 'CDF Negative - Follow-Up Not Required'.
-_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,DST Duplicate QA,"Review label from the PHQ dataset saying how duplicate PHQ records on the screening's service were resolved (plan items 6.5, 6.7, 6.8)."
+_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,DST Duplicate QA,Review label from the PHQ dataset saying how duplicate PHQ records on the screening's service were resolved.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,CDF DST Days Before Encounter,"Calendar days from the screening date to the encounter date, 0 to 14 (0 means the same day)."
-_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,CDF Follow-Up On Encounter Date,"1 when the agency's follow-up list has a follow-up plan for this client, of the same PHQ tool as the matched screening, on a service dated the same day as the encounter; otherwise 0. The measure wants the follow-up on the encounter date even when the screening was earlier in the window (plan item 6.8)."
+_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,CDF Follow-Up On Encounter Date,"1 when the agency's follow-up list has a follow-up plan for this client, of the same PHQ tool as the matched screening, on a service dated the same day as the encounter; otherwise 0. The measure wants the follow-up on the encounter date even when the screening was earlier in the window."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,CDF Follow-Up Service ID,"Unique ID of the service holding the follow-up plan found on the encounter date; when several exist, the earliest that day (then lowest service ID)."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,CDF Follow-Up Service Start,Date and time of the follow-up plan's service.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_MATCHES,CDF Follow-Up Service Link,Link that opens the follow-up plan's service in the agency's EHR.
@@ -13194,7 +13194,7 @@ _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,Client ID,Unique ID of the Client.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,User ID,Unique ID of the User (staff member) who provided the service.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,Program ID,Unique ID of the Program the service was delivered under.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,Service Type,The agency's service type (visit type) for the encounter.
-_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,Service Procedure Code,Procedure code on the encounter; on the CDF qualifying list (plan item 6.1).
+_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,Service Procedure Code,Procedure code on the encounter; on the CDF qualifying list.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,CCBHC Period ID FA0,Unique ID of the CCBHC period (month) the encounter falls in.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,CCBHC Period Measurement Year,CCBHC measurement year the encounter falls in.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,CCBHC Period Start Date,First day of the CCBHC period (month) of the encounter.
@@ -13208,7 +13208,7 @@ _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,Period ID Client ID,"Unique ID of 
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,CDF Age At Encounter,Client's age in whole years on the encounter.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,CDF Age Group At Encounter,Age band on the encounter: '12-17' or '18+'.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,CDF Measure Population,"'CDF-CH' (ages 12 to 17) or 'CDF-AD' (18 and older), by age on the encounter."
-_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,Insurance Medicaid Only vs Other (At Encounter Date),"Payer on the encounter date, 'Medicaid Only' or 'Other'. Older field kept for the CDF dashboard; use Payer Stratification for SAMHSA reporting (plan item 2.4)."
+_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,Insurance Medicaid Only vs Other (At Encounter Date),"Payer on the encounter date, 'Medicaid Only' or 'Other'. Older field kept for the CDF dashboard; use Payer Stratification for SAMHSA reporting."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,CDF Encounter Sequence In Measurement Year ASC,"Order of the encounter among the client's CDF encounters in the measurement year, earliest first."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,CDF Encounter Sequence In Measurement Year DESC,"Order of the encounter among the client's CDF encounters in the measurement year, latest first."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,CDF Encounter Sequence In Measurement Year By Population ASC,"Order of the encounter within the client's year and CDF population, earliest first."
@@ -13222,10 +13222,10 @@ _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,DST Service Link,Link that opens t
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,DST Service CCBHC Period Measurement Year,Measurement year of the screening's service.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,DST Service CCBHC Period ID FA0,Unique ID of the CCBHC period (month) of the screening's service.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,DST Client Age At Screening,Client's age in whole years on the screening's service.
-_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,DST CDF Denominator Eligible,"1 when the retained screening counts for CDF (always 1 when a screening was retained, plan item 6.4); blank when none."
+_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,DST CDF Denominator Eligible,1 when the retained screening counts for CDF (always 1 when a screening was retained); blank when none.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,DST CDF Score Result,"'Positive' for a score of 10 or more, otherwise 'Negative'; blank when no screening."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,DST CDF Follow-Up Requirement,Whether the screening needs a follow-up plan.
-_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,DST Duplicate QA,"Review label saying how duplicate PHQ records on the screening's service were resolved (plan items 6.5, 6.7, 6.8)."
+_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,DST Duplicate QA,Review label saying how duplicate PHQ records on the screening's service were resolved.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,CDF DST Days Before Encounter,"Calendar days from the screening date to the encounter date, 0 to 14."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,CDF Follow-Up On Encounter Date,1 when a follow-up plan of the same PHQ tool is documented for the client on the encounter date; otherwise 0.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_DST_RETAINED,CDF Follow-Up Service ID,"Unique ID of the service holding the follow-up plan found on the encounter date; when several exist, the earliest that day (then lowest service ID)."
@@ -13244,7 +13244,7 @@ _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,Client ID,Unique ID of the Client.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,User ID,Unique ID of the User (staff member) who provided the service.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,Program ID,Unique ID of the Program the service was delivered under.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,Service Type,The agency's service type (visit type) for the encounter.
-_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,Service Procedure Code,Procedure code on the encounter; on the CDF qualifying list (plan item 6.1).
+_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,Service Procedure Code,Procedure code on the encounter; on the CDF qualifying list.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CCBHC Period ID FA0,Unique ID of the CCBHC period (month) the encounter falls in.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CCBHC Period Measurement Year,CCBHC measurement year the encounter falls in.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CCBHC Period Start Date,First day of the CCBHC period (month) of the encounter.
@@ -13255,29 +13255,29 @@ _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,Client Ethnicity,"Client's ethnicity, use
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,Client Race,"Client's race, used to stratify CDF results."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,Measurement Year Client ID,"Unique ID of the client in the measurement year, written as client ID, hyphen, year."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,Period ID Client ID,"Unique ID of the client in the CCBHC period (month) of the service end date, written as client ID, hyphen, period ID."
-_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CDF Age At Encounter,"Client's age in whole years on the encounter, which decides CDF-CH or CDF-AD (plan item 6.8)."
+_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CDF Age At Encounter,"Client's age in whole years on the encounter, which decides CDF-CH or CDF-AD."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CDF Age Group At Encounter,Age band on the encounter: '12-17' or '18+'.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CDF Measure Population,"'CDF-CH' (ages 12 to 17) or 'CDF-AD' (18 and older), by age on the encounter."
-_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,Insurance Medicaid Only vs Other (At Encounter Date),"Payer on the encounter date, 'Medicaid Only' or 'Other' (CHIP counts as Other here). Kept only because the CDF dashboard still imports it; use Payer Stratification for SAMHSA reporting (plan item 2.4)."
+_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,Insurance Medicaid Only vs Other (At Encounter Date),"Payer on the encounter date, 'Medicaid Only' or 'Other' (CHIP counts as Other here). Kept only because the CDF dashboard still imports it; use Payer Stratification for SAMHSA reporting."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CDF Encounter Sequence In Measurement Year ASC,"Order of the encounter among the client's CDF encounters in the measurement year, earliest first."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CDF Encounter Sequence In Measurement Year DESC,"Order of the encounter among the client's CDF encounters in the measurement year, latest first."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CDF Encounter Sequence In Measurement Year By Population ASC,"Order of the encounter within the client's year and CDF population, earliest first."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CDF Encounter Sequence In Measurement Year By Population DESC,"Order of the encounter within the client's year and CDF population, latest first."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,DST Service ID,Unique ID of the service on which the PHQ screening was recorded.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,DST ID,"Unique ID of the retained screening: the service ID joined to the tool name kept for that service, for example 12345-PHQ-9."
-_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,DST Assessment Type,"PHQ tool of the retained screening: PHQ-9, or PHQ-A for a client under 18 (plan item 6.4)."
+_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,DST Assessment Type,"PHQ tool of the retained screening: PHQ-9, or PHQ-A for a client under 18."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,DST Score,PHQ total score of the retained screening.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,DST Service Start,Date and time of the retained screening's service.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,DST Service Link,Link that opens the screening's service in the agency's EHR.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,DST Service CCBHC Period Measurement Year,Measurement year of the screening's service.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,DST Service CCBHC Period ID FA0,Unique ID of the CCBHC period (month) of the screening's service.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,DST Client Age At Screening,Client's age in whole years on the screening's service.
-_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,DST CDF Denominator Eligible,"1 when the retained screening counts for CDF (always 1 when a screening was retained, plan item 6.4); blank when none."
+_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,DST CDF Denominator Eligible,1 when the retained screening counts for CDF (always 1 when a screening was retained); blank when none.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,DST CDF Score Result,"'Positive' for a score of 10 or more, otherwise 'Negative'; blank when no screening."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,DST CDF Follow-Up Requirement,Whether the screening needs a follow-up plan: 'CDF Positive - Follow-Up Required' or 'CDF Negative - Follow-Up Not Required'.
-_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,DST Duplicate QA,"Review label saying how duplicate PHQ records on the screening's service were resolved (plan items 6.5, 6.7, 6.8)."
+_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,DST Duplicate QA,Review label saying how duplicate PHQ records on the screening's service were resolved.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CDF DST Days Before Encounter,"Calendar days from the screening date to the encounter date, 0 to 14."
-_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CDF Follow-Up On Encounter Date,1 when a follow-up plan of the same PHQ tool as the screening is documented for the client on the encounter date; otherwise 0 (plan item 6.8).
+_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CDF Follow-Up On Encounter Date,1 when a follow-up plan of the same PHQ tool as the screening is documented for the client on the encounter date; otherwise 0.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CDF Follow-Up Service ID,"Unique ID of the service holding the follow-up plan found on the encounter date; when several exist, the earliest that day (then lowest service ID)."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CDF Follow-Up Service Start,Date and time of the follow-up plan's service.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CDF Follow-Up Service Link,Link that opens the follow-up plan's service in the agency's EHR.
@@ -13285,12 +13285,12 @@ _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CDF Follow-Up Question,Form question that
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CDF Follow-Up Answer,Answer recorded for the follow-up plan question.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CDF Follow-Up Assessment Type,PHQ tool the follow-up plan belongs to.
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CDF Encounter DST Compliance Status,"Preliminary compliance status from the match step, before exclusions and exceptions. For the final outcome use CDF Encounter Final Status."
-_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CDF Bipolar Dx Prior to Encounter,"1 when the agency's CDF bipolar diagnosis list has any diagnosis for this client starting before the encounter date; such encounters are excluded (errata Appendices A and B, 'never had a diagnosis of bipolar disorder prior to the qualifying encounter', plan item 6.8). Otherwise 0."
-_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CDF Documentation Exception Applies,"1 when the encounter would otherwise fail (no screening in the window, or a positive screen without follow-up on the encounter date) and the agency's exception form list has an entry for the client on either the encounter's service or the retained screening's service. Exceptions are refusal, urgent or emergent situation, or cognitive, functional or motivational limitation (plan item 6.8). Otherwise 0."
-_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,Payer First Visit Date,"Date of the client's first CCBHC eligible service in the measurement year, the day payer is read for the whole year (plan item 2.4)."
+_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CDF Bipolar Dx Prior to Encounter,"1 when the agency's CDF bipolar diagnosis list has any diagnosis for this client starting before the encounter date; such encounters are excluded (errata Appendices A and B, 'never had a diagnosis of bipolar disorder prior to the qualifying encounter'). Otherwise 0."
+_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CDF Documentation Exception Applies,"1 when the encounter would otherwise fail (no screening in the window, or a positive screen without follow-up on the encounter date) and the agency's exception form list has an entry for the client on either the encounter's service or the retained screening's service. Exceptions are refusal, urgent or emergent situation, or cognitive, functional or motivational limitation. Otherwise 0."
+_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,Payer First Visit Date,"Date of the client's first CCBHC eligible service in the measurement year, the day payer is read for the whole year."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,Payer First Visit Source,"Where the payer read came from: 'First eligible service', or 'No first visit found' when the client has no row in the first-visit payer table."
-_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,Payer At First Visit,"Three-way payer at the first eligible service: 'Medicaid Only' (Medicaid or CHIP and nothing else), 'Medicaid/Medicare Dually Eligible', or 'Other' (plan items 2.5 and 2.11). 'Other' when no first visit is found."
-_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,Payer Stratification,"SAMHSA payer split for the measurement year: 'Medicaid Only' (Medicaid or CHIP and no other coverage at the first eligible service) or 'Other', which includes dually eligible clients (plan items 2.4 and 2.11). Use this for SAMHSA reporting. 'Other' when no first visit is found."
+_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,Payer At First Visit,"Three-way payer at the first eligible service: 'Medicaid Only' (Medicaid or CHIP and nothing else), 'Medicaid/Medicare Dually Eligible', or 'Other'. 'Other' when no first visit is found."
+_MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,Payer Stratification,"SAMHSA payer split for the measurement year: 'Medicaid Only' (Medicaid or CHIP and no other coverage at the first eligible service) or 'Other', which includes dually eligible clients. Use this for SAMHSA reporting. 'Other' when no first visit is found."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CDF Encounter In Denominator,"1 when the encounter counts in the CDF denominator: 0 when the bipolar exclusion or a documentation exception applies, otherwise 1."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CDF Encounter In Numerator,"1 when the encounter meets CDF: a negative screen, or a positive screen with a follow-up plan on the encounter date. 0 when there is no screening in the window or a positive screen has no follow-up. Blank when the encounter is excluded or takes an exception."
 _MDD_JCT_X_CCBHC_M_CDF_ENCOUNTER_FINAL,CDF Encounter Final Status,"Final outcome label for the encounter: 'Excluded: Bipolar Dx Prior to Encounter', 'Excluded: Documentation-Based Exception', 'Not Compliant: No Valid Screening In 14-Day Window', 'Compliant: Negative Screen', 'Compliant: Negative Screen (Follow-Up Also Present)', 'Compliant: Positive Screen With Follow-Up', or 'Not Compliant: Positive Screen Without Follow-Up On Encounter Date'."
@@ -13311,17 +13311,17 @@ _MDD_JCT_X_CCBHC_M_CDF_MONTHLY,CDF Period Client Population ID,"Unique ID of the
 _MDD_JCT_X_CCBHC_M_CDF_MONTHLY,CDF Client Year Population ID,"Unique ID of the client, measurement year and population: client ID, year and population joined with hyphens. Repeats on every month of the year."
 _MDD_JCT_X_CCBHC_M_CDF_MONTHLY,Client Ethnicity,"Client's ethnicity, used to stratify CDF results."
 _MDD_JCT_X_CCBHC_M_CDF_MONTHLY,Client Race,"Client's race, used to stratify CDF results."
-_MDD_JCT_X_CCBHC_M_CDF_MONTHLY,Insurance Medicaid QM Stratification,Older year-level payer split from Membership. Kept only because the CDF dashboard still imports it; use Payer Stratification for SAMHSA reporting (plan item 2.4).
-_MDD_JCT_X_CCBHC_M_CDF_MONTHLY,Payer First Visit Date,"Date of the client's first CCBHC eligible service in the measurement year, the day payer is read for the whole year (plan item 2.4)."
+_MDD_JCT_X_CCBHC_M_CDF_MONTHLY,Insurance Medicaid QM Stratification,Older year-level payer split from Membership. Kept only because the CDF dashboard still imports it; use Payer Stratification for SAMHSA reporting.
+_MDD_JCT_X_CCBHC_M_CDF_MONTHLY,Payer First Visit Date,"Date of the client's first CCBHC eligible service in the measurement year, the day payer is read for the whole year."
 _MDD_JCT_X_CCBHC_M_CDF_MONTHLY,Payer First Visit Source,"Where the payer read came from: 'First eligible service', or 'No first visit found'."
-_MDD_JCT_X_CCBHC_M_CDF_MONTHLY,Payer At First Visit,"Three-way payer at the first eligible service: 'Medicaid Only', 'Medicaid/Medicare Dually Eligible' or 'Other' (plan items 2.5 and 2.11). 'Other' when no first visit is found."
-_MDD_JCT_X_CCBHC_M_CDF_MONTHLY,Payer Stratification,"SAMHSA payer split for the measurement year: 'Medicaid Only' (Medicaid or CHIP and no other coverage at the first eligible service) or 'Other', including dually eligible clients (plan items 2.4 and 2.11). Use this for SAMHSA reporting."
+_MDD_JCT_X_CCBHC_M_CDF_MONTHLY,Payer At First Visit,"Three-way payer at the first eligible service: 'Medicaid Only', 'Medicaid/Medicare Dually Eligible' or 'Other'. 'Other' when no first visit is found."
+_MDD_JCT_X_CCBHC_M_CDF_MONTHLY,Payer Stratification,"SAMHSA payer split for the measurement year: 'Medicaid Only' (Medicaid or CHIP and no other coverage at the first eligible service) or 'Other', including dually eligible clients. Use this for SAMHSA reporting."
 _MDD_JCT_X_CCBHC_M_CDF_MONTHLY,First Denominator Encounter Service ID,Unique ID of the client's first encounter of the measurement year in this population that is in the CDF denominator.
 _MDD_JCT_X_CCBHC_M_CDF_MONTHLY,First Denominator Encounter Service Start,Start date and time of the first denominator encounter.
 _MDD_JCT_X_CCBHC_M_CDF_MONTHLY,First Denominator Encounter Service Link,Link that opens the first denominator encounter in the agency's EHR.
 _MDD_JCT_X_CCBHC_M_CDF_MONTHLY,First Denominator Encounter Service Type,Service type of the first denominator encounter.
 _MDD_JCT_X_CCBHC_M_CDF_MONTHLY,First Denominator Encounter Procedure Code,Procedure code of the first denominator encounter.
-_MDD_JCT_X_CCBHC_M_CDF_MONTHLY,First Denominator Encounter Insurance Medicaid Only vs Other,"Payer on the date of the first denominator encounter, 'Medicaid Only' or 'Other' (CHIP counts as Other here). Kept only because the CDF dashboard still imports it; use Payer Stratification for SAMHSA reporting (plan item 2.4)."
+_MDD_JCT_X_CCBHC_M_CDF_MONTHLY,First Denominator Encounter Insurance Medicaid Only vs Other,"Payer on the date of the first denominator encounter, 'Medicaid Only' or 'Other' (CHIP counts as Other here). Kept only because the CDF dashboard still imports it; use Payer Stratification for SAMHSA reporting."
 _MDD_JCT_X_CCBHC_M_CDF_MONTHLY,First Denominator Encounter Age,Client's age in whole years on the first denominator encounter.
 _MDD_JCT_X_CCBHC_M_CDF_MONTHLY,First Denominator Encounter Age Group,Age band on the first denominator encounter: '12-17' or '18+'.
 _MDD_JCT_X_CCBHC_M_CDF_MONTHLY,First Numerator Encounter Service ID,Unique ID of the client's first encounter of the measurement year in this population that met CDF.
@@ -13373,8 +13373,8 @@ _MDD_JCT_X_CCBHC_M_DEPREM_SPANS_ORDERED,Measurement Span End,End of the candidat
 _MDD_JCT_X_CCBHC_M_DEPREM_SPANS_ORDERED,Index Service ID,"Unique ID of the PHQ screening service that is the candidate Index Event. The Index Event Date is the PHQ date, not the encounter date (manual p. 41, Index Event Date)."
 _MDD_JCT_X_CCBHC_M_DEPREM_SPANS_ORDERED,Qualifying Service ID,"Unique ID of a DEP-REM denominator eligible encounter on the PHQ date or up to 7 days after it, on whose date the client had an active Major Depression or Dysthymia diagnosis."
 _MDD_JCT_X_CCBHC_M_DEPREM_SPANS_ORDERED,Index Date,Date of the candidate Index Event: the date of the PHQ score greater than nine (manual p. 41).
-_MDD_JCT_X_CCBHC_M_DEPREM_SPANS_ORDERED,Window Date Start,"First day of the remission window: 4 months after the Index Date. The manual measures remission 4 to 8 months after the Index Event Date (manual pp. 41 to 42, plan item 7.8)."
-_MDD_JCT_X_CCBHC_M_DEPREM_SPANS_ORDERED,Window Date End,"Last day of the remission window: 8 months after the Index Date (manual pp. 41 to 42, plan item 7.8)."
+_MDD_JCT_X_CCBHC_M_DEPREM_SPANS_ORDERED,Window Date Start,First day of the remission window: 4 months after the Index Date. The manual measures remission 4 to 8 months after the Index Event Date (manual pp. 41 to 42).
+_MDD_JCT_X_CCBHC_M_DEPREM_SPANS_ORDERED,Window Date End,Last day of the remission window: 8 months after the Index Date (manual pp. 41 to 42).
 _MDD_JCT_X_CCBHC_M_DEPREM_SPANS_ORDERED,Index Date CCBHC Period Measurement Year,Measurement year that the Index Date falls in.
 _MDD_JCT_X_CCBHC_M_DEPREM_SPANS_ORDERED,Index Date CCBHC Period ID FA0,Unique ID of the CCBHC period (month) that the Index Date falls in.
 _MDD_JCT_X_CCBHC_M_DEPREM_SPANS_ORDERED,Span Row,"Order of this candidate among all of the client's candidates, earliest first."
@@ -13383,9 +13383,9 @@ _MDD_JCT_X_CCBHC_M_DEPREM_INDEX_DATES,Measurement Span Start,Start of the index'
 _MDD_JCT_X_CCBHC_M_DEPREM_INDEX_DATES,Measurement Span End,End of the index's measurement span: 8 months after the Index Date. Same as Window Date End.
 _MDD_JCT_X_CCBHC_M_DEPREM_INDEX_DATES,Index Service ID,"Unique ID of the PHQ screening service that is the candidate Index Event. The Index Event Date is the PHQ date, not the encounter date (manual p. 41, Index Event Date)."
 _MDD_JCT_X_CCBHC_M_DEPREM_INDEX_DATES,Qualifying Service ID,"Unique ID of a DEP-REM denominator eligible encounter on the PHQ date or up to 7 days after it, on whose date the client had an active Major Depression or Dysthymia diagnosis."
-_MDD_JCT_X_CCBHC_M_DEPREM_INDEX_DATES,Index Date,"Index Event Date: the date of the first PHQ over nine in the measurement year that meets the measure's conditions (manual p. 41, Index Event Date; plan item 7.3)."
-_MDD_JCT_X_CCBHC_M_DEPREM_INDEX_DATES,Window Date Start,"First day of the remission window: 4 months after the Index Date (manual pp. 41 to 42, plan item 7.8)."
-_MDD_JCT_X_CCBHC_M_DEPREM_INDEX_DATES,Window Date End,"Last day of the remission window: 8 months after the Index Date (manual pp. 41 to 42, plan item 7.8)."
+_MDD_JCT_X_CCBHC_M_DEPREM_INDEX_DATES,Index Date,"Index Event Date: the date of the first PHQ over nine in the measurement year that meets the measure's conditions (manual p. 41, Index Event Date)."
+_MDD_JCT_X_CCBHC_M_DEPREM_INDEX_DATES,Window Date Start,First day of the remission window: 4 months after the Index Date (manual pp. 41 to 42).
+_MDD_JCT_X_CCBHC_M_DEPREM_INDEX_DATES,Window Date End,Last day of the remission window: 8 months after the Index Date (manual pp. 41 to 42).
 _MDD_JCT_X_CCBHC_M_DEPREM_INDEX_DATES,Window Date Start CCBHC Period ID FA0,Unique ID of the CCBHC period (month) that the Window Date Start falls in.
 _MDD_JCT_X_CCBHC_M_DEPREM_INDEX_DATES,Window Date End CCBHC Period ID FA0,Unique ID of the CCBHC period (month) that the Window Date End falls in.
 _MDD_JCT_X_CCBHC_M_DEPREM_INDEX_DATES,Measurement Span Visualization Horizon,The last CCBHC period ID through which this index is shown on the rolling DEP-REM dashboard: the last period of the index's measurement year plus 8 periods (months).
@@ -13423,7 +13423,7 @@ _MDD_JCT_X_CCBHC_M_DEPREM_MEMBERSHIP,Index Membership Period Start Date,First da
 _MDD_JCT_X_CCBHC_M_DEPREM_MEMBERSHIP,Index Membership Period End Date,Last day of the chosen membership period.
 _MDD_JCT_X_CCBHC_M_DEPREM_MEMBERSHIP,Measurement Year Client ID,"Unique ID of the client in the measurement year, written as client ID, hyphen, year."
 _MDD_JCT_X_CCBHC_M_DEPREM_MEMBERSHIP,Period ID Client ID,"Unique ID of the client in the CCBHC period (month) of the service end date, written as client ID, hyphen, period ID."
-_MDD_JCT_X_CCBHC_M_DEPREM_MEMBERSHIP,Insurance Medicaid QM Stratification,"Older payer grouping from the membership table, based on any Medicaid coverage in the measurement year, so dually eligible clients fall in Medicaid. Kept only because the DEP-REM dashboard still imports it; use Payer Stratification for SAMHSA reporting (plan section 2)."
+_MDD_JCT_X_CCBHC_M_DEPREM_MEMBERSHIP,Insurance Medicaid QM Stratification,"Older payer grouping from the membership table, based on any Medicaid coverage in the measurement year, so dually eligible clients fall in Medicaid. Kept only because the DEP-REM dashboard still imports it; use Payer Stratification for SAMHSA reporting."
 _MDD_JCT_X_CCBHC_M_DEPREM_MEMBERSHIP,Client Race,"The client's race, for stratification."
 _MDD_JCT_X_CCBHC_M_DEPREM_MEMBERSHIP,Client Ethnicity,"The client's ethnicity, for stratification."
 _MDD_JCT_X_CCBHC_M_DEPREM_MEMBERSHIP,Membership Match Type,'Exact Index Period' when the client was a member in the index month; 'Same Measurement Year' when membership was found only in another month of the index measurement year.
@@ -13458,7 +13458,7 @@ _MDD_JCT_X_CCBHC_M_DEPREM_MEMBERSHIP,In Numerator,"The Client ID when the final 
 _MDD_JCT_X_CCBHC_M_DEPREM_MEMBERSHIP,Payer First Visit Date,"Date of the client's first CCBHC eligible service in the index measurement year, the day the payer is read for the whole year (manual p. 18)."
 _MDD_JCT_X_CCBHC_M_DEPREM_MEMBERSHIP,Payer First Visit Source,"Where the payer read date came from: 'First eligible service', or 'No first visit found' when the client has no first-visit record for the year."
 _MDD_JCT_X_CCBHC_M_DEPREM_MEMBERSHIP,Payer At First Visit,"Three-way payer on the first visit date: 'Medicaid Only' (Medicaid or CHIP and nothing else), 'Medicaid/Medicare Dually Eligible', or 'Other'. 'Other' when no first visit is found."
-_MDD_JCT_X_CCBHC_M_DEPREM_MEMBERSHIP,Payer Stratification,"SAMHSA payer stratum for the index measurement year: 'Medicaid Only' (Medicaid or CHIP and no other coverage on the first visit date) or 'Other', which includes dually eligible clients (manual p. 18; CHIP counts as Medicaid, plan item 2.11). 'Other' when no first visit is found. Use this for reporting."
+_MDD_JCT_X_CCBHC_M_DEPREM_MEMBERSHIP,Payer Stratification,"SAMHSA payer stratum for the index measurement year: 'Medicaid Only' (Medicaid or CHIP and no other coverage on the first visit date) or 'Other', which includes dually eligible clients (manual p. 18; CHIP counts as Medicaid). 'Other' when no first visit is found. Use this for reporting."
 _MDD_JCT_X_CCBHC_M_DEPREM_SCREENING_DETAILS,Client ID,Unique ID of the Client.
 _MDD_JCT_X_CCBHC_M_DEPREM_SCREENING_DETAILS,Index Service ID,"Unique ID of the PHQ screening service that is the candidate Index Event. The Index Event Date is the PHQ date, not the encounter date (manual p. 41, Index Event Date)."
 _MDD_JCT_X_CCBHC_M_DEPREM_SCREENING_DETAILS,Qualifying Service ID,"Unique ID of a DEP-REM denominator eligible encounter on the PHQ date or up to 7 days after it, on whose date the client had an active Major Depression or Dysthymia diagnosis."
@@ -13478,7 +13478,7 @@ _MDD_JCT_X_CCBHC_M_DEPREM_SCREENING_DETAILS,Index Screening Service Start,Date a
 _MDD_JCT_X_CCBHC_M_DEPREM_SCREENING_DETAILS,Index Screening Service Link,Link to the index PHQ service in the EHR.
 _MDD_JCT_X_CCBHC_M_DEPREM_SCREENING_DETAILS,Index Screening Assessment Type,"Tool of the index PHQ as documented, for example 'PHQ-9' or 'PHQ-A'."
 _MDD_JCT_X_CCBHC_M_DEPREM_SCREENING_DETAILS,Index Screening Score,Score of the index PHQ (always greater than nine).
-_MDD_JCT_X_CCBHC_M_DEPREM_SCREENING_DETAILS,Index Screening Client Age,"Client's age at the index PHQ; at least 12 (manual p. 43 Step 2, plan item 7.7)."
+_MDD_JCT_X_CCBHC_M_DEPREM_SCREENING_DETAILS,Index Screening Client Age,Client's age at the index PHQ; at least 12 (manual p. 43 Step 2).
 _MDD_JCT_X_CCBHC_M_DEPREM_SCREENING_DETAILS,Related Screening Service ID,Unique ID of the related PHQ screening service on this row: the index PHQ itself or a PHQ dated in the remission window.
 _MDD_JCT_X_CCBHC_M_DEPREM_SCREENING_DETAILS,Related Screening Service Start,Date and time of the related PHQ.
 _MDD_JCT_X_CCBHC_M_DEPREM_SCREENING_DETAILS,Related Screening Service Link,Link to the related PHQ service in the EHR.
@@ -13517,7 +13517,7 @@ _MDD_JCT_X_CCBHC_M_ASC_SCREENING_EVENTS,Screening Tool Valid ASC,"1 when the scr
 _MDD_JCT_X_CCBHC_M_ASC_SCREENING_EVENTS,ASC Screening Result,"Result of the screen: 'Positive Alcohol Screen', 'Negative Alcohol Screen' or 'Invalid / QA Review' (unknown tool or no numeric score). AUDIT: 8 or higher is positive. AUDIT-C: 4 or higher for M or Male, 3 or higher for F or Female, 4 or higher when sex is blank or any other value. Single Question: 1 or higher is positive."
 _MDD_JCT_X_CCBHC_M_ASC_SCREENING_EVENTS,ASC Screening Positive / Unhealthy,"1 when the screen shows unhealthy alcohol use (positive screen), otherwise 0. Same cut-offs as ASC Screening Result."
 _MDD_JCT_X_CCBHC_M_ASC_SCREENING_EVENTS,Brief Counseling Required,"1 when the screen is positive and brief counseling is therefore expected, otherwise 0."
-_MDD_JCT_X_CCBHC_M_ASC_SCREENING_EVENTS,Brief Counseling Documented Same Encounter,"1 when brief counseling was recorded for this client on the screening service itself or on another service the same day, otherwise 0. Same-day matching is a deliberate choice (plan item 5.6; 2024 manual FAQ p. 59 says counseling should happen at the same encounter)."
+_MDD_JCT_X_CCBHC_M_ASC_SCREENING_EVENTS,Brief Counseling Documented Same Encounter,"1 when brief counseling was recorded for this client on the screening service itself or on another service the same day, otherwise 0. Same-day matching is a deliberate choice (2024 manual FAQ p. 59 says counseling should happen at the same encounter)."
 _MDD_JCT_X_CCBHC_M_ASC_SCREENING_EVENTS,Brief Counseling Match Type,How the brief counseling was matched to the screen: 'Same Service ID' or 'Same Date'; blank when none was found.
 _MDD_JCT_X_CCBHC_M_ASC_SCREENING_EVENTS,Brief Counseling Service ID,Unique ID of the Service on which the matched brief counseling was recorded.
 _MDD_JCT_X_CCBHC_M_ASC_SCREENING_EVENTS,Brief Counseling Service Start,Start date and time of the matched brief counseling service.
@@ -13548,7 +13548,7 @@ _MDD_JCT_X_CCBHC_M_ASC_DENOMINATOR_ENCOUNTERS,ASC Age At Encounter,Client's age 
 _MDD_JCT_X_CCBHC_M_ASC_DENOMINATOR_ENCOUNTERS,ASC Denominator Pathway,Which ASC encounter list the procedure code is on: 'Requires 1 Encounter' (one such visit makes the client eligible) or 'Requires 2 Encounters' (two are needed). A code on both lists shows as Requires 1.
 _MDD_JCT_X_CCBHC_M_ASC_DENOMINATOR_ENCOUNTERS,ASC Encounter Is Requires 1,"1 when the encounter's procedure code is on the one-visit ASC list, otherwise 0."
 _MDD_JCT_X_CCBHC_M_ASC_DENOMINATOR_ENCOUNTERS,ASC Encounter Is Requires 2,"1 when the encounter's procedure code is on the two-visit ASC list, otherwise 0. Can be 1 together with Requires 1."
-_MDD_JCT_X_CCBHC_M_ASC_DENOMINATOR_ENCOUNTERS,Insurance Medicaid Only vs Other (At Encounter Date),"Payer on the encounter date: 'Medicaid Only' when the client had Medicaid that day and no other coverage (Medicare, CHIP, VHA/TRICARE, Commercial, Uninsured, Other or Unclassified), otherwise 'Other'. Kept only because the ASC dashboard still reads it; use [Payer Stratification] on the retained client year table for SAMHSA reporting (plan items 2.4 and 13.2.4)."
+_MDD_JCT_X_CCBHC_M_ASC_DENOMINATOR_ENCOUNTERS,Insurance Medicaid Only vs Other (At Encounter Date),"Payer on the encounter date: 'Medicaid Only' when the client had Medicaid that day and no other coverage (Medicare, CHIP, VHA/TRICARE, Commercial, Uninsured, Other or Unclassified), otherwise 'Other'. Kept only because the ASC dashboard still reads it; use [Payer Stratification] on the retained client year table for SAMHSA reporting."
 _MDD_JCT_X_CCBHC_M_ASC_DENOMINATOR_ENCOUNTERS,ASC Encounter Sequence In Measurement Year ASC,"Order of this encounter among the client's ASC eligible encounters in the year, earliest first (1 = first)."
 _MDD_JCT_X_CCBHC_M_ASC_DENOMINATOR_ENCOUNTERS,ASC Encounter Sequence In Measurement Year DESC,"Order of this encounter among the client's ASC eligible encounters in the year, latest first (1 = most recent)."
 _MDD_JCT_X_CCBHC_M_ASC_DENOMINATOR_ENCOUNTERS,ASC Requires 1 Encounter Sequence ASC,"Order of this encounter among the client's one-visit-list encounters in the year, earliest first; blank when the encounter is not on that list."
@@ -13559,7 +13559,7 @@ _MDD_JCT_X_CCBHC_M_ASC_EXCLUSIONS,Client ID,Unique ID of the Client.
 _MDD_JCT_X_CCBHC_M_ASC_EXCLUSIONS,CCBHC Measurement Year,Measurement year (calendar year) the exclusion applies to.
 _MDD_JCT_X_CCBHC_M_ASC_EXCLUSIONS,CCBHC Measurement Year Start,First day of the measurement year (01/01).
 _MDD_JCT_X_CCBHC_M_ASC_EXCLUSIONS,CCBHC Measurement Year End,Last day of the measurement year (12/31).
-_MDD_JCT_X_CCBHC_M_ASC_EXCLUSIONS,Exclusion Reason,"Why the client is excluded from ASC that year. 'Hospice': a hospice period overlaps the year, with a blank start or blank end treated as open (plan items 2.15 and 5.3; 2024 manual pp. 27 and 55). 'Dementia Dx': a dementia diagnosis started on or before the year's end, even if it has since ended (plan items 2.16 and 5.4; 2024 manual p. 55). 'AUD Dx Prior to Measurement Year': an alcohol use disorder diagnosis started before the year and is still open on the client's most recent ASC eligible encounter of the year (plan item 5.5; 2024 manual pp. 55 and 59). Any other text: the agency's own documented reason (or 'Documentation Exclusion' when left blank) for a record whose dates overlap the year."
+_MDD_JCT_X_CCBHC_M_ASC_EXCLUSIONS,Exclusion Reason,"Why the client is excluded from ASC that year. 'Hospice': a hospice period overlaps the year, with a blank start or blank end treated as open (2024 manual pp. 27 and 55). 'Dementia Dx': a dementia diagnosis started on or before the year's end, even if it has since ended (2024 manual p. 55). 'AUD Dx Prior to Measurement Year': an alcohol use disorder diagnosis started before the year and is still open on the client's most recent ASC eligible encounter of the year (2024 manual pp. 55 and 59). Any other text: the agency's own documented reason (or 'Documentation Exclusion' when left blank) for a record whose dates overlap the year."
 _MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,Client ID,Unique ID of the Client.
 _MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,CCBHC Period Measurement Year,Measurement year (calendar year).
 _MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,ASC Requires 1 Encounter Count,Number of the client's encounters in the year whose code is on the one-visit ASC list.
@@ -13593,11 +13593,11 @@ _MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,ASC Age At Encounter,Client's age in
 _MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,ASC Denominator Pathway,ASC encounter list of the anchor encounter: 'Requires 1 Encounter' or 'Requires 2 Encounters'. May differ from ASC Retained Denominator Pathway.
 _MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,ASC Encounter Is Requires 1,"1 when the anchor encounter's code is on the one-visit ASC list, otherwise 0."
 _MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,ASC Encounter Is Requires 2,"1 when the anchor encounter's code is on the two-visit ASC list, otherwise 0."
-_MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,Insurance Medicaid Only vs Other (At Encounter Date),"Payer on the anchor encounter date: 'Medicaid Only' when Medicaid was the only coverage that day (CHIP counts as other coverage), otherwise 'Other'. Kept only because the ASC dashboard still reads it; use Payer Stratification for SAMHSA reporting (plan items 2.4 and 13.2.4)."
-_MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,Payer First Visit Date,"Date of the client's first CCBHC eligible service in the measurement year, where payer is read for the whole year (plan item 2.4). Blank when none was found."
+_MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,Insurance Medicaid Only vs Other (At Encounter Date),"Payer on the anchor encounter date: 'Medicaid Only' when Medicaid was the only coverage that day (CHIP counts as other coverage), otherwise 'Other'. Kept only because the ASC dashboard still reads it; use Payer Stratification for SAMHSA reporting."
+_MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,Payer First Visit Date,"Date of the client's first CCBHC eligible service in the measurement year, where payer is read for the whole year. Blank when none was found."
 _MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,Payer First Visit Source,"Where the year's payer was read: 'First eligible service', or 'No first visit found' when the first-visit payer table has no row for the client and year."
-_MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,Payer At First Visit,"Three-way payer at the first visit: 'Medicaid/Medicare Dually Eligible', 'Medicaid Only' (Medicaid or CHIP with no other coverage) or 'Other'; 'Other' when no first visit was found (plan item 2.5)."
-_MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,Payer Stratification,"SAMHSA payer group for the whole measurement year, read at the first CCBHC eligible service: 'Medicaid Only' when Medicaid or CHIP is the only coverage that day, otherwise 'Other' (dual eligibles are Other). 'Other' when no first visit was found. Use this for SAMHSA reporting (plan items 2.4 and 2.11; 2024 manual p. 18)."
+_MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,Payer At First Visit,"Three-way payer at the first visit: 'Medicaid/Medicare Dually Eligible', 'Medicaid Only' (Medicaid or CHIP with no other coverage) or 'Other'; 'Other' when no first visit was found."
+_MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,Payer Stratification,"SAMHSA payer group for the whole measurement year, read at the first CCBHC eligible service: 'Medicaid Only' when Medicaid or CHIP is the only coverage that day, otherwise 'Other' (dual eligibles are Other). 'Other' when no first visit was found. Use this for SAMHSA reporting (2024 manual p. 18)."
 _MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,ASC Exclusion Applies,"1 when the client has at least one ASC exclusion for the year (hospice, dementia, prior alcohol use disorder or a documented exclusion), otherwise 0."
 _MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,ASC Exclusion Reasons,"All of the client's ASC exclusion reasons for the year, joined with '; '. Blank when not excluded."
 _MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,ASC Retained Screen Service ID,"Unique ID of the Service of the retained screen: the most recent valid ASC screen (accepted tool and numeric score) dated within 12 months before, or on, the anchor encounter date (2024 manual p. 55). It may fall in the prior calendar year. Blank when there is none."
@@ -13617,7 +13617,7 @@ _MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,ASC Retained Screening Tool Valid AS
 _MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,ASC Retained Screening Result,"Result of the retained screen: 'Positive Alcohol Screen' or 'Negative Alcohol Screen'. AUDIT 8 or higher; AUDIT-C 4 or higher for men, 3 or higher for women, 4 or higher when sex is missing or other; Single Question 1 or higher."
 _MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,ASC Retained Screening Positive / Unhealthy,"1 when the retained screen shows unhealthy alcohol use, otherwise 0. Decides Submeasure 2 eligibility."
 _MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,ASC Retained Brief Counseling Required,"1 when the retained screen is positive and brief counseling is expected, otherwise 0."
-_MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,ASC Retained Brief Counseling Documented Same Encounter,"1 when brief counseling was recorded on the retained screen's service or on another service the same day (plan item 5.6), otherwise 0."
+_MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,ASC Retained Brief Counseling Documented Same Encounter,"1 when brief counseling was recorded on the retained screen's service or on another service the same day, otherwise 0."
 _MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,ASC Retained Brief Counseling Service ID,Unique ID of the Service on which brief counseling for the retained screen was recorded.
 _MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,ASC Retained Brief Counseling Service Start,Start date and time of that brief counseling service.
 _MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,ASC Retained Brief Counseling Service Link,Link that opens that brief counseling service in the EHR.
@@ -13626,7 +13626,7 @@ _MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,In ASC Submeasure 1 Denominator,1 wh
 _MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,In ASC Submeasure 1 Numerator,1 when the client is in the Submeasure 1 denominator and has a retained valid screen within 12 months up to the anchor encounter (2024 manual p. 55). Otherwise 0.
 _MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,ASC Submeasure 1 Status,"Submeasure 1 status for the client-year: 'Eligible, Screening Complete', 'Eligible, Screening Missing' or 'Excluded'."
 _MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,In ASC Submeasure 2 Denominator,1 when the client is in the Submeasure 2 (brief counseling) denominator: in the Submeasure 1 denominator with a positive retained screen. Otherwise 0.
-_MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,In ASC Submeasure 2 Numerator,1 when the client is in the Submeasure 2 denominator and brief counseling was recorded on the retained screen's service or the same day (plan item 5.6). Otherwise 0.
+_MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,In ASC Submeasure 2 Numerator,1 when the client is in the Submeasure 2 denominator and brief counseling was recorded on the retained screen's service or the same day. Otherwise 0.
 _MDD_JCT_X_CCBHC_M_ASC_RETAINED_CLIENT_YEAR,ASC Submeasure 2 Status,"Submeasure 2 status for the client-year: 'Positive Screen With Brief Counseling', 'Positive Screen Missing Brief Counseling', 'Negative Screen - Not In Submeasure 2 Denominator', 'No Retained ASC Screen' or 'Excluded'."
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY,Client ID,Unique ID of the Client.
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY,CCBHC Period ID FA0,Unique ID of the CCBHC Period (month) of this row.
@@ -13640,11 +13640,11 @@ _MDD_JCT_X_CCBHC_M_ASC_MONTHLY,Period ID Client ID,"Unique ID of the client in t
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY,Client Race,Client's race from the CCBHC client list.
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY,Client Ethnicity,Client's ethnicity from the CCBHC client list.
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY,Client Sex,Client's sex from the CCBHC client list.
-_MDD_JCT_X_CCBHC_M_ASC_MONTHLY,Insurance Medicaid Only vs Other (At Encounter Date),"Payer on the anchor encounter date: 'Medicaid Only' when Medicaid was the only coverage that day (CHIP counts as other), otherwise 'Other'. Kept only because the ASC dashboard still reads it; use Payer Stratification for SAMHSA reporting (plan items 2.4 and 13.2.4)."
-_MDD_JCT_X_CCBHC_M_ASC_MONTHLY,Payer First Visit Date,"Date of the client's first CCBHC eligible service in the measurement year, where payer is read for the whole year (plan item 2.4)."
+_MDD_JCT_X_CCBHC_M_ASC_MONTHLY,Insurance Medicaid Only vs Other (At Encounter Date),"Payer on the anchor encounter date: 'Medicaid Only' when Medicaid was the only coverage that day (CHIP counts as other), otherwise 'Other'. Kept only because the ASC dashboard still reads it; use Payer Stratification for SAMHSA reporting."
+_MDD_JCT_X_CCBHC_M_ASC_MONTHLY,Payer First Visit Date,"Date of the client's first CCBHC eligible service in the measurement year, where payer is read for the whole year."
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY,Payer First Visit Source,Where the year's payer was read: 'First eligible service' or 'No first visit found'.
-_MDD_JCT_X_CCBHC_M_ASC_MONTHLY,Payer At First Visit,"Three-way payer at the first visit: 'Medicaid/Medicare Dually Eligible', 'Medicaid Only' or 'Other' (plan item 2.5)."
-_MDD_JCT_X_CCBHC_M_ASC_MONTHLY,Payer Stratification,"SAMHSA payer group for the whole measurement year, read at the first CCBHC eligible service: 'Medicaid Only' (Medicaid or CHIP as the only coverage) or 'Other'. Use this for SAMHSA reporting (plan items 2.4 and 2.11; 2024 manual p. 18)."
+_MDD_JCT_X_CCBHC_M_ASC_MONTHLY,Payer At First Visit,"Three-way payer at the first visit: 'Medicaid/Medicare Dually Eligible', 'Medicaid Only' or 'Other'."
+_MDD_JCT_X_CCBHC_M_ASC_MONTHLY,Payer Stratification,"SAMHSA payer group for the whole measurement year, read at the first CCBHC eligible service: 'Medicaid Only' (Medicaid or CHIP as the only coverage) or 'Other'. Use this for SAMHSA reporting (2024 manual p. 18)."
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY,ASC Retained Denominator Pathway,Which visit rule made the client eligible for the year: 'Requires 1 Encounter' or 'Requires 2 Encounters'.
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY,ASC First Eligible Period ID FA0,Unique ID of the CCBHC Period (month) in which the client first became ASC eligible in the year; the first month in this table for the client.
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY,ASC First Eligible Encounter Service ID,Unique ID of the Service on which the client first became ASC eligible in the year.
@@ -13668,7 +13668,7 @@ _MDD_JCT_X_CCBHC_M_ASC_MONTHLY,ASC Retained Screening Score Numeric,Score of the
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY,ASC Retained Screening Result,Result of the retained screen: 'Positive Alcohol Screen' or 'Negative Alcohol Screen'.
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY,ASC Retained Screening Positive / Unhealthy,"1 when the retained screen shows unhealthy alcohol use, otherwise 0."
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY,ASC Retained Brief Counseling Required,"1 when the retained screen is positive and brief counseling is expected, otherwise 0."
-_MDD_JCT_X_CCBHC_M_ASC_MONTHLY,ASC Retained Brief Counseling Documented Same Encounter,"1 when brief counseling was recorded on the retained screen's service or another service the same day (plan item 5.6), otherwise 0."
+_MDD_JCT_X_CCBHC_M_ASC_MONTHLY,ASC Retained Brief Counseling Documented Same Encounter,"1 when brief counseling was recorded on the retained screen's service or another service the same day, otherwise 0."
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY,ASC Retained Brief Counseling Service ID,Unique ID of the Service on which brief counseling for the retained screen was recorded.
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY,ASC Retained Brief Counseling Service Start,Start date and time of that brief counseling service.
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY,ASC Retained Brief Counseling Service Link,Link that opens that brief counseling service in the EHR.
@@ -13690,11 +13690,11 @@ _MDD_JCT_X_CCBHC_M_ASC_MONTHLY2,Period ID Client ID,"Unique ID of the client in 
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY2,Client Race,Client's race from the CCBHC client list.
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY2,Client Ethnicity,Client's ethnicity from the CCBHC client list.
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY2,Client Sex,Client's sex from the CCBHC client list.
-_MDD_JCT_X_CCBHC_M_ASC_MONTHLY2,Insurance Medicaid Only vs Other (At Encounter Date),"Payer on the anchor encounter date: 'Medicaid Only' when Medicaid was the only coverage that day (CHIP counts as other), otherwise 'Other'. Kept only because the ASC dashboard still reads it; use Payer Stratification for SAMHSA reporting (plan items 2.4 and 13.2.4)."
-_MDD_JCT_X_CCBHC_M_ASC_MONTHLY2,Payer First Visit Date,"Date of the client's first CCBHC eligible service in the measurement year, where payer is read for the whole year (plan item 2.4)."
+_MDD_JCT_X_CCBHC_M_ASC_MONTHLY2,Insurance Medicaid Only vs Other (At Encounter Date),"Payer on the anchor encounter date: 'Medicaid Only' when Medicaid was the only coverage that day (CHIP counts as other), otherwise 'Other'. Kept only because the ASC dashboard still reads it; use Payer Stratification for SAMHSA reporting."
+_MDD_JCT_X_CCBHC_M_ASC_MONTHLY2,Payer First Visit Date,"Date of the client's first CCBHC eligible service in the measurement year, where payer is read for the whole year."
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY2,Payer First Visit Source,Where the year's payer was read: 'First eligible service' or 'No first visit found'.
-_MDD_JCT_X_CCBHC_M_ASC_MONTHLY2,Payer At First Visit,"Three-way payer at the first visit: 'Medicaid/Medicare Dually Eligible', 'Medicaid Only' or 'Other' (plan item 2.5)."
-_MDD_JCT_X_CCBHC_M_ASC_MONTHLY2,Payer Stratification,"SAMHSA payer group for the whole measurement year, read at the first CCBHC eligible service: 'Medicaid Only' (Medicaid or CHIP as the only coverage) or 'Other'. Use this for SAMHSA reporting (plan items 2.4 and 2.11; 2024 manual p. 18)."
+_MDD_JCT_X_CCBHC_M_ASC_MONTHLY2,Payer At First Visit,"Three-way payer at the first visit: 'Medicaid/Medicare Dually Eligible', 'Medicaid Only' or 'Other'."
+_MDD_JCT_X_CCBHC_M_ASC_MONTHLY2,Payer Stratification,"SAMHSA payer group for the whole measurement year, read at the first CCBHC eligible service: 'Medicaid Only' (Medicaid or CHIP as the only coverage) or 'Other'. Use this for SAMHSA reporting (2024 manual p. 18)."
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY2,ASC Retained Denominator Pathway,Which visit rule made the client eligible for the year: 'Requires 1 Encounter' or 'Requires 2 Encounters'.
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY2,ASC First Eligible Period ID FA0,Unique ID of the CCBHC Period (month) in which the client first became ASC eligible in the year; the first month in this table for the client.
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY2,ASC First Eligible Encounter Service ID,Unique ID of the Service on which the client first became ASC eligible in the year.
@@ -13718,7 +13718,7 @@ _MDD_JCT_X_CCBHC_M_ASC_MONTHLY2,ASC Retained Screening Score Numeric,Score of th
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY2,ASC Retained Screening Result,Result of the retained screen: 'Positive Alcohol Screen' or 'Negative Alcohol Screen'.
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY2,ASC Retained Screening Positive / Unhealthy,"1 when the retained screen shows unhealthy alcohol use, otherwise 0."
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY2,ASC Retained Brief Counseling Required,"1 when the retained screen is positive and brief counseling is expected, otherwise 0."
-_MDD_JCT_X_CCBHC_M_ASC_MONTHLY2,ASC Retained Brief Counseling Documented Same Encounter,"1 when brief counseling was recorded on the retained screen's service or another service the same day (plan item 5.6), otherwise 0."
+_MDD_JCT_X_CCBHC_M_ASC_MONTHLY2,ASC Retained Brief Counseling Documented Same Encounter,"1 when brief counseling was recorded on the retained screen's service or another service the same day, otherwise 0."
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY2,ASC Retained Brief Counseling Service ID,Unique ID of the Service on which brief counseling for the retained screen was recorded.
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY2,ASC Retained Brief Counseling Service Start,Start date and time of that brief counseling service.
 _MDD_JCT_X_CCBHC_M_ASC_MONTHLY2,ASC Retained Brief Counseling Service Link,Link that opens that brief counseling service in the EHR.
@@ -13734,15 +13734,15 @@ _MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,Measurement Year Client ID,"Unique ID of the
 _MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,Client Race,Client's race from the CCBHC client list.
 _MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,Client Ethnicity,Client's ethnicity from the CCBHC client list.
 _MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,Client Sex,Client's sex from the CCBHC client list.
-_MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,Insurance Medicaid Only vs Other (At Encounter Date),"Payer on the anchor encounter date: 'Medicaid Only' when Medicaid was the only coverage that day (CHIP counts as other), otherwise 'Other'. Kept only because the ASC dashboard still reads it; use Payer Stratification for SAMHSA reporting (plan items 2.4 and 13.2.4)."
-_MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,Payer First Visit Date,"Date of the client's first CCBHC eligible service in the measurement year, where payer is read for the whole year (plan item 2.4)."
+_MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,Insurance Medicaid Only vs Other (At Encounter Date),"Payer on the anchor encounter date: 'Medicaid Only' when Medicaid was the only coverage that day (CHIP counts as other), otherwise 'Other'. Kept only because the ASC dashboard still reads it; use Payer Stratification for SAMHSA reporting."
+_MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,Payer First Visit Date,"Date of the client's first CCBHC eligible service in the measurement year, where payer is read for the whole year."
 _MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,Payer First Visit Source,Where the year's payer was read: 'First eligible service' or 'No first visit found'.
-_MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,Payer At First Visit,"Three-way payer at the first visit: 'Medicaid/Medicare Dually Eligible', 'Medicaid Only' or 'Other' (plan item 2.5)."
-_MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,Payer Stratification,"SAMHSA payer group for the whole measurement year, read at the first CCBHC eligible service: 'Medicaid Only' (Medicaid or CHIP as the only coverage) or 'Other'. Use this for SAMHSA reporting (plan items 2.4 and 2.11; 2024 manual p. 18)."
+_MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,Payer At First Visit,"Three-way payer at the first visit: 'Medicaid/Medicare Dually Eligible', 'Medicaid Only' or 'Other'."
+_MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,Payer Stratification,"SAMHSA payer group for the whole measurement year, read at the first CCBHC eligible service: 'Medicaid Only' (Medicaid or CHIP as the only coverage) or 'Other'. Use this for SAMHSA reporting (2024 manual p. 18)."
 _MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,ASC Retained Denominator Pathway,Which visit rule made the client eligible for the year: 'Requires 1 Encounter' or 'Requires 2 Encounters'.
 _MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,ASC First Eligible Period ID FA0,Unique ID of the CCBHC Period (month) in which the client first became ASC eligible in the year.
 _MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,ASC First Eligible Encounter Service ID,Unique ID of the Service on which the client first became ASC eligible in the year.
-_MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,ASC First Eligible Encounter Service Start,Start date and time of the encounter on which the client first became ASC eligible. Plan item 13.3.1 proposes this as the date axis for Submeasure 2 charts.
+_MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,ASC First Eligible Encounter Service Start,Start date and time of the encounter on which the client first became ASC eligible.
 _MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,ASC First Eligible Encounter Service Link,Link that opens the first qualifying encounter in the EHR.
 _MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,ASC First Eligible Encounter Pathway,ASC encounter list of the first qualifying encounter.
 _MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,ASC Anchor Encounter Service ID,Unique ID of the Service that is the client's most recent ASC eligible encounter of the year (the anchor). The screening look-back and the alcohol use disorder exclusion are measured from it (2024 manual p. 55).
@@ -13762,14 +13762,14 @@ _MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,ASC Retained Screening Score Numeric,Score o
 _MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,ASC Retained Screening Result,Result of the retained screen: 'Positive Alcohol Screen' or 'Negative Alcohol Screen'.
 _MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,ASC Retained Screening Positive / Unhealthy,"1 when the retained screen shows unhealthy alcohol use, otherwise 0. Decides Submeasure 2 denominator membership."
 _MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,ASC Retained Brief Counseling Required,"1 when the retained screen is positive and brief counseling is expected, otherwise 0."
-_MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,ASC Retained Brief Counseling Documented Same Encounter,"1 when brief counseling was recorded on the retained screen's service or another service the same day (plan item 5.6), otherwise 0."
+_MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,ASC Retained Brief Counseling Documented Same Encounter,"1 when brief counseling was recorded on the retained screen's service or another service the same day, otherwise 0."
 _MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,ASC Retained Brief Counseling Service ID,Unique ID of the Service on which brief counseling for the retained screen was recorded.
 _MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,ASC Retained Brief Counseling Service Start,Start date and time of that brief counseling service.
 _MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,ASC Retained Brief Counseling Service Link,Link that opens that brief counseling service in the EHR.
 _MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,ASC Exclusion Applies,"1 when the client has an ASC exclusion for the year, otherwise 0. Always 0 here, because only Submeasure 1 denominator (not excluded) client-years are kept."
 _MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,ASC Exclusion Reasons,"The client's ASC exclusion reasons for the year, joined with '; '. Always blank here, because excluded client-years are not kept."
 _MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,In ASC Submeasure 2 Denominator,Client ID when the client is in the Submeasure 2 (brief counseling) denominator for the year: in the Submeasure 1 denominator with a positive retained screen. Otherwise blank. Holds the client ID (not 1) so a report can count distinct clients.
-_MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,In ASC Submeasure 2 Numerator,Client ID when the client is in the Submeasure 2 numerator: positive retained screen with brief counseling on the same service or the same day (plan item 5.6). Otherwise blank.
+_MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,In ASC Submeasure 2 Numerator,Client ID when the client is in the Submeasure 2 numerator: positive retained screen with brief counseling on the same service or the same day. Otherwise blank.
 _MDD_JCT_X_CCBHC_M_ASC_SUBMEASURE_2,ASC Submeasure 2 Status,"Submeasure 2 status for the client-year: 'Positive Screen With Brief Counseling', 'Positive Screen Missing Brief Counseling', 'Negative Screen - Not In Submeasure 2 Denominator' or 'No Retained ASC Screen'."
 _MDD_JCT_X_CCBHC_PNP_SETTINGS,ccs_summary_page_title,Dashboard label: Caseload Characteristics summary page title. Agency setting; scaffold default 'CCBHC Caseload Characteristics - Summary'.
 _MDD_JCT_X_CCBHC_PNP_SETTINGS,ccs_summary_card_1_title,"Dashboard label: Caseload Characteristics summary page, first card title. Agency setting; scaffold default 'Unique Clients'."
@@ -14544,7 +14544,7 @@ _MDD_JCT_X_CREDIBLE_MEDICAL_PROFILE_BMI,Medical Profile BMI Series Type,Series m
 _MDD_JCT_X_CREDIBLE_MEDICAL_PROFILE_BMI,Medical Profile BMI Is Percentile Curve,Boolean-like flag indicating whether the row is a percentile curve point.
 _MDD_JCT_X_CREDIBLE_NPH_ASC,EHR Assessment Result ID,The ehr assessment result id value sent in the NPH extract.
 _MDD_JCT_X_CREDIBLE_NPH_ASC,Appointment ID,The appointment id value sent in the NPH extract.
-_MDD_JCT_X_CREDIBLE_NPH_ASC,Score,Some agencies have varchars with error messages
+_MDD_JCT_X_CREDIBLE_NPH_ASC,Score,The score value sent in the NPH extract.
 _MDD_JCT_X_CREDIBLE_NPH_ASC,EHR Assessment Type Code,Event measure type used downstream.
 _MDD_JCT_X_CREDIBLE_NPH_ASC_AND_BC,Client ID,Unique ID of the Client.
 _MDD_JCT_X_CREDIBLE_NPH_ASC_AND_BC,Appointment Start,"The start of the time span, as a date or datetime value."
@@ -14749,15 +14749,15 @@ _MDD_JCT_X_CREDIBLE_NPH_INSURANCEPOLICY_INSURANCEPOLICY,JCTPayerIsMedicare,"Whet
 _MDD_JCT_X_CREDIBLE_NPH_INSURANCEPOLICY_INSURANCEPOLICY,JCTPayerIsMedicad,"Whether the agency specified that the payer, as opposed to its type, is a Medicaid payer."
 _MDD_JCT_X_CREDIBLE_NPH_INSURANCEPOLICY_INSURANCEPOLICY,JCTPayerIsSelfPay,"Whether the agency specified that the payer, as opposed to its type, is self-pay payer."
 _MDD_JCT_X_CREDIBLE_NPH_INSURANCEPOLICY_INSURANCEPOLICY,JCTPayerIsCMS,"Whether the agency specified that the payer, as opposed to its type, is CMS."
-_MDD_JCT_X_CREDIBLE_NPH_INSURANCEPOLICY_INSURANCEPOLICY,JCTPayerIsMultiSubmitter,"I *think* this indicates if the payer is actually a clearinghouse, billing service, or external health system compleing external billing for the agency."
-_MDD_JCT_X_CREDIBLE_NPH_INSURANCEPOLICY_INSURANCEPOLICY,JCTPayerGroupID,"I *think* this is for when agencies are using external billers, to organize the payers for the external clearinghouse(?)."
+_MDD_JCT_X_CREDIBLE_NPH_INSURANCEPOLICY_INSURANCEPOLICY,JCTPayerIsMultiSubmitter,"May indicate whether the payer is actually a clearinghouse, billing service, or external health system compleing external billing for the agency."
+_MDD_JCT_X_CREDIBLE_NPH_INSURANCEPOLICY_INSURANCEPOLICY,JCTPayerGroupID,"The payer's group ID. May be used when agencies have external billers, to organize the payers for the external clearinghouse."
 _MDD_JCT_X_CREDIBLE_NPH_LABORATORYORDER_LABORATORYORDER,OrderID,Unique ID of the Lab Test.
 _MDD_JCT_X_CREDIBLE_NPH_LABORATORYORDER_LABORATORYORDER,ClientID,Unique ID of the Client.
 _MDD_JCT_X_CREDIBLE_NPH_LABORATORYORDER_LABORATORYORDER,ProgramAdmissionID,Unique ID of the Enrollment.
 _MDD_JCT_X_CREDIBLE_NPH_LABORATORYORDER_LABORATORYORDER,LaboratoryCompendumID,External Lab compendium ID
 _MDD_JCT_X_CREDIBLE_NPH_LABORATORYORDER_LABORATORYORDER,LaboratoryID,Unique ID of the Lab Facility.
-_MDD_JCT_X_CREDIBLE_NPH_LABORATORYORDER_LABORATORYORDER,LaboratoryOrderTypeCode,The order type value as shaped by this module. A source SQL comment notes that the human-readable mapping of order type code values is still pending confirmation. Human-readable order-type mappings are still pending external confirmation.
-_MDD_JCT_X_CREDIBLE_NPH_LABORATORYORDER_LABORATORYORDER,LaboratoryOrderTypeCodeDisplayName,The order type value as shaped by this module. A source SQL comment notes that the human-readable mapping of order type code values is still pending confirmation. Human-readable order-type mappings are still pending external confirmation.
+_MDD_JCT_X_CREDIBLE_NPH_LABORATORYORDER_LABORATORYORDER,LaboratoryOrderTypeCode,The order type value as shaped by this module.
+_MDD_JCT_X_CREDIBLE_NPH_LABORATORYORDER_LABORATORYORDER,LaboratoryOrderTypeCodeDisplayName,The order type value as shaped by this module.
 _MDD_JCT_X_CREDIBLE_NPH_LABORATORYORDER_LABORATORYORDER,SpecimenCollectedDate,Date specimen collected
 _MDD_JCT_X_CREDIBLE_NPH_LABORATORYORDER_LABORATORYORDER,SpecimenCollectedTime,Time specimen collected
 _MDD_JCT_X_CREDIBLE_NPH_LABORATORYORDER_LABORATORYORDER,TestDescription,Human Readable: Description of the Lab Order
@@ -14870,28 +14870,28 @@ _MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,OrderID,Uniq
 _MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,PrescriptionID,Unique ID of the Order Item.
 _MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,ClientID,Unique ID of the Client.
 _MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,ProgramAdmissionID,Unique ID of the Enrollment.
-_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,DiscontinueReasonCode,Credible infoschema doesn't reveal any fields that suggest that this is stored. back end database value representing the display name
-_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,DiscontinueReasonCodeDisplayName,Credible infoschema doesn't reveal any fields that suggest that this is stored. Human Readable: Reason for medication being discontinued
-_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,DispenseQuantityUnit,"There are a variety of data that this could be, but I'm not sure if we're reporting that amount that WAS dispensed (Inpatient would have that? But not most of our KS agencies) or the amount TO dispense from the pharma."
+_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,DiscontinueReasonCode,Not found in Credible. Back end database value representing the display name
+_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,DiscontinueReasonCodeDisplayName,Not found in Credible. Human Readable: Reason for medication being discontinued
+_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,DispenseQuantityUnit,The unit of the medication quantity dispensed. Not filled in.
 _MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,DispenseQuantityUnitCode,Same as previous field
 _MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,DispenseQuantityUnitCodeSystem,Same as previous field
 _MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,DispenseQuantityUnitCodeDisplayName,Same as previous field
 _MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,DispenseQuantityValue,Same as previous field
-_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,DurationInDays,I'm sending what the Meds system in Credible would call the number of days suppy requested as part of the Rx Duration in number of days medication prescription is active
-_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,EarliestFillDate,"Not sure where I'd pull this; but, I can offer the date_created or the start_date First Date Medication  can be filled"
+_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,DurationInDays,The number of days supply requested as part of the Rx in Credible. Duration in number of days medication prescription is active
+_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,EarliestFillDate,First Date Medication can be filled
 _MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,EarliestFillTime,Same as above.
-_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,FormCode,Don't know the definition of this field. Structure of medication usually
-_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,FormCodeSystem,Don't know the definition of this field. back end database value representing the display name
-_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,FormCodeSystemName,Don't know the definition of this field. back end database value representing the system name oid
-_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,FormCodeDisplayName,"Don't know the definition of this field. Human Readable: End user friendly description of Form Pill, Injectable, Topical"
-_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,ExpirationDate,"I don't see data in Credible's Medication table(s) that would indicate the expiration of an Rx. I see end date, but not associated with Meds specifically, but a medication schedule for inpatient. Date Medication expires"
-_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,ExpirationTime,Same comment as Expiration Date Time Medication expires
+_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,FormCode,Structure of medication usually
+_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,FormCodeSystem,Back end database value representing the display name
+_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,FormCodeSystemName,Back end database value representing the system name oid
+_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,FormCodeDisplayName,"Human Readable: End user friendly description of Form Pill, Injectable, Topical"
+_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,ExpirationDate,Date Medication expires
+_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,ExpirationTime,Time Medication expires
 _MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,LotNumber,Lot number data exist in Credible only in the context of immunizations and inplantable devices Lot number if available from order
 _MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,MedicationName,Name of Medication
 _MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,NumberOfRefills,Number of Refills allowed on order
 _MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,RouteCode,"Route of medication by a prescriber, typcailly associated with medication."
-_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,RouteCodeSystem,"Guessing this is the wrong datapoint. We have [Medication... Instructions Route Per, Instructions Route Time, and Instructions Route] Route of administration"
-_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,RouteCodeSystemName,"Guessing this is the wrong datapoint. We have [Medication... Instructions Route Per, Instructions Route Time, and Instructions Route] Route of administration"
+_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,RouteCodeSystem,Route of administration
+_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,RouteCodeSystemName,Route of administration
 _MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,RouteCodeDisplayName,"Route of medication by a prescriber, typcailly associated with medication."
 _MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,StartDate,Start Date of Medication
 _MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,StartTime,The start time value sent in the NPH extract.
@@ -14900,9 +14900,9 @@ _MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,StatusCodeDi
 _MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,StrengthValueUnit,This is a best-effort parsed unit value and may not be fully accurate in all cases. The unit parsed from the strength text.
 _MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,StrengthValueUnitCode,This is a best-effort parsed unit value and may not be fully accurate in all cases. The unit parsed from the strength text.
 _MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,StrengthValue,This is a best-effort parsed strength value and may not be fully accurate in all cases. The medication strength in a cleaned-up form.
-_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,StrengthValueUnitCodeSystem,Not sure what to put here until I see the data back end database value representing the system name oid
-_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,StrengthValueUnitCodeSystemName,Not sure what to put here until I see the data Human Readable: industry standard categorization name of service if applicable
-_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,StrengthValueUnitCodeDisplayName,Not sure what to put here until I see the data Human Readable: end user friendly strength description
+_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,StrengthValueUnitCodeSystem,Back end database value representing the system name oid
+_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,StrengthValueUnitCodeSystemName,Human Readable: industry standard categorization name of service if applicable
+_MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTION,StrengthValueUnitCodeDisplayName,Human Readable: end user friendly strength description
 _MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTIONMEDICATION_VOCABULARY,ParentKey,The parent key value sent in the NPH extract.
 _MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTIONMEDICATION_VOCABULARY,CodedEntryID,The coded entry id value sent in the NPH extract.
 _MDD_JCT_X_CREDIBLE_NPH_MEDICATIONORDER_MEDICATIONORDERPRESCRIPTIONMEDICATION_VOCABULARY,Code,The code value sent in the NPH extract.
@@ -15513,7 +15513,7 @@ _MDD_JCT_X_CSS_HISTORY,Message Provider Status,"The provider's status text for t
 _MDD_JCT_X_CSS_HISTORY,Message Error Code,"Provider or Messenger error code as text, for example 21610 (replied STOP), 21614 (not a mobile), 21211 (invalid number)."
 _MDD_JCT_X_CSS_HISTORY,Message Error Message,The provider's or Messenger's error text for the attempt.
 _MDD_JCT_X_CSS_HISTORY,Message Run ID,The app run that made the attempt.
-_MDD_JCT_X_CSS_HISTORY,Message Origin,Messenger for attempts Messenger.py made; Twilio Migration for Heartland's history copied from the Twilio tables before the release.
+_MDD_JCT_X_CSS_HISTORY,Message Origin,Messenger for attempts Messenger.py made; Twilio Migration for history copied from the Twilio tables before the release.
 _MDD_JCT_X_CSS_HISTORY,Message Attempt Number,"Order of this attempt among attempts for the same invitation, oldest first."
 _MDD_JCT_X_CSS_HISTORY,Message Is Latest Attempt,"1 for the newest attempt for the invitation, otherwise 0."
 _MDD_JCT_X_CSS_HISTORY,Invitation Outcome,"Invitation-level result across all its attempts and media: Sent when Messenger's ledger burned it, otherwise Not Sent."
@@ -15727,7 +15727,7 @@ _MDD_JCT_X_HR1_COVERED_BY_MEDICAID_CUSTOM,Insurance Plan ID,Identifier of the cl
 _MDD_JCT_X_HR1_COVERED_BY_MEDICAID_CUSTOM,Payer ID,Identifier of the payer.
 _MDD_JCT_X_HR1_COVERED_BY_MEDICAID_CUSTOM,Insurance Plan Start Date,Date the Medicaid coverage began.
 _MDD_JCT_X_HR1_COVERED_BY_MEDICAID_CUSTOM,Insurance Plan End Date,Date the Medicaid coverage ended; blank while open.
-_MDD_JCT_X_HR1_COVERED_BY_MEDICAID_CUSTOM,Policy Number,Policy or case number of the Medicaid coverage (Berks: DHS case number).
+_MDD_JCT_X_HR1_COVERED_BY_MEDICAID_CUSTOM,Policy Number,Policy or case number of the Medicaid coverage.
 _MDD_JCT_X_HR1_COVERED_BY_MEDICAID_CUSTOM,Next Renewal Date,Date the state next checks the client for the requirement.
 _MDD_JCT_X_HR1_PAYERS_CUSTOM,Payer ID,Identifier of the payer.
 _MDD_JCT_X_HR1_PAYERS_CUSTOM,Payer Name,Name of the payer.
@@ -15885,7 +15885,7 @@ _MDD_JCT_X_HR1_MEDICAID_MONTHS,Month End,Last day of the month.
 _MDD_JCT_X_HR1_MEDICAID_MONTHS,Client Month ID,Client ID and month start joined with |; one value per client month.
 _MDD_JCT_X_HR1_MEDICAID_MONTHS,Insurance Plan ID,Identifier of the client's Medicaid insurance plan.
 _MDD_JCT_X_HR1_MEDICAID_MONTHS,Payer ID,Identifier of the payer.
-_MDD_JCT_X_HR1_MEDICAID_MONTHS,Policy Number,Policy or case number of the Medicaid coverage (Berks: DHS case number).
+_MDD_JCT_X_HR1_MEDICAID_MONTHS,Policy Number,Policy or case number of the Medicaid coverage.
 _MDD_JCT_X_HR1_MEDICAID_MONTHS,Next Renewal Date,Date the state next checks the client for the requirement.
 _MDD_JCT_X_HR1_MEDICAID_MONTHS,Next Renewal Date Source,"Agency when the agency supplied the renewal date; Estimated when worked out from the plan start and the renewal cycle (every @hr1_renewal_months_before_cutover months, default 12, until a renewal lands on or after @hr1_renewal_cutover_date, default 01/01/2027, then every @hr1_renewal_months_from_cutover months, default 6)."
 _MDD_JCT_X_HR1_MEDICAID_MONTHS,In Look-Back Window,1 when the month falls in the renewal window of the client's Medicaid state ([Renewal Window Months] before the next renewal).
