@@ -72,6 +72,11 @@ there for a new data model. A model that is not on the list, a partial name, or 
 `Data Model Explorer`. `_MDD_JCT` is not on the list because, as a partial match, it shows every
 data model.
 
+`embedded.html` uses the same list for its heading and browser tab title, as
+`<display name> Data Model`, for example `Appointment Reminders Data Model` for
+`_MDD_JCT_X_REMINDERS`. A model that is not on the list is headed with its full `data_model_name`.
+The `view=links` and `view=builder` pages keep their own headings.
+
 ## Example URLs
 ```text
 ./index.html?measure=sdoh&expand=model

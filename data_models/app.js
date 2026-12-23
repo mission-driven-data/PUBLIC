@@ -6,9 +6,11 @@
     credibleLinks: "./credible_links.csv",
   };
 
-  // index.html?data_model_name=<full name> is headed "<display name> Data Model Explorer". This is
-  // the only list of display names. A model that is not here keeps the general heading. _MDD_JCT is
-  // left out on purpose: data_model_name is a partial match, so that link shows every model.
+  // index.html?data_model_name=<full name> is headed "<display name> Data Model Explorer", and
+  // embedded.html "<display name> Data Model". This is the only list of display names. A model that
+  // is not here keeps the general heading on index.html and its full name on embedded.html.
+  // _MDD_JCT is left out on purpose: on index.html data_model_name is a partial match, so that link
+  // shows every model.
   const GENERAL_HEADING = "Data Model Explorer";
   const MODEL_DISPLAY_NAMES = new Map([
     ["_MDD_JCT_ADP", "ADP"],
@@ -209,12 +211,17 @@
     };
   }
 
-  function explorerHeading() {
-    const wanted = normalize(isCcbhcPage ? CCBHC_MODEL : params.get("data_model_name"));
+  function displayNameFor(name) {
+    const wanted = normalize(name);
     for (const [modelName, displayName] of MODEL_DISPLAY_NAMES) {
-      if (normalize(modelName) === wanted) return `${displayName} ${GENERAL_HEADING}`;
+      if (normalize(modelName) === wanted) return displayName;
     }
-    return GENERAL_HEADING;
+    return "";
+  }
+
+  function explorerHeading() {
+    const displayName = displayNameFor(isCcbhcPage ? CCBHC_MODEL : params.get("data_model_name"));
+    return displayName ? `${displayName} ${GENERAL_HEADING}` : GENERAL_HEADING;
   }
 
   function setExplorerHeading() {
@@ -266,15 +273,19 @@
       (modelName && context.modelDescriptions.get(modelName)) ||
       (modelRows[0]?.data_model_description || "");
 
+    const displayName = displayNameFor(modelName);
+    const friendlyHeading = displayName ? `${displayName} Data Model` : "";
+
     if (embeddedTitle) {
-      embeddedTitle.textContent = modelName || "Select a data model";
+      embeddedTitle.textContent = friendlyHeading || modelName || "Select a data model";
     }
     if (embeddedDescription) {
       embeddedDescription.textContent =
         modelDescription ||
         "Provide a data_model_name URL parameter to show a single model's table and field documentation.";
     }
-    document.title = modelName ? `${modelName} - Embedded Data Model` : "Embedded Data Model";
+    document.title =
+      friendlyHeading || (modelName ? `${modelName} - Embedded Data Model` : "Embedded Data Model");
 
     if (!selectedModel) {
       setStatus("No data_model_name URL parameter was supplied.", true);
