@@ -12536,6 +12536,7 @@ _MDD_JCT_X_ALERTS_MESSAGES,Message Error Code,"Error code as text, on every outc
 _MDD_JCT_X_ALERTS_MESSAGES,Message Error Message,Provider error text.
 _MDD_JCT_X_ALERTS_MESSAGES,Message Run ID,Run ID of the Janet run that made the attempt.
 _MDD_JCT_X_ALERTS_MESSAGES,Message Error Code Meaning,"What the error code means, from _MDD_JCT_X_MESSENGER_ERROR_CODES. Blank for a code MDD does not explain yet; the dashboard then shows the provider's own message."
+_MDD_JCT_X_ALERTS_MESSAGES,Message Trigger ID App,"Messenger's key for the attempt as Apps/Alerts.py made it: the Alert ID, a bar, then the recipient for a single alert; a key starting DIGEST| for a digest email. The dashboard reads it to tell digests apart."
 _MDD_JCT_X_CCBHC_PROCEDURE_CODES,Procedure Code,The CPT or HCPCS procedure code. A service whose procedure code matches a flagged code here counts toward that measure's denominator.
 _MDD_JCT_X_CCBHC_PROCEDURE_CODES,Applies to SDOH,"1 when the code is an SDOH denominator encounter code: the 191 codes on manual p. 63 (PDF p. 64), Step 3, plus 14 codes from MIPS #487 2025. Nursing facility, domiciliary and home visit codes 99315 to 99350 are not flagged because no SDOH source lists them."
 _MDD_JCT_X_CCBHC_PROCEDURE_CODES,Applies to ASC,A general ASC flag carried on the code list. The extension does not use it to pick ASC encounters; it uses the two flags below instead.
