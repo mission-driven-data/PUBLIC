@@ -6,9 +6,38 @@
     credibleLinks: "./credible_links.csv",
   };
 
+  // index.html?measure=<key>: one CCBHC measure at a time. The headings come from this list,
+  // never from the URL. tableFilter is matched like table_name: anywhere in the name, any case.
+  const CCBHC_MODEL = "_MDD_JCT_X_CCBHC";
+  const CCBHC_HEADING = "CCBHC Data Model Explorer";
+  const CCBHC_HIDDEN_COLUMNS = ["data_model_name", "data_model_description"];
+  const CCBHC_MEASURES = new Map([
+    ["sdoh", { line: "SDOH: Screening for Social Drivers of Health", tableFilter: "_M_SDOH" }],
+    [
+      "iserv",
+      {
+        line: "I-SERV 1 and 2: Time to Initial Evaluation and First Clinical Service",
+        tableFilter: "ISERV",
+      },
+    ],
+    ["crisis", { line: "I-SERV 3: Time to Crisis Response", tableFilter: "_M_CRISIS" }],
+    ["asc", { line: "ASC: Alcohol Screening and Brief Counseling", tableFilter: "_M_ASC" }],
+    [
+      "cdf",
+      { line: "CDF: Screening for Clinical Depression and Follow-Up Plan", tableFilter: "_M_CDF" },
+    ],
+    ["dep-rem-6", { line: "DEP-REM-6: Depression Remission at Six Months", tableFilter: "_M_DEPREM" }],
+    ["all", { line: "All measures", tableFilter: "" }],
+  ]);
+
   const params = new URLSearchParams(window.location.search);
   const mode = detectMode();
   const view = normalize(params.get("view"));
+  const measureKey = normalize(params.get("measure"));
+  const measure = CCBHC_MEASURES.get(measureKey);
+  const isCcbhcPage =
+    mode === "explorer" &&
+    (!!measureKey || normalize(params.get("data_model_name")) === normalize(CCBHC_MODEL));
 
   const statusBanner = document.getElementById("statusBanner");
   const rowCountEl = document.getElementById("rowCount");
@@ -37,6 +66,10 @@
   init();
 
   async function init() {
+    if (isCcbhcPage) {
+      setCcbhcHeading();
+    }
+
     if (mode === "embedded" && view === "links") {
       try {
         initLinksView(await loadCsv(FILES.credibleLinks));
@@ -147,9 +180,26 @@
     };
   }
 
+  function setCcbhcHeading() {
+    const pageTitle = document.getElementById("pageTitle");
+    const pageSubhead = document.getElementById("pageSubhead");
+    document.title = CCBHC_HEADING;
+    if (pageTitle) pageTitle.textContent = CCBHC_HEADING;
+
+    // Without a known measure, a filtered page keeps its line so it does not claim to show everything.
+    let line = measure?.line;
+    if (!measureKey && !normalize(params.get("table_name")) && !normalize(params.get("field_name"))) {
+      line = CCBHC_MEASURES.get("all").line;
+    }
+    if (pageSubhead && line) pageSubhead.textContent = line;
+  }
+
   function initExplorerPage(context) {
     const filtered = applyFilters(context.rows);
-    if (!filtered.length) {
+    if (measureKey && !measure) {
+      const validValues = Array.from(CCBHC_MEASURES.keys()).join(", ");
+      setStatus(`That measure is not on the list. Use one of these: ${validValues}.`);
+    } else if (!filtered.length) {
       setStatus("No matching rows found for current URL filters.");
     } else {
       setStatus("");
@@ -731,8 +781,18 @@
   }
 
   function applyFilters(rows) {
+    if (measureKey) {
+      rows = measure
+        ? rows.filter(
+            (row) =>
+              row.data_model_name === CCBHC_MODEL &&
+              matches(row.table_name, normalize(measure.tableFilter))
+          )
+        : [];
+    }
+
     const filters = {
-      dataModelName: normalize(params.get("data_model_name")),
+      dataModelName: measureKey ? "" : normalize(params.get("data_model_name")),
       tableName: normalize(params.get("table_name")),
       fieldName: normalize(params.get("field_name")),
     };
@@ -748,7 +808,6 @@
 
   function updateVisibleColumns(table) {
     const requestedColumns = parseList(params.get("cols"));
-    if (!requestedColumns.length) return;
     const allowed = new Set([
       "data_model_name",
       "table_name",
@@ -757,8 +816,11 @@
       "table_description",
       "field_description",
     ]);
-    const wanted = new Set(requestedColumns.filter((column) => allowed.has(column)));
-    if (!wanted.size) return;
+    let wanted = new Set(requestedColumns.filter((column) => allowed.has(column)));
+    if (!wanted.size) {
+      if (!isCcbhcPage) return;
+      wanted = new Set([...allowed].filter((column) => !CCBHC_HIDDEN_COLUMNS.includes(column)));
+    }
 
     table.columns().every(function () {
       const columnName = this.settings()[0].aoColumns[this.index()].name;
@@ -771,6 +833,7 @@
     const rows = table.rows({ page: "current" }).nodes();
     let lastModel = "";
     let lastTable = "";
+    const groupColspan = table.columns(":visible").count();
 
     const modelCounts = new Map();
     const tableCounts = new Map();
@@ -792,7 +855,7 @@
         const collapsed = isCollapsedModel(model);
         $(rowNode).before(
           `<tr class="group-row model-level" data-model="${escapeAttribute(model)}">
-            <td colspan="6">
+            <td colspan="${groupColspan}">
               <button class="toggle-btn model-toggle" data-model="${escapeAttribute(model)}">${collapsed ? "▶" : "▼"} ${escapeHtml(model)}</button>
               <span class="count-chip">${modelCount} fields</span>
             </td>
@@ -807,7 +870,7 @@
         const collapsed = isCollapsedTable(tableKey) || isCollapsedModel(model);
         $(rowNode).before(
           `<tr class="group-row table-level" data-model="${escapeAttribute(model)}" data-table="${escapeAttribute(tableKey)}">
-            <td colspan="6">
+            <td colspan="${groupColspan}">
               <button class="toggle-btn table-toggle" data-model="${escapeAttribute(model)}" data-table="${escapeAttribute(tableKey)}">${collapsed ? "▶" : "▼"} ${escapeHtml(tableName)}</button>
               <span class="count-chip">${tableCount} fields</span>
             </td>
@@ -856,7 +919,8 @@
 
     copyEmbedBtn.addEventListener("click", async () => {
       const src = window.location.href;
-      const iframe = `<iframe src="${escapeAttribute(src)}" title="Data Model Explorer" width="100%" height="720" style="border:0;border-radius:12px;" loading="lazy"></iframe>`;
+      const title = isCcbhcPage ? CCBHC_HEADING : "Data Model Explorer";
+      const iframe = `<iframe src="${escapeAttribute(src)}" title="${escapeAttribute(title)}" width="100%" height="720" style="border:0;border-radius:12px;" loading="lazy"></iframe>`;
       try {
         await navigator.clipboard.writeText(iframe);
         setStatus("Embed code copied to clipboard.");

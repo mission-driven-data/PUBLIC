@@ -26,6 +26,7 @@ All files are self-contained in `data_models/`.
 - `field_name`: case-insensitive partial match
 - `cols`: comma-separated visible columns
 - `expand`: initial grouping expansion mode
+- `measure` (`index.html` only): shows one CCBHC measure's tables. See [`measure` values](#measure-values).
 - `view` (`embedded.html` only): `links` shows the Credible links list and `builder` shows the
   Credible Link Builder instead of the field table. Any other value, or none, shows the field table.
 
@@ -42,8 +43,30 @@ All files are self-contained in `data_models/`.
 - `none`: all groups collapsed
 - `model`: data models expanded, tables collapsed
 
+### `measure` values
+Case-insensitive. `measure` always reads the `_MDD_JCT_X_CCBHC` data model, so `data_model_name` is
+not needed and is ignored. `table_name` and `field_name` narrow the tables further.
+
+| `measure` | Line under the heading | Tables shown (table name contains) |
+|---|---|---|
+| `sdoh` | SDOH: Screening for Social Drivers of Health | `_M_SDOH` |
+| `iserv` | I-SERV 1 and 2: Time to Initial Evaluation and First Clinical Service | `ISERV` |
+| `crisis` | I-SERV 3: Time to Crisis Response | `_M_CRISIS` |
+| `asc` | ASC: Alcohol Screening and Brief Counseling | `_M_ASC` |
+| `cdf` | CDF: Screening for Clinical Depression and Follow-Up Plan | `_M_CDF` |
+| `dep-rem-6` | DEP-REM-6: Depression Remission at Six Months | `_M_DEPREM` |
+| `all` | All measures | every table in the model |
+
+Any other value shows no rows and a message listing the valid values. The list is `CCBHC_MEASURES`
+in `app.js`.
+
+With `measure`, or with `data_model_name=_MDD_JCT_X_CCBHC`, the page is headed
+`CCBHC Data Model Explorer` and hides `data_model_name` and `data_model_description` unless `cols`
+asks for them.
+
 ## Example URLs
 ```text
+./index.html?measure=sdoh&expand=model
 ./index.html?data_model_name=credible&table_name=patient&expand=all
 ./index.html?field_name=date&cols=data_model_name,table_name,field_name&expand=model
 ./index.html?expand=none
