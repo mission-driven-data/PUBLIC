@@ -6,10 +6,38 @@
     credibleLinks: "./credible_links.csv",
   };
 
+  // index.html?data_model_name=<full name> is headed "<display name> Data Model Explorer". This is
+  // the only list of display names. A model that is not here keeps the general heading. _MDD_JCT is
+  // left out on purpose: data_model_name is a partial match, so that link shows every model.
+  const GENERAL_HEADING = "Data Model Explorer";
+  const MODEL_DISPLAY_NAMES = new Map([
+    ["_MDD_JCT_ADP", "ADP"],
+    ["_MDD_JCT_CREDIBLE", "Credible"],
+    ["_MDD_JCT_ENTRA", "Microsoft Entra ID"],
+    ["_MDD_JCT_NEXTGEN", "NextGen"],
+    ["_MDD_JCT_PAYCOM", "Paycom"],
+    ["_MDD_JCT_QUICKMAR", "QuickMAR"],
+    ["_MDD_JCT_RIPPLING", "Rippling"],
+    ["_MDD_JCT_X_ALERTS", "Custom Alerts"],
+    ["_MDD_JCT_X_CCBHC", "CCBHC"],
+    ["_MDD_JCT_X_CREDIBLE_CCBHC_UMD", "Credible CCBHC UMD"],
+    ["_MDD_JCT_X_CREDIBLE_CLIENT_POPULATION", "Credible Client Population"],
+    ["_MDD_JCT_X_CREDIBLE_ELEOS_COMPLIANCE", "Credible Eleos Compliance"],
+    ["_MDD_JCT_X_CREDIBLE_FINANCIALS", "Credible Financials"],
+    ["_MDD_JCT_X_CREDIBLE_MEDICAL_PROFILE", "Credible Medical Profile"],
+    ["_MDD_JCT_X_CREDIBLE_NPH", "Credible NPH"],
+    ["_MDD_JCT_X_CREDIBLE_QUICKMAR", "Credible QuickMAR"],
+    ["_MDD_JCT_X_CSS", "CSS"],
+    ["_MDD_JCT_X_HR1", "HR1"],
+    ["_MDD_JCT_X_MESSENGER", "Messenger"],
+    ["_MDD_JCT_X_MYRC", "MyRC"],
+    ["_MDD_JCT_X_REMINDERS", "Appointment Reminders"],
+    ["_MDD_JCT_X_TXPLANS", "Treatment Plans"],
+  ]);
+
   // index.html?measure=<key>: one CCBHC measure at a time. The headings come from this list,
   // never from the URL. tableFilter is matched like table_name: anywhere in the name, any case.
   const CCBHC_MODEL = "_MDD_JCT_X_CCBHC";
-  const CCBHC_HEADING = "CCBHC Data Model Explorer";
   const CCBHC_HIDDEN_COLUMNS = ["data_model_name", "data_model_description"];
   const CCBHC_MEASURES = new Map([
     ["sdoh", { line: "SDOH: Screening for Social Drivers of Health", tableFilter: "_M_SDOH" }],
@@ -38,6 +66,7 @@
   const isCcbhcPage =
     mode === "explorer" &&
     (!!measureKey || normalize(params.get("data_model_name")) === normalize(CCBHC_MODEL));
+  const heading = explorerHeading();
 
   const statusBanner = document.getElementById("statusBanner");
   const rowCountEl = document.getElementById("rowCount");
@@ -66,8 +95,8 @@
   init();
 
   async function init() {
-    if (isCcbhcPage) {
-      setCcbhcHeading();
+    if (mode === "explorer") {
+      setExplorerHeading();
     }
 
     if (mode === "embedded" && view === "links") {
@@ -180,11 +209,20 @@
     };
   }
 
-  function setCcbhcHeading() {
+  function explorerHeading() {
+    const wanted = normalize(isCcbhcPage ? CCBHC_MODEL : params.get("data_model_name"));
+    for (const [modelName, displayName] of MODEL_DISPLAY_NAMES) {
+      if (normalize(modelName) === wanted) return `${displayName} ${GENERAL_HEADING}`;
+    }
+    return GENERAL_HEADING;
+  }
+
+  function setExplorerHeading() {
     const pageTitle = document.getElementById("pageTitle");
     const pageSubhead = document.getElementById("pageSubhead");
-    document.title = CCBHC_HEADING;
-    if (pageTitle) pageTitle.textContent = CCBHC_HEADING;
+    document.title = heading;
+    if (pageTitle) pageTitle.textContent = heading;
+    if (!isCcbhcPage) return;
 
     // Without a known measure, a filtered page keeps its line so it does not claim to show everything.
     let line = measure?.line;
@@ -919,8 +957,7 @@
 
     copyEmbedBtn.addEventListener("click", async () => {
       const src = window.location.href;
-      const title = isCcbhcPage ? CCBHC_HEADING : "Data Model Explorer";
-      const iframe = `<iframe src="${escapeAttribute(src)}" title="${escapeAttribute(title)}" width="100%" height="720" style="border:0;border-radius:12px;" loading="lazy"></iframe>`;
+      const iframe = `<iframe src="${escapeAttribute(src)}" title="${escapeAttribute(heading)}" width="100%" height="720" style="border:0;border-radius:12px;" loading="lazy"></iframe>`;
       try {
         await navigator.clipboard.writeText(iframe);
         setStatus("Embed code copied to clipboard.");

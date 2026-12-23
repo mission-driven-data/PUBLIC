@@ -64,6 +64,14 @@ With `measure`, or with `data_model_name=_MDD_JCT_X_CCBHC`, the page is headed
 `CCBHC Data Model Explorer` and hides `data_model_name` and `data_model_description` unless `cols`
 asks for them.
 
+### Page heading
+On `index.html`, when `data_model_name` is the full name of one data model (any case), the page is
+headed `<display name> Data Model Explorer`, for example `Credible Data Model Explorer` for
+`_MDD_JCT_CREDIBLE`. The display names are the `MODEL_DISPLAY_NAMES` list in `app.js`; add a line
+there for a new data model. A model that is not on the list, a partial name, or no name shows
+`Data Model Explorer`. `_MDD_JCT` is not on the list because, as a partial match, it shows every
+data model.
+
 ## Example URLs
 ```text
 ./index.html?measure=sdoh&expand=model
