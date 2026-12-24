@@ -58,6 +58,8 @@
       { line: "CDF: Screening for Clinical Depression and Follow-Up Plan", tableFilter: "_M_CDF" },
     ],
     ["dep-rem-6", { line: "DEP-REM-6: Depression Remission at Six Months", tableFilter: "_M_DEPREM" }],
+    // Not a quality measure, but it is shown the same way.
+    ["caseload", { line: "Caseload Characteristics", tableFilter: "_CASELOAD_CHARACTERISTICS" }],
     ["all", { line: "All measures", tableFilter: "" }],
   ]);
 

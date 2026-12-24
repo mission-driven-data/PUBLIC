@@ -56,7 +56,11 @@ not needed and is ignored. On `index.html`, `table_name` and `field_name` narrow
 | `asc` | ASC: Alcohol Screening and Brief Counseling | `_M_ASC` |
 | `cdf` | CDF: Screening for Clinical Depression and Follow-Up Plan | `_M_CDF` |
 | `dep-rem-6` | DEP-REM-6: Depression Remission at Six Months | `_M_DEPREM` |
+| `caseload` | Caseload Characteristics | `_CASELOAD_CHARACTERISTICS` |
 | `all` | All measures | every table in the model |
+
+Caseload Characteristics (`caseload`) is not a quality measure. It is on this list so its table can be
+shown and embedded the same way as the measures.
 
 Any other value shows no rows and a message listing the valid values. The list is `CCBHC_MEASURES`
 in `app.js`.
