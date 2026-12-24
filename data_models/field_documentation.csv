@@ -16169,11 +16169,11 @@ _MDD_JCT_X_REMINDERS_EHR_CLIENTS,Client Link,Link to the client record in the EH
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS,Client Status,The client's status in the EHR.
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS,Client Date of Birth Original,The date of birth exactly as the agency specifics supplied it.
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS,Client Date of Birth,The client's date of birth.
-_MDD_JCT_X_REMINDERS_EHR_CLIENTS,Client Age,The client's age in whole years as of the day the module ran.
+_MDD_JCT_X_REMINDERS_EHR_CLIENTS,Client Age,The client's age in whole years on the day the data was last built.
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS,Client Consents,Whether the client has a consent to receive texts on file: true or false.
-_MDD_JCT_X_REMINDERS_EHR_CLIENTS,Client Opt In,"Whether the client has opted in to appointment reminders: true or false. The template sets it to True when the decoded reminder preference is Text, Email, Email & Text or Text & Email. False means no reminder, and is not an error unless the preference itself is one."
+_MDD_JCT_X_REMINDERS_EHR_CLIENTS,Client Opt In,"Whether the client has opted in to appointment reminders: true or false. By default, true when the client's reminder preference is Text, Email, or both. False means the client gets no reminders; it is not an error by itself."
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS,Client Message Language ID,"Which of the three configured message languages the client gets: 1, 2 or 3."
-_MDD_JCT_X_REMINDERS_EHR_CLIENTS,Client Message Language Name,"The name of the client's message language, from the agency specifics."
+_MDD_JCT_X_REMINDERS_EHR_CLIENTS,Client Message Language Name,"The name of the client's message language, from your reminder settings."
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS,Client Phone Original,The client's phone exactly as the agency specifics supplied it.
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS,Client Phone Formatted,"The client's phone formatted for texting, or blank when it cannot be."
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS,Client Email Original,The client's email address exactly as the agency specifics supplied it.
@@ -16187,7 +16187,7 @@ _MDD_JCT_X_REMINDERS_EHR_CLIENTS,Client Filter 2 Name,Optional client filter 2 n
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS,Client Filter 2 Value,Optional client filter 2 value set by the agency.
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS,Client Filter 3 Name,Optional client filter 3 name set by the agency.
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS,Client Filter 3 Value,Optional client filter 3 value set by the agency.
-_MDD_JCT_X_REMINDERS_EHR_CLIENTS,Client Count,How many rows share this client ID in the custom client data.
+_MDD_JCT_X_REMINDERS_EHR_CLIENTS,Client Count,How many client records share this client ID. More than 1 is an error.
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS,Client Validation ID,"Valid when the client ID is a number greater than 0, else Invalid."
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS,Client Validation ID Message,Why the client ID failed validation.
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS,Client Validation Count,"Valid when the client ID appears once, else Invalid."
@@ -16223,7 +16223,7 @@ _MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS,Appointment Filter 2 Name,Optional appoint
 _MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS,Appointment Filter 2 Value,Optional appointment filter 2 value set by the agency.
 _MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS,Appointment Filter 3 Name,Optional appointment filter 3 name set by the agency.
 _MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS,Appointment Filter 3 Value,Optional appointment filter 3 value set by the agency.
-_MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS,Appointment Count,How many rows share this appointment ID in the custom appointment data.
+_MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS,Appointment Count,How many appointment records share this appointment ID. More than 1 is an error.
 _MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS,Client Validation Count,"Valid when the client ID appears once, else Invalid."
 _MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS,Collapsed Into Appointment ID,The earlier back-to-back appointment that gets the reminder instead.
 _MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS,Appointment Validation Count,"Valid when the appointment ID appears once, else Invalid."
@@ -16267,11 +16267,11 @@ _MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS_VALIDATION,Appointment ID,Unique ID of the
 _MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS_VALIDATION,Client ID,Unique ID of the Client.
 _MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS_VALIDATION,Appointment Validation Message,One validation message for the appointment.
 _MDD_JCT_X_REMINDERS_SETTINGS,Reminders Go Live Date,The day reminders start sending.
-_MDD_JCT_X_REMINDERS_SETTINGS,Reminders In Production,"True when the build ran on or after the go-live date, so reminders can send; False before it, when nothing is sent. The same field and meaning as [CSS In Production] and [Alerts In Production]."
-_MDD_JCT_X_REMINDERS_SETTINGS,Reminders Go Live Message,The dashboard's go-live line: says plainly whether sending has started and names the go-live date. The same shape as [CSS Go Live Message] and [Alerts Go Live Message].
-_MDD_JCT_X_REMINDERS_SETTINGS,Reminders Built Date Time,When the extension built the queue. Reminders.py refuses to send from a queue older than --max-queue-age-hours (30 by default).
-_MDD_JCT_X_REMINDERS_SETTINGS,Reminders Appointment Count,How many appointments came in from the agency specifics on this build.
-_MDD_JCT_X_REMINDERS_SETTINGS,Reminders Appointment Warning,"Shown when no appointments came in at all, so no reminders will send (on Credible a duplicate key empties the JCT appointments table)."
+_MDD_JCT_X_REMINDERS_SETTINGS,Reminders In Production,"True when the data was last built on or after your go-live date, so reminders can send. False before that date, when nothing is sent."
+_MDD_JCT_X_REMINDERS_SETTINGS,Reminders Go Live Message,"The go-live message on the dashboard: whether sending has started, and the go-live date."
+_MDD_JCT_X_REMINDERS_SETTINGS,Reminders Built Date Time,"When the list of scheduled reminders was last built. If it is too old (more than 30 hours by default), reminders do not send."
+_MDD_JCT_X_REMINDERS_SETTINGS,Reminders Appointment Count,How many appointments were included the last time the data was built.
+_MDD_JCT_X_REMINDERS_SETTINGS,Reminders Appointment Warning,"A warning shown when no appointments were found, which means no reminders will send."
 _MDD_JCT_X_REMINDERS_SETTINGS,Reminders Slot 1 Days Before,Days before the appointment the first reminder sends; -1 means off.
 _MDD_JCT_X_REMINDERS_SETTINGS,Reminders Slot 2 Days Before,Days before the appointment the second reminder sends; -1 means off.
 _MDD_JCT_X_REMINDERS_SETTINGS,Reminders Slot 3 Days Before,Days before the appointment the third reminder sends; -1 means off.
@@ -16291,11 +16291,11 @@ _MDD_JCT_X_REMINDERS_SETTINGS,Reminders Email Subject Template 3,Email subject t
 _MDD_JCT_X_REMINDERS_SETTINGS,Reminders Email Body Template 1,Email body template for language 1. Defaults to the text message template.
 _MDD_JCT_X_REMINDERS_SETTINGS,Reminders Email Body Template 2,Email body template for language 2. Defaults to the text message template.
 _MDD_JCT_X_REMINDERS_SETTINGS,Reminders Email Body Template 3,Email body template for language 3. Defaults to the text message template.
-_MDD_JCT_X_REMINDERS_SETTINGS,Reminders Opt Out Line,The line Messenger.py adds on its own line to every text: Reply STOP to opt out.
-_MDD_JCT_X_REMINDERS_SETTINGS,Reminders Email Footer,The footer Messenger.py adds to every email: Reply unsubscribe to stop these emails.
+_MDD_JCT_X_REMINDERS_SETTINGS,Reminders Opt Out Line,The opt-out line added to the end of every text: Reply STOP to opt out.
+_MDD_JCT_X_REMINDERS_SETTINGS,Reminders Email Footer,The footer added to every email: Reply unsubscribe to stop these emails.
 _MDD_JCT_X_REMINDERS_SETTINGS,Reminders Template Has Opt Out Wording,"True when a text template carries STOP, opt out or unsubscribe wording, or an email body carries unsubscribe wording."
 _MDD_JCT_X_REMINDERS_SETTINGS,Reminders Template Warning,"Warning shown when a template already carries opt-out wording, which Messenger.py adds on its own."
-_MDD_JCT_X_REMINDERS_QUEUE,Reminder ID,"Unique reminder: appointment, slot, recipient type and medium, for example {APT123}-{01}-{CLIENT}-{TEXT}. It is the trigger ID Reminders.py hands to Messenger.py, so each reminder sends once."
+_MDD_JCT_X_REMINDERS_QUEUE,Reminder ID,"Unique ID of the reminder: appointment, reminder number, recipient type and medium, for example {APT123}-{01}-{CLIENT}-{TEXT}. It makes sure each reminder is sent only once."
 _MDD_JCT_X_REMINDERS_QUEUE,Appointment ID,Unique ID of the Appointment.
 _MDD_JCT_X_REMINDERS_QUEUE,Client ID,Unique ID of the Client.
 _MDD_JCT_X_REMINDERS_QUEUE,Client Name,The client's first and last name.
@@ -16317,16 +16317,16 @@ _MDD_JCT_X_REMINDERS_QUEUE,Location Name,Where the appointment takes place.
 _MDD_JCT_X_REMINDERS_QUEUE,Visit Type Name,The appointment's visit type.
 _MDD_JCT_X_REMINDERS_QUEUE,Reminder Message Language,The language of this reminder's message.
 _MDD_JCT_X_REMINDERS_QUEUE,Reminder Email Subject,The filled-in email subject. Blank for texts.
-_MDD_JCT_X_REMINDERS_QUEUE,Reminder Message,"The filled-in message: the text for a text reminder, the email body for an email reminder. Messenger.py adds the STOP line or the unsubscribe footer when it sends; see [Reminder Message As Sent]."
+_MDD_JCT_X_REMINDERS_QUEUE,Reminder Message,"The finished message: the text for a text reminder, or the email body for an email reminder. The opt-out line or footer is added when it sends; see [Reminder Message As Sent]."
 _MDD_JCT_X_REMINDERS_QUEUE,Reminder Message As Sent,"The message as the recipient sees it, with the line Messenger.py adds: Reply STOP to opt out. on its own line for texts, the unsubscribe footer for emails."
-_MDD_JCT_X_REMINDERS_QUEUE,Reminder Status,"Sent, Unsubscribed, Before Go Live, Ineligible, Invalid, Waiting or Eligible. Reminders.py sends Eligible and Waiting rows due today. Before Go Live means the reminder's send date falls before the agency's Reminders go-live date, so it is never sent; the message names the go-live date (the same status name as CSS invitations)."
+_MDD_JCT_X_REMINDERS_QUEUE,Reminder Status,"The reminder's status: Sent, Unsubscribed, Before Go Live, Ineligible, Invalid, Waiting or Eligible. Eligible and Waiting reminders due today are sent. Before Go Live means the send date falls before your go-live date, so the reminder is never sent."
 _MDD_JCT_X_REMINDERS_QUEUE,Reminder Status Message,"Plain-English reason for the status, for example an unsupported phone preference, a missing email, Waiting to send on a date, or the go-live date for a Before Go Live row."
 _MDD_JCT_X_REMINDERS_QUEUE,Reminder Status Order,"Sort order of the status, 1 for Sent through 7 for Eligible."
 _MDD_JCT_X_REMINDERS_HISTORY,Message ID,Unique ID of the Twilio message.
 _MDD_JCT_X_REMINDERS_HISTORY,Client ID,Unique ID of the Client.
 _MDD_JCT_X_REMINDERS_HISTORY,Client Name,The client's first and last name.
 _MDD_JCT_X_REMINDERS_HISTORY,Appointment ID,Unique ID of the Appointment.
-_MDD_JCT_X_REMINDERS_HISTORY,Reminder ID,"Unique reminder: appointment, slot, recipient type and medium, for example {APT123}-{01}-{CLIENT}-{TEXT}. It is the trigger ID Reminders.py hands to Messenger.py, so each reminder sends once."
+_MDD_JCT_X_REMINDERS_HISTORY,Reminder ID,"Unique ID of the reminder: appointment, reminder number, recipient type and medium, for example {APT123}-{01}-{CLIENT}-{TEXT}. It makes sure each reminder is sent only once."
 _MDD_JCT_X_REMINDERS_HISTORY,Recipient Type,"Who the phone belongs to: Client, or a type the agency named such as Caregiver."
 _MDD_JCT_X_REMINDERS_HISTORY,Reminder Slot,"Which reminder this is for the appointment: 1, 2 or 3."
 _MDD_JCT_X_REMINDERS_HISTORY,Message Medium,Text or Email.
@@ -16339,10 +16339,10 @@ _MDD_JCT_X_REMINDERS_HISTORY,Message Recipient,"The phone or email address the a
 _MDD_JCT_X_REMINDERS_HISTORY,Message Provider,"Twilio, SMTP or Graph."
 _MDD_JCT_X_REMINDERS_HISTORY,Message Provider Status,"The provider's status text for the attempt, when it gave one."
 _MDD_JCT_X_REMINDERS_HISTORY,Message Run ID,The app run that made the attempt.
-_MDD_JCT_X_REMINDERS_HISTORY,Message Outcome,"Messenger's outcome for the attempt: sent, recipient rejected, no reply, failed, blocked by daily cap, blocked by opt-out, or dry run."
-_MDD_JCT_X_REMINDERS_HISTORY,Message Outcome Label,"Messenger's outcome in title case, for the dashboard."
-_MDD_JCT_X_REMINDERS_HISTORY,Message Error Code,"Provider or Messenger error code as text, for example 21610 (replied STOP), 21614 (not a mobile), 21211 (invalid number), INVALID, CONFIG."
-_MDD_JCT_X_REMINDERS_HISTORY,Message Error Message,The provider's or Messenger's error text for the attempt.
+_MDD_JCT_X_REMINDERS_HISTORY,Message Outcome,"The result of the attempt: sent, recipient rejected, no reply, failed, blocked by daily cap, blocked by opt-out, or dry run (a test that sends nothing)."
+_MDD_JCT_X_REMINDERS_HISTORY,Message Outcome Label,"The result of the attempt, worded for display on the dashboard."
+_MDD_JCT_X_REMINDERS_HISTORY,Message Error Code,"The error code for the attempt, if there was one, for example 21610 (replied STOP), 21614 (not a mobile number) or 21211 (invalid number)."
+_MDD_JCT_X_REMINDERS_HISTORY,Message Error Message,"The error message for the attempt, if there was one."
 _MDD_JCT_X_REMINDERS_HISTORY,Message Status Full Explanation,"Plain-English explanation of the attempt's outcome or error, for the dashboard."
 _MDD_JCT_X_REMINDERS_HISTORY,Message Attempt Number,"Order of this attempt among attempts for the same reminder and medium, oldest first."
 _MDD_JCT_X_REMINDERS_HISTORY,Message Is Latest Attempt,"1 for the newest attempt for the reminder and medium, otherwise 0."
@@ -16357,11 +16357,11 @@ _MDD_JCT_X_REMINDERS_EHR_CLIENTS_DEDUPLICATED,Client Link,Link to the client rec
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS_DEDUPLICATED,Client Status,The client's status in the EHR.
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS_DEDUPLICATED,Client Date of Birth Original,The date of birth exactly as the agency specifics supplied it.
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS_DEDUPLICATED,Client Date of Birth,The client's date of birth.
-_MDD_JCT_X_REMINDERS_EHR_CLIENTS_DEDUPLICATED,Client Age,The client's age in whole years as of the day the module ran.
+_MDD_JCT_X_REMINDERS_EHR_CLIENTS_DEDUPLICATED,Client Age,The client's age in whole years on the day the data was last built.
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS_DEDUPLICATED,Client Consents,Whether the client has a consent to receive texts on file: true or false.
-_MDD_JCT_X_REMINDERS_EHR_CLIENTS_DEDUPLICATED,Client Opt In,"Whether the client has opted in to appointment reminders: true or false. The template sets it to True when the decoded reminder preference is Text, Email, Email & Text or Text & Email. False means no reminder, and is not an error unless the preference itself is one."
+_MDD_JCT_X_REMINDERS_EHR_CLIENTS_DEDUPLICATED,Client Opt In,"Whether the client has opted in to appointment reminders: true or false. By default, true when the client's reminder preference is Text, Email, or both. False means the client gets no reminders; it is not an error by itself."
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS_DEDUPLICATED,Client Message Language ID,"Which of the three configured message languages the client gets: 1, 2 or 3."
-_MDD_JCT_X_REMINDERS_EHR_CLIENTS_DEDUPLICATED,Client Message Language Name,"The name of the client's message language, from the agency specifics."
+_MDD_JCT_X_REMINDERS_EHR_CLIENTS_DEDUPLICATED,Client Message Language Name,"The name of the client's message language, from your reminder settings."
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS_DEDUPLICATED,Client Phone Original,The client's phone exactly as the agency specifics supplied it.
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS_DEDUPLICATED,Client Phone Formatted,"The client's phone formatted for texting, or blank when it cannot be."
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS_DEDUPLICATED,Client Email Original,The client's email address exactly as the agency specifics supplied it.
@@ -16375,7 +16375,7 @@ _MDD_JCT_X_REMINDERS_EHR_CLIENTS_DEDUPLICATED,Client Filter 2 Name,Optional clie
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS_DEDUPLICATED,Client Filter 2 Value,Optional client filter 2 value set by the agency.
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS_DEDUPLICATED,Client Filter 3 Name,Optional client filter 3 name set by the agency.
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS_DEDUPLICATED,Client Filter 3 Value,Optional client filter 3 value set by the agency.
-_MDD_JCT_X_REMINDERS_EHR_CLIENTS_DEDUPLICATED,Client Count,How many rows share this client ID in the custom client data.
+_MDD_JCT_X_REMINDERS_EHR_CLIENTS_DEDUPLICATED,Client Count,How many client records share this client ID. More than 1 is an error.
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS_DEDUPLICATED,Client Validation ID,"Valid when the client ID is a number greater than 0, else Invalid."
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS_DEDUPLICATED,Client Validation ID Message,Why the client ID failed validation.
 _MDD_JCT_X_REMINDERS_EHR_CLIENTS_DEDUPLICATED,Client Validation Count,"Valid when the client ID appears once, else Invalid."
@@ -16412,7 +16412,7 @@ _MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS_DEDUPLICATED,Appointment Filter 2 Name,Opt
 _MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS_DEDUPLICATED,Appointment Filter 2 Value,Optional appointment filter 2 value set by the agency.
 _MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS_DEDUPLICATED,Appointment Filter 3 Name,Optional appointment filter 3 name set by the agency.
 _MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS_DEDUPLICATED,Appointment Filter 3 Value,Optional appointment filter 3 value set by the agency.
-_MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS_DEDUPLICATED,Appointment Count,How many rows share this appointment ID in the custom appointment data.
+_MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS_DEDUPLICATED,Appointment Count,How many appointment records share this appointment ID. More than 1 is an error.
 _MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS_DEDUPLICATED,Client Validation Count,"Valid when the client ID appears once, else Invalid."
 _MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS_DEDUPLICATED,Collapsed Into Appointment ID,The earlier back-to-back appointment that gets the reminder instead.
 _MDD_JCT_X_REMINDERS_EHR_APPOINTMENTS_DEDUPLICATED,Appointment Validation Count,"Valid when the appointment ID appears once, else Invalid."
