@@ -37,8 +37,9 @@
     ["_MDD_JCT_X_TXPLANS", "Treatment Plans"],
   ]);
 
-  // index.html?measure=<key>: one CCBHC measure at a time. The headings come from this list,
-  // never from the URL. tableFilter is matched like table_name: anywhere in the name, any case.
+  // index.html?measure=<key> and embedded.html?measure=<key>: one CCBHC measure at a time. The
+  // headings come from this list, never from the URL. tableFilter is matched like table_name:
+  // anywhere in the name, any case.
   const CCBHC_MODEL = "_MDD_JCT_X_CCBHC";
   const CCBHC_HIDDEN_COLUMNS = ["data_model_name", "data_model_description"];
   const CCBHC_MEASURES = new Map([
@@ -66,8 +67,8 @@
   const measureKey = normalize(params.get("measure"));
   const measure = CCBHC_MEASURES.get(measureKey);
   const isCcbhcPage =
-    mode === "explorer" &&
-    (!!measureKey || normalize(params.get("data_model_name")) === normalize(CCBHC_MODEL));
+    !!measureKey ||
+    (mode === "explorer" && normalize(params.get("data_model_name")) === normalize(CCBHC_MODEL));
   const heading = explorerHeading();
 
   const statusBanner = document.getElementById("statusBanner");
@@ -242,8 +243,7 @@
   function initExplorerPage(context) {
     const filtered = applyFilters(context.rows);
     if (measureKey && !measure) {
-      const validValues = Array.from(CCBHC_MEASURES.keys()).join(", ");
-      setStatus(`That measure is not on the list. Use one of these: ${validValues}.`);
+      setStatus(unknownMeasureMessage());
     } else if (!filtered.length) {
       setStatus("No matching rows found for current URL filters.");
     } else {
@@ -261,7 +261,17 @@
     decorateGroups(table);
   }
 
+  function unknownMeasureMessage() {
+    const validValues = Array.from(CCBHC_MEASURES.keys()).join(", ");
+    return `That measure is not on the list. Use one of these: ${validValues}.`;
+  }
+
   function initEmbeddedPage(context) {
+    if (measureKey) {
+      initEmbeddedMeasure(context);
+      return;
+    }
+
     const selectedModel = clean(params.get("data_model_name"));
     const normalizedSelectedModel = normalize(selectedModel);
     const modelRows = selectedModel
@@ -295,7 +305,28 @@
       setStatus("");
     }
 
-    const table = createEmbeddedTable(modelRows);
+    showEmbeddedTable(modelRows, modelName);
+  }
+
+  // embedded.html?measure=<key>: the same page for one CCBHC measure instead of a whole data model.
+  function initEmbeddedMeasure(context) {
+    const rows = measureRows(context.rows);
+
+    document.title = heading;
+    if (embeddedTitle) embeddedTitle.textContent = heading;
+    if (embeddedDescription) embeddedDescription.textContent = measure ? measure.line : "";
+
+    if (!measure) {
+      setStatus(unknownMeasureMessage());
+    } else {
+      setStatus(rows.length ? "" : "No rows found for this measure.", !rows.length);
+    }
+
+    showEmbeddedTable(rows, `ccbhc_${measureKey}`);
+  }
+
+  function showEmbeddedTable(rows, exportName) {
+    const table = createEmbeddedTable(rows);
     updateEmbeddedCount(table);
     table.on("draw", function () {
       updateEmbeddedCount(table);
@@ -306,7 +337,7 @@
     });
 
     exportCsvBtn?.addEventListener("click", () => {
-      exportEmbeddedCsv(table, modelName);
+      exportEmbeddedCsv(table, exportName);
     });
   }
 
@@ -318,7 +349,7 @@
     }
   }
 
-  function exportEmbeddedCsv(table, modelName) {
+  function exportEmbeddedCsv(table, exportName) {
     const rows = table.rows({ search: "applied", order: "applied" }).data().toArray();
     if (!rows.length) return;
 
@@ -327,7 +358,7 @@
       lines.push([row.table_name, row.field_name, row.field_description]);
     });
 
-    const baseName = modelName || "data_model";
+    const baseName = exportName || "data_model";
     const fileName = clean(table.search()) ? `${baseName}_filtered.csv` : `${baseName}.csv`;
     downloadCsv(lines, fileName);
   }
@@ -805,12 +836,21 @@
     });
   }
 
+  // Lets a long name wrap after an underscore. <wbr> adds no character, so copied text stays exact;
+  // search, sort and Export CSV use the plain value.
+  function renderWrappingName(value, type) {
+    if (type !== "display") return value;
+    return escapeHtml(value).replaceAll("_", "_<wbr>");
+  }
+
   function createEmbeddedTable(rows) {
+    // Turns on the column widths in styles.css for this table only, not for view=links.
+    document.getElementById("modelTable").classList.add("field-table");
     return new DataTable("#modelTable", {
       data: rows,
       columns: [
-        { data: "table_name", name: "table_name" },
-        { data: "field_name", name: "field_name" },
+        { data: "table_name", name: "table_name", render: renderWrappingName },
+        { data: "field_name", name: "field_name", render: renderWrappingName },
         { data: "field_description", name: "field_description" },
       ],
       order: [
@@ -829,15 +869,18 @@
     });
   }
 
+  function measureRows(rows) {
+    if (!measure) return [];
+    return rows.filter(
+      (row) =>
+        row.data_model_name === CCBHC_MODEL &&
+        matches(row.table_name, normalize(measure.tableFilter))
+    );
+  }
+
   function applyFilters(rows) {
     if (measureKey) {
-      rows = measure
-        ? rows.filter(
-            (row) =>
-              row.data_model_name === CCBHC_MODEL &&
-              matches(row.table_name, normalize(measure.tableFilter))
-          )
-        : [];
+      rows = measureRows(rows);
     }
 
     const filters = {
@@ -963,11 +1006,21 @@
     });
   }
 
+  // A measure page embeds as the simpler embedded.html. That page does not read table_name or
+  // field_name, so a page filtered by either one embeds as itself.
+  function embedSource() {
+    const isFiltered = normalize(params.get("table_name")) || normalize(params.get("field_name"));
+    if (!measure || isFiltered) return window.location.href;
+    const url = new URL("embedded.html", window.location.href);
+    url.searchParams.set("measure", measureKey);
+    return url.toString();
+  }
+
   function bindEmbedCopy() {
     if (!copyEmbedBtn) return;
 
     copyEmbedBtn.addEventListener("click", async () => {
-      const src = window.location.href;
+      const src = embedSource();
       const iframe = `<iframe src="${escapeAttribute(src)}" title="${escapeAttribute(heading)}" width="100%" height="720" style="border:0;border-radius:12px;" loading="lazy"></iframe>`;
       try {
         await navigator.clipboard.writeText(iframe);

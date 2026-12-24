@@ -211,6 +211,10 @@ h1 {
   align-items: flex-start;
 }
 
+.embedded-header-card .pill {
+  white-space: nowrap;
+}
+
 table.dataTable thead th {
   font-family: var(--mdd-font-display);
   font-weight: 600;
@@ -219,6 +223,25 @@ table.dataTable thead th {
 
 table.dataTable tbody td {
   color: var(--mdd-text);
+}
+
+/* embedded.html's field table: fixed widths, so a long name wraps instead of squeezing the
+   descriptions. app.js adds the class and the break points after underscores. */
+table.dataTable.field-table {
+  table-layout: fixed;
+}
+
+table.dataTable.field-table th:nth-child(1) {
+  width: 27%;
+}
+
+table.dataTable.field-table th:nth-child(2) {
+  width: 21%;
+}
+
+table.dataTable.field-table th,
+table.dataTable.field-table td {
+  overflow-wrap: break-word;
 }
 
 .group-row td {

@@ -26,7 +26,7 @@ All files are self-contained in `data_models/`.
 - `field_name`: case-insensitive partial match
 - `cols`: comma-separated visible columns
 - `expand`: initial grouping expansion mode
-- `measure` (`index.html` only): shows one CCBHC measure's tables. See [`measure` values](#measure-values).
+- `measure` (`index.html` and `embedded.html`): shows one CCBHC measure's tables. See [`measure` values](#measure-values).
 - `view` (`embedded.html` only): `links` shows the Credible links list and `builder` shows the
   Credible Link Builder instead of the field table. Any other value, or none, shows the field table.
 
@@ -45,7 +45,8 @@ All files are self-contained in `data_models/`.
 
 ### `measure` values
 Case-insensitive. `measure` always reads the `_MDD_JCT_X_CCBHC` data model, so `data_model_name` is
-not needed and is ignored. `table_name` and `field_name` narrow the tables further.
+not needed and is ignored. On `index.html`, `table_name` and `field_name` narrow the tables further;
+`embedded.html` does not read them.
 
 | `measure` | Line under the heading | Tables shown (table name contains) |
 |---|---|---|
@@ -60,9 +61,13 @@ not needed and is ignored. `table_name` and `field_name` narrow the tables furth
 Any other value shows no rows and a message listing the valid values. The list is `CCBHC_MEASURES`
 in `app.js`.
 
-With `measure`, or with `data_model_name=_MDD_JCT_X_CCBHC`, the page is headed
-`CCBHC Data Model Explorer` and hides `data_model_name` and `data_model_description` unless `cols`
-asks for them.
+With `measure`, both pages are headed `CCBHC Data Model Explorer`. `index.html` is headed the same way
+with `data_model_name=_MDD_JCT_X_CCBHC`, and in both cases it hides `data_model_name` and
+`data_model_description` unless `cols` asks for them.
+
+To put a measure on another site, use `embedded.html?measure=<value>`. `Copy Embed Code` on
+`index.html?measure=<value>` copies an iframe for that page. If `table_name` or `field_name` is also
+in the address, it copies the current page's address instead, so the filter is kept.
 
 ### Page heading
 On `index.html`, when `data_model_name` is the full name of one data model (any case), the page is
@@ -80,6 +85,7 @@ The `view=links` and `view=builder` pages keep their own headings.
 ## Example URLs
 ```text
 ./index.html?measure=sdoh&expand=model
+./embedded.html?measure=sdoh
 ./index.html?data_model_name=credible&table_name=patient&expand=all
 ./index.html?field_name=date&cols=data_model_name,table_name,field_name&expand=model
 ./index.html?expand=none
@@ -100,7 +106,9 @@ The `view=links` and `view=builder` pages keep their own headings.
 Use `embed.html` to pick a model and generate the iframe snippet automatically.
 
 On `embedded.html`, the search box filters rows by table name, field name or field description (case-insensitive, matches anywhere in the text), and the row count shows the filtered total.
-`Export CSV` downloads the rows matching the current search, in the current sort order, as `<data_model_name>.csv` (or `<data_model_name>_filtered.csv` while a search is active) with the columns `Table Name,Field Name,Field Description`.
+`Export CSV` downloads the rows matching the current search, in the current sort order, as `<data_model_name>.csv` (or `<data_model_name>_filtered.csv` while a search is active) with the columns `Table Name,Field Name,Field Description`. With `measure`, the file is `ccbhc_<measure>.csv`, for example `ccbhc_sdoh.csv` (or `ccbhc_sdoh_filtered.csv`).
+
+The field table on `embedded.html` has set column widths, with about half the page for `Field Description`. Long table and field names wrap after an underscore; copied, searched and exported names are unchanged.
 
 ## Credible links view
 
